@@ -1,0 +1,1784 @@
+[
+  {
+    "key": "extended_profile.banner",
+    "values": {
+      "ru": "Баннер профиля",
+      "en": "Profile banner",
+      "uk": "Банер профілю",
+      "be": "Банер профілю"
+    }
+  },
+  {
+    "key": "extended_profile.banner_custom",
+    "values": {
+      "ru": "Из медиатеки",
+      "en": "From media library",
+      "uk": "З медіатеки",
+      "be": "З медыятэкі"
+    }
+  },
+  {
+    "key": "extended_profile.banner_import_hint",
+    "values": {
+      "ru": "Обновите данные из Twitch, чтобы импортировать офлайн-баннер канала.",
+      "en": "Refresh Twitch data to import the channel's offline banner.",
+      "uk": "Оновіть дані Twitch, щоб імпортувати офлайн-банер каналу.",
+      "be": "Абнавіце даныя Twitch, каб імпартаваць банер канала па-за эфірам."
+    }
+  },
+  {
+    "key": "extended_profile.banner_source",
+    "values": {
+      "ru": "Источник баннера",
+      "en": "Banner source",
+      "uk": "Джерело банера",
+      "be": "Крыніца банера"
+    }
+  },
+  {
+    "key": "extended_profile.banner_twitch",
+    "values": {
+      "ru": "Офлайн-баннер Twitch",
+      "en": "Twitch offline banner",
+      "uk": "Офлайн-банер Twitch",
+      "be": "Банер Twitch па-за эфірам"
+    }
+  },
+  {
+    "key": "extended_profile.combined",
+    "values": {
+      "ru": "Создатель модели и риггер",
+      "en": "Model artist and rigger",
+      "uk": "Творець моделі та ригер",
+      "be": "Мастак і рыгер мадэлі"
+    }
+  },
+  {
+    "key": "extended_profile.creator_mode",
+    "values": {
+      "ru": "Создатели модели",
+      "en": "Model creators",
+      "uk": "Творці моделі",
+      "be": "Стваральнікі мадэлі"
+    }
+  },
+  {
+    "key": "extended_profile.discord",
+    "values": {
+      "ru": "Discord",
+      "en": "Discord",
+      "uk": "Discord",
+      "be": "Discord"
+    }
+  },
+  {
+    "key": "extended_profile.error",
+    "values": {
+      "ru": "Не удалось сохранить или обновить данные. Сохранённый снимок не изменён.",
+      "en": "Could not save or refresh. The existing snapshot is unchanged.",
+      "uk": "Не вдалося зберегти або оновити дані. Збережений знімок не змінено.",
+      "be": "Не ўдалося захаваць або абнавіць. Існы здымак даных не зменены."
+    }
+  },
+  {
+    "key": "extended_profile.invalid",
+    "values": {
+      "ru": "Некорректная ссылка или контакт",
+      "en": "Invalid link or contact",
+      "uk": "Некоректне посилання або контакт",
+      "be": "Няправільная спасылка або кантакт"
+    }
+  },
+  {
+    "key": "extended_profile.loading",
+    "values": {
+      "ru": "Загрузка…",
+      "en": "Loading…",
+      "uk": "Завантаження…",
+      "be": "Загрузка…"
+    }
+  },
+  {
+    "key": "extended_profile.manual_refresh",
+    "values": {
+      "ru": "Снимок хранится без срока истечения. Обновляется только по кнопке.",
+      "en": "The snapshot never expires and is refreshed only on request.",
+      "uk": "Знімок зберігається без строку дії. Оновлюється лише за кнопкою.",
+      "be": "Здымак даных не мае тэрміну дзеяння і абнаўляецца толькі па запыце."
+    }
+  },
+  {
+    "key": "extended_profile.model_creator",
+    "values": {
+      "ru": "Создатель модели",
+      "en": "Model artist",
+      "uk": "Творець моделі",
+      "be": "Мастак мадэлі"
+    }
+  },
+  {
+    "key": "extended_profile.personal_artists",
+    "values": {
+      "ru": "Художники",
+      "en": "Artists",
+      "uk": "Художники",
+      "be": "Мастакі"
+    }
+  },
+  {
+    "key": "extended_profile.personal_artists_desc",
+    "values": {
+      "ru": "Добавьте Twitch-аккаунты художников, с их согласия. Список будет виден в публичном профиле.",
+      "en": "Add your artists’ Twitch accounts with their consent. The list is visible on your public profile.",
+      "uk": "Додайте Twitch-акаунти художників за їхньою згодою. Список буде видно в публічному профілі.",
+      "be": "Дадайце Twitch-акаўнты мастакоў з іх згоды. Спіс будзе бачны ў публічным профілі."
+    }
+  },
+  {
+    "key": "extended_profile.personal_artists_empty",
+    "values": {
+      "ru": "Художники пока не добавлены",
+      "en": "No artists added yet",
+      "uk": "Художників ще не додано",
+      "be": "Мастакі пакуль не дададзены"
+    }
+  },
+  {
+    "key": "extended_profile.personal_artists_error",
+    "values": {
+      "ru": "Не удалось сохранить художников. Повторите попытку.",
+      "en": "Could not save artists. Please retry.",
+      "uk": "Не вдалося зберегти художників. Спробуйте ще раз.",
+      "be": "Не ўдалося захаваць мастакоў. Паўтарыце спробу."
+    }
+  },
+  {
+    "key": "extended_profile.personal_artists_retry",
+    "values": {
+      "ru": "Повторить сохранение",
+      "en": "Retry saving",
+      "uk": "Повторити збереження",
+      "be": "Паўтарыць захаванне"
+    }
+  },
+  {
+    "key": "extended_profile.personal_artists_search",
+    "values": {
+      "ru": "Поиск художника в Twitch",
+      "en": "Search for an artist on Twitch",
+      "uk": "Пошук художника в Twitch",
+      "be": "Пошук мастака ў Twitch"
+    }
+  },
+  {
+    "key": "extended_profile.personal_artists_unavailable",
+    "values": {
+      "ru": "Аккаунт временно недоступен",
+      "en": "Account temporarily unavailable",
+      "uk": "Акаунт тимчасово недоступний",
+      "be": "Акаўнт часова недаступны"
+    }
+  },
+  {
+    "key": "extended_profile.public_notice",
+    "values": {
+      "ru": "Эти данные публичны. Указывайте только согласованные публичные контакты создателей модели.",
+      "en": "These details are public. Only enter creators' public contact information with their consent.",
+      "uk": "Ці дані публічні. Вказуйте лише погоджені публічні контакти творців моделі.",
+      "be": "Гэтыя звесткі публічныя. Уводзьце толькі публічныя кантактныя даныя стваральнікаў з іх згоды."
+    }
+  },
+  {
+    "key": "extended_profile.refresh",
+    "values": {
+      "ru": "Обновить из Twitch",
+      "en": "Refresh from Twitch",
+      "uk": "Оновити з Twitch",
+      "be": "Абнавіць з Twitch"
+    }
+  },
+  {
+    "key": "extended_profile.rigger",
+    "values": {
+      "ru": "Риггер",
+      "en": "Rigger",
+      "uk": "Ригер",
+      "be": "Рыгер"
+    }
+  },
+  {
+    "key": "extended_profile.save",
+    "values": {
+      "ru": "Сохранить",
+      "en": "Save",
+      "uk": "Зберегти",
+      "be": "Захаваць"
+    }
+  },
+  {
+    "key": "extended_profile.saved",
+    "values": {
+      "ru": "Сохранено",
+      "en": "Saved",
+      "uk": "Збережено",
+      "be": "Захавана"
+    }
+  },
+  {
+    "key": "extended_profile.separate",
+    "values": {
+      "ru": "Отдельные создатель модели и риггер",
+      "en": "Separate model artist and rigger",
+      "uk": "Окремі творець моделі та ригер",
+      "be": "Асобныя мастак і рыгер мадэлі"
+    }
+  },
+  {
+    "key": "extended_profile.telegram",
+    "values": {
+      "ru": "Telegram",
+      "en": "Telegram",
+      "uk": "Telegram",
+      "be": "Telegram"
+    }
+  },
+  {
+    "key": "extended_profile.title",
+    "values": {
+      "ru": "Расширенная информация",
+      "en": "Extended information",
+      "uk": "Розширена інформація",
+      "be": "Пашыраныя звесткі"
+    }
+  },
+  {
+    "key": "extended_profile.twitch_data",
+    "values": {
+      "ru": "Теги, команды и баннер Twitch",
+      "en": "Twitch tags, teams and banner",
+      "uk": "Теги, команди та банер Twitch",
+      "be": "Тэгі, каманды і банер Twitch"
+    }
+  },
+  {
+    "key": "extended_profile.updated",
+    "values": {
+      "ru": "Обновлено",
+      "en": "Updated",
+      "uk": "Оновлено",
+      "be": "Абноўлена"
+    }
+  },
+  {
+    "key": "extended_profile.vtuber",
+    "values": {
+      "ru": "Витубер",
+      "en": "VTuber",
+      "uk": "Вітубер",
+      "be": "VTuber"
+    }
+  },
+  {
+    "key": "extended_profile.website",
+    "values": {
+      "ru": "Личный сайт",
+      "en": "Personal website",
+      "uk": "Особистий сайт",
+      "be": "Асабісты сайт"
+    }
+  },
+  {
+    "key": "fields.bio",
+    "values": {
+      "ru": "О себе",
+      "en": "About",
+      "uk": "Про себе",
+      "be": "Пра мяне"
+    }
+  },
+  {
+    "key": "fields.bio_placeholder",
+    "values": {
+      "ru": "Например: Стримлю музыку по вечерам",
+      "en": "E.g.: I stream music in the evenings",
+      "uk": "Напр.: стримлю музику вечорами",
+      "be": "Напрыклад: стрымлю музыку па вечарах"
+    }
+  },
+  {
+    "key": "fields.link_title",
+    "values": {
+      "ru": "Подпись ссылки",
+      "en": "Link caption",
+      "uk": "Підпис посилання",
+      "be": "Подпіс спасылкі"
+    }
+  },
+  {
+    "key": "fields.link_title_placeholder",
+    "values": {
+      "ru": "Например: Telegram",
+      "en": "E.g.: Telegram",
+      "uk": "Напр.: Telegram",
+      "be": "Напрыклад: Telegram"
+    }
+  },
+  {
+    "key": "fields.link_url",
+    "values": {
+      "ru": "Ссылка",
+      "en": "Link",
+      "uk": "Посилання",
+      "be": "Спасылка"
+    }
+  },
+  {
+    "key": "profile_links.age_gate_desc",
+    "values": {
+      "ru": "Ссылка ведёт на сайт с контентом для взрослых.",
+      "en": "This link leads to a site with adult content.",
+      "uk": "Це посилання веде на сайт із вмістом для дорослих.",
+      "be": "Гэтая спасылка вядзе на сайт з кантэнтам для дарослых."
+    }
+  },
+  {
+    "key": "profile_links.age_gate_no",
+    "values": {
+      "ru": "Нет",
+      "en": "No",
+      "uk": "Ні",
+      "be": "Не"
+    }
+  },
+  {
+    "key": "profile_links.age_gate_title",
+    "values": {
+      "ru": "Вам есть 18 лет?",
+      "en": "Are you 18 or older?",
+      "uk": "Вам виповнилося 18 років?",
+      "be": "Вам ёсць 18 гадоў?"
+    }
+  },
+  {
+    "key": "profile_links.age_gate_yes",
+    "values": {
+      "ru": "Да",
+      "en": "Yes",
+      "uk": "Так",
+      "be": "Так"
+    }
+  },
+  {
+    "key": "profile_links.error.empty",
+    "values": {
+      "ru": "Укажите ссылку",
+      "en": "Enter a link",
+      "uk": "Введіть посилання",
+      "be": "Увядзіце спасылку"
+    }
+  },
+  {
+    "key": "profile_links.error.host",
+    "values": {
+      "ru": "Этот адрес не относится к выбранному сервису",
+      "en": "This address does not belong to the selected service",
+      "uk": "Ця адреса не належить вибраному сервісу",
+      "be": "Гэты адрас не належыць выбранаму сэрвісу"
+    }
+  },
+  {
+    "key": "profile_links.error.https",
+    "values": {
+      "ru": "Разрешены только ссылки https",
+      "en": "Only https links are allowed",
+      "uk": "Дозволено лише посилання https",
+      "be": "Дазволены толькі спасылкі https"
+    }
+  },
+  {
+    "key": "profile_links.error.invalid",
+    "values": {
+      "ru": "Неверный формат ссылки или имени",
+      "en": "Invalid link or handle format",
+      "uk": "Некоректний формат посилання або імені",
+      "be": "Няправільны фармат спасылкі або імя карыстальніка"
+    }
+  },
+  {
+    "key": "profile_links.kind_label",
+    "values": {
+      "ru": "Тип ссылки",
+      "en": "Link type",
+      "uk": "Тип посилання",
+      "be": "Тып спасылкі"
+    }
+  },
+  {
+    "key": "profile_links.kind.discord",
+    "values": {
+      "ru": "Discord",
+      "en": "Discord",
+      "uk": "Discord",
+      "be": "Discord"
+    }
+  },
+  {
+    "key": "profile_links.kind.email",
+    "values": {
+      "ru": "E-mail для сотрудничества",
+      "en": "Collaboration e-mail",
+      "uk": "Електронна пошта для співпраці",
+      "be": "Электронная пошта для супрацоўніцтва"
+    }
+  },
+  {
+    "key": "profile_links.kind.instagram",
+    "values": {
+      "ru": "Instagram",
+      "en": "Instagram",
+      "uk": "Instagram",
+      "be": "Instagram"
+    }
+  },
+  {
+    "key": "profile_links.kind.rule34",
+    "values": {
+      "ru": "Rule34 (18+)",
+      "en": "Rule34 (18+)",
+      "uk": "Rule34 (18+)",
+      "be": "Rule34 (18+)"
+    }
+  },
+  {
+    "key": "profile_links.kind.telegram",
+    "values": {
+      "ru": "Telegram",
+      "en": "Telegram",
+      "uk": "Telegram",
+      "be": "Telegram"
+    }
+  },
+  {
+    "key": "profile_links.kind.tiktok",
+    "values": {
+      "ru": "TikTok",
+      "en": "TikTok",
+      "uk": "TikTok",
+      "be": "TikTok"
+    }
+  },
+  {
+    "key": "profile_links.kind.vk",
+    "values": {
+      "ru": "VK",
+      "en": "VK",
+      "uk": "VK",
+      "be": "VK"
+    }
+  },
+  {
+    "key": "profile_links.kind.youtube",
+    "values": {
+      "ru": "YouTube",
+      "en": "YouTube",
+      "uk": "YouTube",
+      "be": "YouTube"
+    }
+  },
+  {
+    "key": "profile_links.placeholder.instagram",
+    "values": {
+      "ru": "username",
+      "en": "username",
+      "uk": "username",
+      "be": "username"
+    }
+  },
+  {
+    "key": "profile_links.placeholder.rule34",
+    "values": {
+      "ru": "streamer_tag",
+      "en": "streamer_tag",
+      "uk": "streamer_tag",
+      "be": "streamer_tag"
+    }
+  },
+  {
+    "key": "profile_links.placeholder.telegram",
+    "values": {
+      "ru": "t.me/channel",
+      "en": "t.me/channel",
+      "uk": "t.me/channel",
+      "be": "t.me/channel"
+    }
+  },
+  {
+    "key": "profile_links.placeholder.tiktok",
+    "values": {
+      "ru": "@user",
+      "en": "@user",
+      "uk": "@user",
+      "be": "@user"
+    }
+  },
+  {
+    "key": "profile_links.placeholder.youtube",
+    "values": {
+      "ru": "@channel",
+      "en": "@channel",
+      "uk": "@channel",
+      "be": "@channel"
+    }
+  },
+  {
+    "key": "profile_page.editor.anim.aurora",
+    "values": {
+      "ru": "Фон «Аврора»",
+      "en": "Aurora background",
+      "uk": "Фон полярного сяйва",
+      "be": "Фон паўночнага ззяння"
+    }
+  },
+  {
+    "key": "profile_page.editor.anim.fade",
+    "values": {
+      "ru": "Появление",
+      "en": "Fade in",
+      "uk": "Плавна поява",
+      "be": "Плаўнае з'яўленне"
+    }
+  },
+  {
+    "key": "profile_page.editor.anim.float",
+    "values": {
+      "ru": "Парение",
+      "en": "Float",
+      "uk": "Плавання",
+      "be": "Лунанне"
+    }
+  },
+  {
+    "key": "profile_page.editor.anim.none",
+    "values": {
+      "ru": "Нет",
+      "en": "None",
+      "uk": "Немає",
+      "be": "Няма"
+    }
+  },
+  {
+    "key": "profile_page.editor.anim.pulse",
+    "values": {
+      "ru": "Пульс",
+      "en": "Pulse",
+      "uk": "Пульсація",
+      "be": "Пульсацыя"
+    }
+  },
+  {
+    "key": "profile_page.editor.anim.shimmer",
+    "values": {
+      "ru": "Блеск",
+      "en": "Shimmer",
+      "uk": "Мерехтіння",
+      "be": "Мігаценне"
+    }
+  },
+  {
+    "key": "profile_page.editor.animation",
+    "values": {
+      "ru": "Анимация страницы",
+      "en": "Page animation",
+      "uk": "Анімація сторінки",
+      "be": "Анімацыя старонкі"
+    }
+  },
+  {
+    "key": "profile_page.editor.animation_none_desc",
+    "values": {
+      "ru": "Статичная страница",
+      "en": "Static page",
+      "uk": "Статична сторінка",
+      "be": "Статычная старонка"
+    }
+  },
+  {
+    "key": "profile_page.editor.animation_note",
+    "values": {
+      "ru": "Посетители с отключёнными анимациями или уменьшением движения видят статичную страницу.",
+      "en": "Visitors with animations disabled or reduced motion see a static page.",
+      "uk": "Відвідувачі з вимкненими анімаціями або зменшеним рухом бачать статичну сторінку.",
+      "be": "Наведвальнікі з выключанымі анімацыямі або памяншэннем руху бачаць статычную старонку."
+    }
+  },
+  {
+    "key": "profile_page.editor.background",
+    "values": {
+      "ru": "Фон",
+      "en": "Background",
+      "uk": "Фон",
+      "be": "Фон"
+    }
+  },
+  {
+    "key": "profile_page.editor.background_desc",
+    "values": {
+      "ru": "Цвет, градиент или изображение из общей медиатеки.",
+      "en": "A color, gradient or image from the shared media library.",
+      "uk": "Колір, градієнт або зображення зі спільної медіатеки.",
+      "be": "Колер, градыент або выява з агульнай медыятэкі."
+    }
+  },
+  {
+    "key": "profile_page.editor.background_whole_page",
+    "values": {
+      "ru": "Применять фон ко всей странице",
+      "en": "Apply the background to the whole page",
+      "uk": "Застосувати фон до всієї сторінки",
+      "be": "Ужыць фон да ўсёй старонкі"
+    }
+  },
+  {
+    "key": "profile_page.editor.background_whole_page_desc",
+    "values": {
+      "ru": "Иначе фон будет только в основном блоке профиля.",
+      "en": "Otherwise it is shown only inside the profile section.",
+      "uk": "Інакше він відображається лише всередині розділу профілю.",
+      "be": "Інакш ён паказваецца толькі ўнутры раздзела профілю."
+    }
+  },
+  {
+    "key": "profile_page.editor.bg.angle",
+    "values": {
+      "ru": "Угол",
+      "en": "Angle",
+      "uk": "Кут",
+      "be": "Вугал"
+    }
+  },
+  {
+    "key": "profile_page.editor.bg.color",
+    "values": {
+      "ru": "Цвет",
+      "en": "Color",
+      "uk": "Колір",
+      "be": "Колер"
+    }
+  },
+  {
+    "key": "profile_page.editor.bg.dim",
+    "values": {
+      "ru": "Затемнение",
+      "en": "Dimming",
+      "uk": "Затемнення",
+      "be": "Зацямненне"
+    }
+  },
+  {
+    "key": "profile_page.editor.bg.fit",
+    "values": {
+      "ru": "Заполнение",
+      "en": "Fit",
+      "uk": "Підгонка",
+      "be": "Запаўненне"
+    }
+  },
+  {
+    "key": "profile_page.editor.bg.fit_contain",
+    "values": {
+      "ru": "Вписать",
+      "en": "Contain",
+      "uk": "Вмістити",
+      "be": "Упісаць"
+    }
+  },
+  {
+    "key": "profile_page.editor.bg.fit_cover",
+    "values": {
+      "ru": "Заполнить",
+      "en": "Cover",
+      "uk": "Заповнити",
+      "be": "Запоўніць"
+    }
+  },
+  {
+    "key": "profile_page.editor.bg.fit_tile",
+    "values": {
+      "ru": "Плитка",
+      "en": "Tile",
+      "uk": "Плитка",
+      "be": "Плітка"
+    }
+  },
+  {
+    "key": "profile_page.editor.bg.from",
+    "values": {
+      "ru": "Начальный цвет",
+      "en": "Start color",
+      "uk": "Початковий колір",
+      "be": "Пачатковы колер"
+    }
+  },
+  {
+    "key": "profile_page.editor.bg.gradient",
+    "values": {
+      "ru": "Градиент",
+      "en": "Gradient",
+      "uk": "Градієнт",
+      "be": "Градыент"
+    }
+  },
+  {
+    "key": "profile_page.editor.bg.image",
+    "values": {
+      "ru": "Изображение",
+      "en": "Image",
+      "uk": "Зображення",
+      "be": "Выява"
+    }
+  },
+  {
+    "key": "profile_page.editor.bg.none",
+    "values": {
+      "ru": "Нет",
+      "en": "None",
+      "uk": "Немає",
+      "be": "Няма"
+    }
+  },
+  {
+    "key": "profile_page.editor.bg.to",
+    "values": {
+      "ru": "Конечный цвет",
+      "en": "End color",
+      "uk": "Кінцевий колір",
+      "be": "Канчатковы колер"
+    }
+  },
+  {
+    "key": "profile_page.editor.clean",
+    "values": {
+      "ru": "Все изменения сохранены",
+      "en": "All changes saved",
+      "uk": "Усі зміни збережено",
+      "be": "Усе змяненні захаваны"
+    }
+  },
+  {
+    "key": "profile_page.editor.content_language",
+    "values": {
+      "ru": "Язык предпросмотра",
+      "en": "Preview language",
+      "uk": "Мова попереднього перегляду",
+      "be": "Мова папярэдняга прагляду"
+    }
+  },
+  {
+    "key": "profile_page.editor.dirty",
+    "values": {
+      "ru": "Сохранение…",
+      "en": "Saving…",
+      "uk": "Збереження…",
+      "be": "Захаванне…"
+    }
+  },
+  {
+    "key": "profile_page.editor.discard",
+    "values": {
+      "ru": "Отменить",
+      "en": "Discard",
+      "uk": "Відхилити",
+      "be": "Адхіліць змяненні"
+    }
+  },
+  {
+    "key": "profile_page.editor.err.invalid_content",
+    "values": {
+      "ru": "Неверный формат содержимого профиля.",
+      "en": "Invalid profile content format.",
+      "uk": "Некоректний формат вмісту профілю.",
+      "be": "Няправільны фармат змесціва профілю."
+    }
+  },
+  {
+    "key": "profile_page.editor.err.template_too_long",
+    "values": {
+      "ru": "Шаблон слишком длинный",
+      "en": "Template is too long",
+      "uk": "Шаблон задовгий",
+      "be": "Шаблон занадта доўгі"
+    }
+  },
+  {
+    "key": "profile_page.editor.err.too_large",
+    "values": {
+      "ru": "Слишком большой объём оформления",
+      "en": "Customization is too large",
+      "uk": "Налаштування завеликі",
+      "be": "Афармленне занадта вялікае"
+    }
+  },
+  {
+    "key": "profile_page.editor.err.unsafe_template",
+    "values": {
+      "ru": "Шаблон содержит запрещённое:",
+      "en": "The template contains forbidden content:",
+      "uk": "Шаблон містить заборонений вміст:",
+      "be": "Шаблон змяшчае забароненае змесціва:"
+    }
+  },
+  {
+    "key": "profile_page.editor.insert_example",
+    "values": {
+      "ru": "Вставить пример",
+      "en": "Insert example",
+      "uk": "Вставити приклад",
+      "be": "Уставіць прыклад"
+    }
+  },
+  {
+    "key": "profile_page.editor.links.add",
+    "values": {
+      "ru": "Добавить ссылку",
+      "en": "Add link",
+      "uk": "Додати посилання",
+      "be": "Дадаць спасылку"
+    }
+  },
+  {
+    "key": "profile_page.editor.links.bio_desc",
+    "values": {
+      "ru": "Короткий текст о вас отображается на публичной странице.",
+      "en": "A short description of you appears on the public page.",
+      "uk": "Короткий опис про вас з’являється на публічній сторінці.",
+      "be": "Кароткае апісанне вас з'яўляецца на публічнай старонцы."
+    }
+  },
+  {
+    "key": "profile_page.editor.media.change",
+    "values": {
+      "ru": "Изменить изображение",
+      "en": "Change image",
+      "uk": "Змінити зображення",
+      "be": "Змяніць выяву"
+    }
+  },
+  {
+    "key": "profile_page.editor.media.choose",
+    "values": {
+      "ru": "Из медиатеки",
+      "en": "From library",
+      "uk": "З медіатеки",
+      "be": "З бібліятэкі"
+    }
+  },
+  {
+    "key": "profile_page.editor.media.clear",
+    "values": {
+      "ru": "Убрать изображение",
+      "en": "Remove image",
+      "uk": "Видалити зображення",
+      "be": "Выдаліць выяву"
+    }
+  },
+  {
+    "key": "profile_page.editor.media.empty",
+    "values": {
+      "ru": "Изображение не выбрано",
+      "en": "No image selected",
+      "uk": "Зображення не вибрано",
+      "be": "Выява не выбрана"
+    }
+  },
+  {
+    "key": "profile_page.editor.media.hint",
+    "values": {
+      "ru": "Файл берётся из общей медиатеки и доступен на странице профиля.",
+      "en": "The file comes from the shared media library and is available on the profile page.",
+      "uk": "Файл зі спільної медіатеки, доступний на сторінці профілю.",
+      "be": "Файл бярэцца з агульнай медыятэкі і даступны на старонцы профілю."
+    }
+  },
+  {
+    "key": "profile_page.editor.media.insert_image",
+    "values": {
+      "ru": "Вставить из медиатеки",
+      "en": "Insert from library",
+      "uk": "Вставити з медіатеки",
+      "be": "Уставіць з бібліятэкі"
+    }
+  },
+  {
+    "key": "profile_page.editor.open_page",
+    "values": {
+      "ru": "Открыть мою страницу",
+      "en": "Open my page",
+      "uk": "Відкрити мою сторінку",
+      "be": "Адкрыць маю старонку"
+    }
+  },
+  {
+    "key": "profile_page.editor.palette_desc",
+    "values": {
+      "ru": "Исходный цвет влияет на акценты шаблона, ссылки и кнопки.",
+      "en": "The seed color affects template accents, links and buttons.",
+      "uk": "Вихідний колір впливає на акценти шаблону, посилання та кнопки.",
+      "be": "Зыходны колер уплывае на акцэнты шаблона, спасылкі і кнопкі."
+    }
+  },
+  {
+    "key": "profile_page.editor.palette_title",
+    "values": {
+      "ru": "Палитра страницы",
+      "en": "Page palette",
+      "uk": "Палітра сторінки",
+      "be": "Палітра старонкі"
+    }
+  },
+  {
+    "key": "profile_page.editor.preview.hint",
+    "values": {
+      "ru": "Переключайте разделы – предпросмотр обновляется сразу.",
+      "en": "Switch sections – the preview updates instantly.",
+      "uk": "Перемикайте розділи – попередній перегляд оновлюється миттєво.",
+      "be": "Пераключайце раздзелы – папярэдні прагляд абнаўляецца адразу."
+    }
+  },
+  {
+    "key": "profile_page.editor.preview.profile",
+    "values": {
+      "ru": "Страница профиля",
+      "en": "Profile page",
+      "uk": "Сторінка профілю",
+      "be": "Старонка профілю"
+    }
+  },
+  {
+    "key": "profile_page.editor.preview.title",
+    "values": {
+      "ru": "Живой предпросмотр",
+      "en": "Live preview",
+      "uk": "Попередній перегляд наживо",
+      "be": "Жывы папярэдні прагляд"
+    }
+  },
+  {
+    "key": "profile_page.editor.retry_save",
+    "values": {
+      "ru": "Повторить сохранение",
+      "en": "Retry saving",
+      "uk": "Повторити збереження",
+      "be": "Паўтарыць захаванне"
+    }
+  },
+  {
+    "key": "profile_page.editor.save",
+    "values": {
+      "ru": "Сохранить",
+      "en": "Save",
+      "uk": "Зберегти",
+      "be": "Захаваць"
+    }
+  },
+  {
+    "key": "profile_page.editor.save_error",
+    "values": {
+      "ru": "Не удалось сохранить изменения",
+      "en": "Changes could not be saved",
+      "uk": "Не вдалося зберегти зміни",
+      "be": "Не ўдалося захаваць змяненні"
+    }
+  },
+  {
+    "key": "profile_page.editor.save_invalid",
+    "values": {
+      "ru": "Исправьте ошибки для сохранения",
+      "en": "Fix the errors to save changes",
+      "uk": "Виправте помилки, щоб зберегти зміни",
+      "be": "Выпраўце памылкі, каб захаваць змяненні"
+    }
+  },
+  {
+    "key": "profile_page.editor.saved",
+    "values": {
+      "ru": "Страница канала сохранена",
+      "en": "Channel page saved",
+      "uk": "Сторінку каналу збережено",
+      "be": "Старонка канала захавана"
+    }
+  },
+  {
+    "key": "profile_page.editor.section.donate.desc",
+    "values": {
+      "ru": "Страница оплаты и её предпросмотр",
+      "en": "Payment page appearance and preview",
+      "uk": "Вигляд сторінки оплати та попередній перегляд",
+      "be": "Выгляд і папярэдні прагляд старонкі аплаты"
+    }
+  },
+  {
+    "key": "profile_page.editor.section.donate.title",
+    "values": {
+      "ru": "Оформление доната",
+      "en": "Donation look",
+      "uk": "Вигляд донатів",
+      "be": "Выгляд данатаў"
+    }
+  },
+  {
+    "key": "profile_page.editor.section.links.desc",
+    "values": {
+      "ru": "Текст о вас и ссылки с иконками сайтов",
+      "en": "Your description and links with site icons",
+      "uk": "Ваш опис і посилання зі значками сайтів",
+      "be": "Ваша апісанне і спасылкі са значкамі сайтаў"
+    }
+  },
+  {
+    "key": "profile_page.editor.section.links.title",
+    "values": {
+      "ru": "Описание и ссылки",
+      "en": "About & links",
+      "uk": "Про себе й посилання",
+      "be": "Пра мяне і спасылкі"
+    }
+  },
+  {
+    "key": "profile_page.editor.section.profile.desc",
+    "values": {
+      "ru": "Главный блок на странице /@ваш_логин",
+      "en": "The main block on /@your_login",
+      "uk": "Основний блок на /@your_login",
+      "be": "Асноўны блок на /@your_login"
+    }
+  },
+  {
+    "key": "profile_page.editor.section.profile.title",
+    "values": {
+      "ru": "Шаблон профиля",
+      "en": "Profile template",
+      "uk": "Шаблон профілю",
+      "be": "Шаблон профілю"
+    }
+  },
+  {
+    "key": "profile_page.editor.section.style.desc",
+    "values": {
+      "ru": "Палитра, анимация и фон страницы",
+      "en": "Palette, animation and page background",
+      "uk": "Палітра, анімація та фон сторінки",
+      "be": "Палітра, анімацыя і фон старонкі"
+    }
+  },
+  {
+    "key": "profile_page.editor.section.style.title",
+    "values": {
+      "ru": "Стиль",
+      "en": "Style",
+      "uk": "Стиль",
+      "be": "Стыль"
+    }
+  },
+  {
+    "key": "profile_page.editor.sections",
+    "values": {
+      "ru": "Разделы редактора",
+      "en": "Editor sections",
+      "uk": "Розділи редактора",
+      "be": "Раздзелы рэдактара"
+    }
+  },
+  {
+    "key": "profile_page.editor.seed_auto",
+    "values": {
+      "ru": "Как в теме посетителя",
+      "en": "Follows the visitor's theme",
+      "uk": "Відповідає темі відвідувача",
+      "be": "Паводле тэмы наведвальніка"
+    }
+  },
+  {
+    "key": "profile_page.editor.seed_color",
+    "values": {
+      "ru": "Исходный цвет MD3",
+      "en": "MD3 seed color",
+      "uk": "Вихідний колір MD3",
+      "be": "Зыходны колер MD3"
+    }
+  },
+  {
+    "key": "profile_page.editor.seed_reset",
+    "values": {
+      "ru": "Сбросить",
+      "en": "Reset",
+      "uk": "Скинути",
+      "be": "Скінуць"
+    }
+  },
+  {
+    "key": "profile_page.editor.subtitle",
+    "values": {
+      "ru": "Настройте публичный профиль, очередь и страницу доната в одном месте. Шаблоны безопасны: без скриптов, обработчиков и внешних встраиваний.",
+      "en": "Set up your public profile, queue and donation page in one place. Templates are safe: no scripts, handlers or external embeds.",
+      "uk": "Налаштуйте публічний профіль, чергу та сторінку донатів в одному місці. Шаблони безпечні: без скриптів, обробників і зовнішніх вставок.",
+      "be": "Наладзьце публічны профіль, чаргу і старонку данатаў у адным месцы. Шаблоны бяспечныя: без скрыптоў, апрацоўшчыкаў або знешніх убудаваных элементаў."
+    }
+  },
+  {
+    "key": "profile_page.editor.template",
+    "values": {
+      "ru": "Содержимое шаблона",
+      "en": "Template content",
+      "uk": "Вміст шаблону",
+      "be": "Змесціва шаблона"
+    }
+  },
+  {
+    "key": "profile_page.editor.template_desc",
+    "values": {
+      "ru": "Markdown и безопасный HTML. Изображения для шаблона выбираются в общей медиатеке.",
+      "en": "Markdown and safe HTML. Template images are picked from the shared media library.",
+      "uk": "Markdown і безпечний HTML. Зображення шаблону вибираються зі спільної медіатеки.",
+      "be": "Markdown і бяспечны HTML. Выявы шаблона выбіраюцца з агульнай медыятэкі."
+    }
+  },
+  {
+    "key": "profile_page.editor.template_hint",
+    "values": {
+      "ru": "Доступны Markdown, безопасный HTML и классы sp-*: sp-card, sp-row, sp-grid, sp-badge, sp-anim-float…",
+      "en": "Markdown, safe HTML and sp-* classes are supported: sp-card, sp-row, sp-grid, sp-badge, sp-anim-float…",
+      "uk": "Підтримуються Markdown, безпечний HTML і класи sp-*: sp-card, sp-row, sp-grid, sp-badge, sp-anim-float…",
+      "be": "Падтрымліваюцца Markdown, бяспечны HTML і класы sp-*: sp-card, sp-row, sp-grid, sp-badge, sp-anim-float…"
+    }
+  },
+  {
+    "key": "profile_page.editor.template_title",
+    "values": {
+      "ru": "Шаблон",
+      "en": "Template",
+      "uk": "Шаблон",
+      "be": "Шаблон"
+    }
+  },
+  {
+    "key": "profile_page.editor.title",
+    "values": {
+      "ru": "Страница канала",
+      "en": "Channel page",
+      "uk": "Сторінка каналу",
+      "be": "Старонка канала"
+    }
+  },
+  {
+    "key": "profile_page.editor.variables",
+    "values": {
+      "ru": "Переменные шаблона",
+      "en": "Template variables",
+      "uk": "Змінні шаблону",
+      "be": "Зменныя шаблона"
+    }
+  },
+  {
+    "key": "profile_page.editor.violation.event_handler",
+    "values": {
+      "ru": "обработчики событий (on…=)",
+      "en": "event handlers (on…=)",
+      "uk": "обробники подій (on…=)",
+      "be": "апрацоўшчыкі падзей (on…=)"
+    }
+  },
+  {
+    "key": "profile_page.editor.violation.external_css_url",
+    "values": {
+      "ru": "CSS url() не на ваши загрузки",
+      "en": "CSS url() pointing outside your uploads",
+      "uk": "CSS url(), що вказує за межі ваших завантажень",
+      "be": "CSS url(), які вядзе па-за вашы загрузкі"
+    }
+  },
+  {
+    "key": "profile_page.editor.violation.forbidden_tag",
+    "values": {
+      "ru": "скрипты, iframe или встраивания",
+      "en": "scripts, iframes or embeds",
+      "uk": "скрипти, iframe або вставки",
+      "be": "скрыпты, iframe або ўбудаваныя элементы"
+    }
+  },
+  {
+    "key": "profile_page.editor.workspace_kicker",
+    "values": {
+      "ru": "Редактор публичной страницы",
+      "en": "Public page editor",
+      "uk": "Редактор публічної сторінки",
+      "be": "Рэдактар публічнай старонкі"
+    }
+  },
+  {
+    "key": "profile.add_to_blacklist",
+    "values": {
+      "ru": "Добавить в чёрный список",
+      "en": "Add to blacklist",
+      "uk": "Додати до чорного списку",
+      "be": "Дадаць у чорны спіс"
+    }
+  },
+  {
+    "key": "profile.add_to_whitelist",
+    "values": {
+      "ru": "Добавить в белый список",
+      "en": "Add to whitelist",
+      "uk": "Додати до білого списку",
+      "be": "Дадаць у белы спіс"
+    }
+  },
+  {
+    "key": "profile.administration",
+    "values": {
+      "ru": "Администрация",
+      "en": "Administration",
+      "uk": "Адміністрування",
+      "be": "Адміністраванне"
+    }
+  },
+  {
+    "key": "profile.blacklist",
+    "values": {
+      "ru": "Чёрный список",
+      "en": "Blacklist",
+      "uk": "Чорний список",
+      "be": "Чорны спіс"
+    }
+  },
+  {
+    "key": "profile.bot_commands",
+    "values": {
+      "ru": "Команды бота",
+      "en": "Bot commands",
+      "uk": "Команди бота",
+      "be": "Каманды бота"
+    }
+  },
+  {
+    "key": "profile.bot_commands_desc",
+    "values": {
+      "ru": "Команды чата и ответы бота",
+      "en": "Chat commands and bot replies",
+      "uk": "Команди чату й відповіді бота",
+      "be": "Каманды чата і адказы бота"
+    }
+  },
+  {
+    "key": "profile.collections",
+    "values": {
+      "ru": "Коллекции",
+      "en": "Collections",
+      "uk": "Колекції",
+      "be": "Калекцыі"
+    }
+  },
+  {
+    "key": "profile.collections_desc",
+    "values": {
+      "ru": "Плейлисты и сохраненные музыкальные подборки",
+      "en": "Playlists and saved music compilations",
+      "uk": "Списки відтворення та збережені музичні добірки",
+      "be": "Плэйлісты і захаваныя музычныя падборкі"
+    }
+  },
+  {
+    "key": "profile.copy_link",
+    "values": {
+      "ru": "Скопировать ссылку",
+      "en": "Copy link",
+      "uk": "Копіювати посилання",
+      "be": "Скапіраваць спасылку"
+    }
+  },
+  {
+    "key": "profile.dialogs.ban_btn",
+    "values": {
+      "ru": "Заблокировать",
+      "en": "Ban",
+      "uk": "Заблокувати",
+      "be": "Заблакіраваць"
+    }
+  },
+  {
+    "key": "profile.dialogs.ban_reason",
+    "values": {
+      "ru": "Нарушение правил",
+      "en": "Rules violation",
+      "uk": "Порушення правил",
+      "be": "Парушэнне правілаў"
+    }
+  },
+  {
+    "key": "profile.dialogs.ban_status_error",
+    "values": {
+      "ru": "Не удалось изменить статус блокировки.",
+      "en": "Failed to change ban status.",
+      "uk": "Не вдалося змінити статус блокування.",
+      "be": "Не ўдалося змяніць стан блакіроўкі."
+    }
+  },
+  {
+    "key": "profile.dialogs.ban_success",
+    "values": {
+      "ru": "Пользователь успешно заблокирован",
+      "en": "User banned successfully",
+      "uk": "Користувача успішно заблоковано",
+      "be": "Карыстальнік паспяхова заблакіраваны"
+    }
+  },
+  {
+    "key": "profile.dialogs.ban_title",
+    "values": {
+      "ru": "Глобальная блокировка аккаунта",
+      "en": "Global account ban",
+      "uk": "Глобальне блокування облікового запису",
+      "be": "Глабальная блакіроўка ўліковага запісу"
+    }
+  },
+  {
+    "key": "profile.dialogs.blacklist_add_effect1",
+    "values": {
+      "ru": "Пользователь будет добавлен в ваш чёрный список.",
+      "en": "The user will be added to your blacklist.",
+      "uk": "Користувача буде додано до вашого чорного списку.",
+      "be": "Карыстальнік будзе дададзены ў ваш чорны спіс."
+    }
+  },
+  {
+    "key": "profile.dialogs.blacklist_add_effect2",
+    "values": {
+      "ru": "При включённом музыкальном заказе его заказы будут отклоняться.",
+      "en": "When song requests are enabled, their orders will be rejected.",
+      "uk": "Коли замовлення пісень увімкнено, його замовлення відхилятимуться.",
+      "be": "Калі заказы песень уключаны, яго заказы будуць адхіляцца."
+    }
+  },
+  {
+    "key": "profile.dialogs.blacklist_add_title",
+    "values": {
+      "ru": "Добавление в чёрный список",
+      "en": "Add to blacklist",
+      "uk": "Додати до чорного списку",
+      "be": "Дадаць у чорны спіс"
+    }
+  },
+  {
+    "key": "profile.dialogs.blacklist_remove_effect",
+    "values": {
+      "ru": "Пользователь снова сможет заказывать треки, если это разрешено настройками канала.",
+      "en": "The user will be able to order tracks again if channel settings allow it.",
+      "uk": "Користувач знову зможе замовляти треки, якщо це дозволяють налаштування каналу.",
+      "be": "Карыстальнік зноў зможа заказваць трэкі, калі гэта дазваляюць налады канала."
+    }
+  },
+  {
+    "key": "profile.dialogs.blacklist_remove_title",
+    "values": {
+      "ru": "Удаление из чёрного списка",
+      "en": "Remove from blacklist",
+      "uk": "Видалити з чорного списку",
+      "be": "Выдаліць з чорнага спіса"
+    }
+  },
+  {
+    "key": "profile.dialogs.unban_btn",
+    "values": {
+      "ru": "Разблокировать",
+      "en": "Unban",
+      "uk": "Розблокувати",
+      "be": "Разблакіраваць"
+    }
+  },
+  {
+    "key": "profile.dialogs.unban_success",
+    "values": {
+      "ru": "Пользователь успешно разблокирован",
+      "en": "User unbanned successfully",
+      "uk": "Користувача успішно розблоковано",
+      "be": "Карыстальнік паспяхова разблакіраваны"
+    }
+  },
+  {
+    "key": "profile.dialogs.unban_title",
+    "values": {
+      "ru": "Разблокировка аккаунта",
+      "en": "Unban account",
+      "uk": "Розблокувати обліковий запис",
+      "be": "Разблакіраваць уліковы запіс"
+    }
+  },
+  {
+    "key": "profile.dialogs.whitelist_add_effect1",
+    "values": {
+      "ru": "Пользователь будет добавлен в ваш белый список.",
+      "en": "The user will be added to your whitelist.",
+      "uk": "Користувача буде додано до вашого білого списку.",
+      "be": "Карыстальнік будзе дададзены ў ваш белы спіс."
+    }
+  },
+  {
+    "key": "profile.dialogs.whitelist_add_effect2",
+    "values": {
+      "ru": "При включённом режиме доступа «Белый список» он сможет заказывать треки.",
+      "en": "When the “Whitelist” access mode is enabled, they will be able to order tracks.",
+      "uk": "Коли ввімкнено режим доступу «Білий список», користувач зможе замовляти треки.",
+      "be": "Калі ўключаны рэжым доступу «Белы спіс», ён зможа заказваць трэкі."
+    }
+  },
+  {
+    "key": "profile.dialogs.whitelist_add_title",
+    "values": {
+      "ru": "Добавление в белый список",
+      "en": "Add to whitelist",
+      "uk": "Додати до білого списку",
+      "be": "Дадаць у белы спіс"
+    }
+  },
+  {
+    "key": "profile.dialogs.whitelist_remove_effect",
+    "values": {
+      "ru": "Пользователь будет удалён из вашего белого списка.",
+      "en": "The user will be removed from your whitelist.",
+      "uk": "Користувача буде видалено з вашого білого списку.",
+      "be": "Карыстальнік будзе выдалены з вашага белага спіса."
+    }
+  },
+  {
+    "key": "profile.dialogs.whitelist_remove_title",
+    "values": {
+      "ru": "Удаление из белого списка",
+      "en": "Remove from whitelist",
+      "uk": "Видалити з білого списку",
+      "be": "Выдаліць з белага спіса"
+    }
+  },
+  {
+    "key": "profile.favorites",
+    "values": {
+      "ru": "Понравившиеся",
+      "en": "Liked tracks",
+      "uk": "Уподобані треки",
+      "be": "Трэкі, якія спадабаліся"
+    }
+  },
+  {
+    "key": "profile.global_ban_account",
+    "values": {
+      "ru": "Глобальная блокировка",
+      "en": "Global Ban",
+      "uk": "Глобальне блокування",
+      "be": "Глабальная блакіроўка"
+    }
+  },
+  {
+    "key": "profile.integrations_configure",
+    "values": {
+      "ru": "Настроить",
+      "en": "Configure",
+      "uk": "Налаштувати",
+      "be": "Наладзіць"
+    }
+  },
+  {
+    "key": "profile.integrations_connected",
+    "values": {
+      "ru": "Подключено {{count}} из {{total}}",
+      "en": "{{count}} of {{total}} connected",
+      "uk": "Підключено {{count}} із {{total}}",
+      "be": "Падключана {{count}} з {{total}}"
+    }
+  },
+  {
+    "key": "profile.liked",
+    "values": {
+      "ru": "Понравившиеся",
+      "en": "Liked",
+      "uk": "Уподобане",
+      "be": "Спадабаліся"
+    }
+  },
+  {
+    "key": "profile.liked_desc_other",
+    "values": {
+      "ru": "Список композиций пользователя, отмеченных сердечком",
+      "en": "Tracks this user marked with a heart",
+      "uk": "Треки, які цей користувач позначив сердечком",
+      "be": "Трэкі, якія гэты карыстальнік пазначыў сэрцам"
+    }
+  },
+  {
+    "key": "profile.liked_desc_self",
+    "values": {
+      "ru": "Список ваших композиций, отмеченных сердечком",
+      "en": "Tracks you marked with a heart",
+      "uk": "Треки, які ви позначили сердечком",
+      "be": "Трэкі, якія вы пазначылі сэрцам"
+    }
+  },
+  {
+    "key": "profile.link_copied",
+    "values": {
+      "ru": "Ссылка скопирована",
+      "en": "Link copied",
+      "uk": "Посилання скопійовано",
+      "be": "Спасылка скапіравана"
+    }
+  },
+  {
+    "key": "profile.link_copy_failed",
+    "values": {
+      "ru": "Не удалось скопировать ссылку",
+      "en": "Could not copy the link",
+      "uk": "Не вдалося скопіювати посилання",
+      "be": "Не ўдалося скапіраваць спасылку"
+    }
+  },
+  {
+    "key": "profile.logout",
+    "values": {
+      "ru": "Выйти из аккаунта",
+      "en": "Logout",
+      "uk": "Вийти",
+      "be": "Выйсці"
+    }
+  },
+  {
+    "key": "profile.logout_desc",
+    "values": {
+      "ru": "Завершить текущий сеанс авторизации Twitch",
+      "en": "End current Twitch authorization session",
+      "uk": "Завершити поточний сеанс авторизації Twitch",
+      "be": "Завяршыць бягучы сеанс аўтарызацыі Twitch"
+    }
+  },
+  {
+    "key": "profile.monitored",
+    "values": {
+      "ru": "Отслеживаемые",
+      "en": "Monitored",
+      "uk": "Відстежується",
+      "be": "Адсочваецца"
+    }
+  },
+  {
+    "key": "profile.not_authorized",
+    "values": {
+      "ru": "Не авторизован на сайте",
+      "en": "Not authorized on the site",
+      "uk": "Не авторизовано на сайті",
+      "be": "Не аўтарызаваны на сайце"
+    }
+  },
+  {
+    "key": "profile.personal_cabinet",
+    "values": {
+      "ru": "Личный кабинет",
+      "en": "Personal Cabinet",
+      "uk": "Особистий кабінет",
+      "be": "Асабісты кабінет"
+    }
+  },
+  {
+    "key": "profile.playlists",
+    "values": {
+      "ru": "Плейлисты",
+      "en": "Playlists",
+      "uk": "Списки відтворення",
+      "be": "Плэйлісты"
+    }
+  },
+  {
+    "key": "profile.public_queue_link",
+    "values": {
+      "ru": "Публичная ссылка на очередь",
+      "en": "Public queue link",
+      "uk": "Публічне посилання на чергу",
+      "be": "Публічная спасылка на чаргу"
+    }
+  },
+  {
+    "key": "profile.quick_nav",
+    "values": {
+      "ru": "Быстрая навигация",
+      "en": "Quick Navigation",
+      "uk": "Швидка навігація",
+      "be": "Хуткая навігацыя"
+    }
+  },
+  {
+    "key": "profile.remove_from_blacklist",
+    "values": {
+      "ru": "Удалить из чёрного списка",
+      "en": "Remove from blacklist",
+      "uk": "Видалити з чорного списку",
+      "be": "Выдаліць з чорнага спіса"
+    }
+  },
+  {
+    "key": "profile.remove_from_whitelist",
+    "values": {
+      "ru": "Удалить из белого списка",
+      "en": "Remove from whitelist",
+      "uk": "Видалити з білого списку",
+      "be": "Выдаліць з белага спіса"
+    }
+  },
+  {
+    "key": "profile.reward_transactions",
+    "values": {
+      "ru": "Транзакции наград",
+      "en": "Reward Transactions",
+      "uk": "Транзакції винагород",
+      "be": "Транзакцыі ўзнагарод"
+    }
+  },
+  {
+    "key": "profile.reward_transactions_desc",
+    "values": {
+      "ru": "История выкупов баллов Twitch",
+      "en": "Twitch channel points redemption history",
+      "uk": "Історія активацій за бали каналу Twitch",
+      "be": "Гісторыя актывацый за балы канала Twitch"
+    }
+  },
+  {
+    "key": "profile.role_bot",
+    "values": {
+      "ru": "Бот",
+      "en": "Bot",
+      "uk": "Бот",
+      "be": "Бот"
+    }
+  },
+  {
+    "key": "profile.role_manager",
+    "values": {
+      "ru": "Менеджер",
+      "en": "Manager",
+      "uk": "Менеджер",
+      "be": "Кіраўнік"
+    }
+  },
+  {
+    "key": "profile.role_support",
+    "values": {
+      "ru": "Техническая поддержка",
+      "en": "Support",
+      "uk": "Підтримка",
+      "be": "Падтрымка"
+    }
+  },
+  {
+    "key": "profile.settings",
+    "values": {
+      "ru": "Настройки",
+      "en": "Settings",
+      "uk": "Налаштування",
+      "be": "Налады"
+    }
+  },
+  {
+    "key": "profile.settings_desc",
+    "values": {
+      "ru": "Управление функциями бота, лимитами и правами",
+      "en": "Manage bot features, limits and permissions",
+      "uk": "Керуйте функціями бота, обмеженнями та правами",
+      "be": "Кіраванне функцыямі бота, абмежаваннямі і правамі"
+    }
+  },
+  {
+    "key": "profile.song_history",
+    "values": {
+      "ru": "История песен",
+      "en": "Song History",
+      "uk": "Історія пісень",
+      "be": "Гісторыя песень"
+    }
+  },
+  {
+    "key": "profile.song_history_desc",
+    "values": {
+      "ru": "Архив недавно прослушанных композиций",
+      "en": "Archive of recently played songs",
+      "uk": "Архів нещодавно відтворених пісень",
+      "be": "Архіў нядаўна прайграных песень"
+    }
+  },
+  {
+    "key": "profile.stat_history",
+    "values": {
+      "ru": "В истории",
+      "en": "In history",
+      "uk": "В історії",
+      "be": "У гісторыі"
+    }
+  },
+  {
+    "key": "profile.stat_ordered",
+    "values": {
+      "ru": "Заказано треков",
+      "en": "Tracks requested",
+      "uk": "Замовлено треків",
+      "be": "Заказана трэкаў"
+    }
+  },
+  {
+    "key": "profile.stats_title",
+    "values": {
+      "ru": "Статистика",
+      "en": "Statistics",
+      "uk": "Статистика",
+      "be": "Статыстыка"
+    }
+  },
+  {
+    "key": "profile.track_queue",
+    "values": {
+      "ru": "Очередь треков",
+      "en": "Track Queue",
+      "uk": "Черга треків",
+      "be": "Чарга трэкаў"
+    }
+  },
+  {
+    "key": "profile.track_queue_desc",
+    "values": {
+      "ru": "Просмотр текущих музыкальных заказов",
+      "en": "View current music requests",
+      "uk": "Переглянути поточні музичні замовлення",
+      "be": "Прагляд бягучых музычных заказаў"
+    }
+  },
+  {
+    "key": "profile.twitch_channel",
+    "values": {
+      "ru": "Twitch канал",
+      "en": "Twitch channel",
+      "uk": "Канал Twitch",
+      "be": "Канал Twitch"
+    }
+  },
+  {
+    "key": "profile.unban_account",
+    "values": {
+      "ru": "Разблокировать аккаунт",
+      "en": "Unban Account",
+      "uk": "Розблокувати обліковий запис",
+      "be": "Разблакіраваць уліковы запіс"
+    }
+  },
+  {
+    "key": "profile.user_information",
+    "values": {
+      "ru": "Информация о пользователе",
+      "en": "User Information",
+      "uk": "Інформація про користувача",
+      "be": "Звесткі пра карыстальніка"
+    }
+  }
+]

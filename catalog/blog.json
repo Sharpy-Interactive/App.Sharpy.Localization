@@ -1,0 +1,4160 @@
+[
+  {
+    "key": "blog.all_tags",
+    "values": {
+      "ru": "Все посты",
+      "en": "All posts",
+      "uk": "Усі дописи",
+      "be": "Усе публікацыі"
+    }
+  },
+  {
+    "key": "blog.back_to_feed",
+    "values": {
+      "ru": "В ленту",
+      "en": "Back to feed",
+      "uk": "Назад до стрічки",
+      "be": "Назад да стужкі"
+    }
+  },
+  {
+    "key": "blog.back_to_messages",
+    "values": {
+      "ru": "Назад к сообщениям",
+      "en": "Back to messages",
+      "uk": "Назад до повідомлень",
+      "be": "Назад да паведамленняў"
+    }
+  },
+  {
+    "key": "blog.brand",
+    "values": {
+      "ru": "Блог",
+      "en": "Blog",
+      "uk": "Блог",
+      "be": "Блог"
+    }
+  },
+  {
+    "key": "blog.card.comment",
+    "values": {
+      "ru": "Комментировать",
+      "en": "Comment",
+      "uk": "Коментувати",
+      "be": "Каментаваць"
+    }
+  },
+  {
+    "key": "blog.card.comment_placeholder",
+    "values": {
+      "ru": "Написать комментарий",
+      "en": "Write a comment",
+      "uk": "Написати коментар",
+      "be": "Напішыце каментарый"
+    }
+  },
+  {
+    "key": "blog.card.comment_sent",
+    "values": {
+      "ru": "Комментарий отправлен",
+      "en": "Comment sent",
+      "uk": "Коментар надіслано",
+      "be": "Каментарый адпраўлены"
+    }
+  },
+  {
+    "key": "blog.card.copy_link",
+    "values": {
+      "ru": "Скопировать ссылку",
+      "en": "Copy link",
+      "uk": "Копіювати посилання",
+      "be": "Скапіраваць спасылку"
+    }
+  },
+  {
+    "key": "blog.card.link_copied",
+    "values": {
+      "ru": "Ссылка скопирована",
+      "en": "Link copied",
+      "uk": "Посилання скопійовано",
+      "be": "Спасылка скапіравана"
+    }
+  },
+  {
+    "key": "blog.card.more",
+    "values": {
+      "ru": "Ещё",
+      "en": "More",
+      "uk": "Більше",
+      "be": "Яшчэ"
+    }
+  },
+  {
+    "key": "blog.card.open",
+    "values": {
+      "ru": "Открыть пост",
+      "en": "Open post",
+      "uk": "Відкрити допис",
+      "be": "Адкрыць публікацыю"
+    }
+  },
+  {
+    "key": "blog.card.open_author",
+    "values": {
+      "ru": "Страница автора",
+      "en": "Creator page",
+      "uk": "Сторінка автора",
+      "be": "Старонка аўтара"
+    }
+  },
+  {
+    "key": "blog.card.react",
+    "values": {
+      "ru": "Реакция",
+      "en": "React",
+      "uk": "Залишити реакцію",
+      "be": "Рэагаваць"
+    }
+  },
+  {
+    "key": "blog.card.share",
+    "values": {
+      "ru": "Скопировать ссылку",
+      "en": "Copy link",
+      "uk": "Копіювати посилання",
+      "be": "Скапіраваць спасылку"
+    }
+  },
+  {
+    "key": "blog.catalog.open",
+    "values": {
+      "ru": "Открыть каталог",
+      "en": "Open catalog",
+      "uk": "Відкрити каталог",
+      "be": "Адкрыць каталог"
+    }
+  },
+  {
+    "key": "blog.catalog.text",
+    "values": {
+      "ru": "Находите новых авторов по темам и тегам",
+      "en": "Discover new creators by topic and tag",
+      "uk": "Знаходьте нових авторів за темою й тегом",
+      "be": "Адкрывайце новых аўтараў па тэмах і тэгах"
+    }
+  },
+  {
+    "key": "blog.catalog.title",
+    "values": {
+      "ru": "Каталог авторов",
+      "en": "Creators catalog",
+      "uk": "Каталог авторів",
+      "be": "Каталог аўтараў"
+    }
+  },
+  {
+    "key": "blog.channel.about",
+    "values": {
+      "ru": "Об авторе",
+      "en": "About",
+      "uk": "Про канал",
+      "be": "Пра канал"
+    }
+  },
+  {
+    "key": "blog.channel.chat",
+    "values": {
+      "ru": "Чат",
+      "en": "Chat",
+      "uk": "Чат",
+      "be": "Чат"
+    }
+  },
+  {
+    "key": "blog.channel.no_results",
+    "values": {
+      "ru": "По запросу «{q}» ничего не найдено",
+      "en": "Nothing found for “{q}”",
+      "uk": "За запитом «{q}» нічого не знайдено",
+      "be": "Нічога не знойдзена для «{q}»"
+    }
+  },
+  {
+    "key": "blog.channel.search",
+    "values": {
+      "ru": "Поиск по каналу",
+      "en": "Search this channel",
+      "uk": "Пошук на цьому каналі",
+      "be": "Пошук на гэтым канале"
+    }
+  },
+  {
+    "key": "blog.channel.sort_newest",
+    "values": {
+      "ru": "Сначала новые",
+      "en": "Newest first",
+      "uk": "Спочатку нові",
+      "be": "Спачатку новыя"
+    }
+  },
+  {
+    "key": "blog.channel.sort_oldest",
+    "values": {
+      "ru": "Сначала старые",
+      "en": "Oldest first",
+      "uk": "Спочатку старі",
+      "be": "Спачатку старыя"
+    }
+  },
+  {
+    "key": "blog.channel.tab_feed",
+    "values": {
+      "ru": "Лента",
+      "en": "Feed",
+      "uk": "Стрічка",
+      "be": "Стужка"
+    }
+  },
+  {
+    "key": "blog.channel.tab_media",
+    "values": {
+      "ru": "Медиа",
+      "en": "Media",
+      "uk": "Медіа",
+      "be": "Медыя"
+    }
+  },
+  {
+    "key": "blog.channel.tab_showcase",
+    "values": {
+      "ru": "Витрина",
+      "en": "Showcase",
+      "uk": "Вітрина",
+      "be": "Вітрына"
+    }
+  },
+  {
+    "key": "blog.comments_count",
+    "values": {
+      "ru": "Комментарии: {{count}}",
+      "en": "Comments: {{count}}",
+      "uk": "Коментарів: {{count}}",
+      "be": "Каментарыі: {{count}}"
+    }
+  },
+  {
+    "key": "blog.comments.delete_confirm",
+    "values": {
+      "ru": "Удалить комментарий?",
+      "en": "Delete the comment?",
+      "uk": "Видалити коментар?",
+      "be": "Выдаліць каментарый?"
+    }
+  },
+  {
+    "key": "blog.comments.deleted",
+    "values": {
+      "ru": "Комментарий удалён",
+      "en": "Comment deleted",
+      "uk": "Коментар видалено",
+      "be": "Каментарый выдалены"
+    }
+  },
+  {
+    "key": "blog.comments.edit",
+    "values": {
+      "ru": "Изменить",
+      "en": "Edit",
+      "uk": "Редагувати",
+      "be": "Рэдагаваць"
+    }
+  },
+  {
+    "key": "blog.comments.edited",
+    "values": {
+      "ru": "изменён",
+      "en": "edited",
+      "uk": "відредаговано",
+      "be": "зменена"
+    }
+  },
+  {
+    "key": "blog.comments.empty",
+    "values": {
+      "ru": "Пока нет комментариев. Будьте первым!",
+      "en": "No comments yet. Be the first!",
+      "uk": "Коментарів ще немає. Будьте першим!",
+      "be": "Пакуль няма каментарыяў. Будзьце першымі!"
+    }
+  },
+  {
+    "key": "blog.comments.loading",
+    "values": {
+      "ru": "Загрузка…",
+      "en": "Loading…",
+      "uk": "Завантаження…",
+      "be": "Загрузка…"
+    }
+  },
+  {
+    "key": "blog.comments.placeholder",
+    "values": {
+      "ru": "Напишите комментарий",
+      "en": "Write a comment",
+      "uk": "Написати коментар",
+      "be": "Напішыце каментарый"
+    }
+  },
+  {
+    "key": "blog.comments.reply",
+    "values": {
+      "ru": "Ответить",
+      "en": "Reply",
+      "uk": "Відповісти",
+      "be": "Адказаць"
+    }
+  },
+  {
+    "key": "blog.comments.reply_to",
+    "values": {
+      "ru": "Ответ для {{name}}",
+      "en": "Reply to {{name}}",
+      "uk": "Відповісти {{name}}",
+      "be": "Адказ для {{name}}"
+    }
+  },
+  {
+    "key": "blog.comments.send",
+    "values": {
+      "ru": "Отправить",
+      "en": "Send",
+      "uk": "Надіслати",
+      "be": "Адправіць"
+    }
+  },
+  {
+    "key": "blog.comments.sign_in",
+    "values": {
+      "ru": "Войдите, чтобы ставить реакции и комментировать",
+      "en": "Sign in to react and comment",
+      "uk": "Увійдіть, щоб залишати реакції та коментарі",
+      "be": "Увайдзіце, каб пакідаць рэакцыі і каментарыі"
+    }
+  },
+  {
+    "key": "blog.comments.title",
+    "values": {
+      "ru": "Комментарии",
+      "en": "Comments",
+      "uk": "Коментарі",
+      "be": "Каментарыі"
+    }
+  },
+  {
+    "key": "blog.comments.title_count",
+    "values": {
+      "ru": "Комментарии: {{count}}",
+      "en": "Comments: {{count}}",
+      "uk": "Коментарів: {{count}}",
+      "be": "Каментарыі: {{count}}"
+    }
+  },
+  {
+    "key": "blog.composer.back",
+    "values": {
+      "ru": "Назад в студию",
+      "en": "Back to studio",
+      "uk": "Назад до студії",
+      "be": "Назад да студыі"
+    }
+  },
+  {
+    "key": "blog.composer.moved_to_drafts",
+    "values": {
+      "ru": "Пост снова в черновиках",
+      "en": "The post is back in drafts",
+      "uk": "Допис повернуто до чернеток",
+      "be": "Публікацыя вернута ў чарнавікі"
+    }
+  },
+  {
+    "key": "blog.composer.publishing",
+    "values": {
+      "ru": "Публикуем пост",
+      "en": "Publishing a post",
+      "uk": "Публікація допису",
+      "be": "Публікацыя допісу"
+    }
+  },
+  {
+    "key": "blog.composer.state.dirty",
+    "values": {
+      "ru": "Есть несохранённые изменения…",
+      "en": "Unsaved changes…",
+      "uk": "Незбережені зміни…",
+      "be": "Незахаваныя змяненні…"
+    }
+  },
+  {
+    "key": "blog.composer.state.draft",
+    "values": {
+      "ru": "Черновик · изменения сохраняются автоматически",
+      "en": "Draft · changes save automatically",
+      "uk": "Чернетка · зміни зберігаються автоматично",
+      "be": "Чарнавік · змяненні захоўваюцца аўтаматычна"
+    }
+  },
+  {
+    "key": "blog.composer.state.error",
+    "values": {
+      "ru": "Не удалось сохранить черновик – повторим при следующем изменении",
+      "en": "Couldn't save the draft – will retry on the next change",
+      "uk": "Не вдалося зберегти чернетку – повторимо під час наступної зміни",
+      "be": "Не ўдалося захаваць чарнавік – спроба паўторыцца пры наступным змяненні"
+    }
+  },
+  {
+    "key": "blog.composer.state.published",
+    "values": {
+      "ru": "Опубликован · нажмите «Обновить», чтобы применить изменения",
+      "en": "Published · press Update to apply changes",
+      "uk": "Опубліковано · натисніть «Оновити», щоб застосувати зміни",
+      "be": "Апублікавана · націсніце «Абнавіць», каб ужыць змяненні"
+    }
+  },
+  {
+    "key": "blog.composer.state.saved",
+    "values": {
+      "ru": "Черновик сохранён",
+      "en": "Draft saved",
+      "uk": "Чернетку збережено",
+      "be": "Чарнавік захаваны"
+    }
+  },
+  {
+    "key": "blog.composer.state.saving",
+    "values": {
+      "ru": "Сохраняем…",
+      "en": "Saving…",
+      "uk": "Збереження…",
+      "be": "Захаванне…"
+    }
+  },
+  {
+    "key": "blog.composer.title_needed",
+    "values": {
+      "ru": "Добавьте заголовок, чтобы опубликовать.",
+      "en": "Add a title to publish.",
+      "uk": "Додайте заголовок для публікації.",
+      "be": "Дадайце загаловак для публікацыі."
+    }
+  },
+  {
+    "key": "blog.composer.unpublishing",
+    "values": {
+      "ru": "Переносим пост в черновики",
+      "en": "Moving the post to drafts",
+      "uk": "Переміщення допису до чернеток",
+      "be": "Перанос публікацыі ў чарнавікі"
+    }
+  },
+  {
+    "key": "blog.composer.updated",
+    "values": {
+      "ru": "Пост обновлён",
+      "en": "Post updated",
+      "uk": "Допис оновлено",
+      "be": "Публікацыя абноўлена"
+    }
+  },
+  {
+    "key": "blog.dm_message.add_attachment",
+    "values": {
+      "ru": "Прикрепить из медиатеки",
+      "en": "Attach from media library",
+      "uk": "Прикріпити з медіатеки",
+      "be": "Далучыць з медыятэкі"
+    }
+  },
+  {
+    "key": "blog.dm_message.attachment_count",
+    "values": {
+      "ru": "Вложения: {{count}}",
+      "en": "Attachments: {{count}}",
+      "uk": "Вкладення: {{count}}",
+      "be": "Далучэнні: {{count}}"
+    }
+  },
+  {
+    "key": "blog.dm_message.attachment_limit",
+    "values": {
+      "ru": "До 5 файлов из медиатеки. Неподдерживаемые файлы пропущены.",
+      "en": "Up to 5 media-library files. Unsupported files were skipped.",
+      "uk": "До 5 файлів із медіатеки. Непідтримувані файли пропущено.",
+      "be": "Да 5 файлаў з медыятэкі. Непадтрыманыя файлы прапушчаны."
+    }
+  },
+  {
+    "key": "blog.dm_message.attachment_spoiler",
+    "values": {
+      "ru": "Спойлер для вложения: {{name}}",
+      "en": "Attachment spoiler: {{name}}",
+      "uk": "Спойлер для вкладення: {{name}}",
+      "be": "Спойлер для далучэння: {{name}}"
+    }
+  },
+  {
+    "key": "blog.dm_message.clear_selection",
+    "values": {
+      "ru": "Снять выделение",
+      "en": "Clear selection",
+      "uk": "Зняти виділення",
+      "be": "Зняць вылучэнне"
+    }
+  },
+  {
+    "key": "blog.dm_message.close_chat",
+    "values": {
+      "ru": "Закрыть чат",
+      "en": "Close chat",
+      "uk": "Закрити чат",
+      "be": "Закрыць чат"
+    }
+  },
+  {
+    "key": "blog.dm_message.close_player",
+    "values": {
+      "ru": "Закрыть плеер",
+      "en": "Close player",
+      "uk": "Закрити плеєр",
+      "be": "Закрыць плэер"
+    }
+  },
+  {
+    "key": "blog.dm_message.copied",
+    "values": {
+      "ru": "Текст скопирован",
+      "en": "Text copied",
+      "uk": "Текст скопійовано",
+      "be": "Тэкст скапіяваны"
+    }
+  },
+  {
+    "key": "blog.dm_message.copy_selected",
+    "values": {
+      "ru": "Копировать выбранные сообщения",
+      "en": "Copy selected messages",
+      "uk": "Копіювати вибрані повідомлення",
+      "be": "Капіяваць выбраныя паведамленні"
+    }
+  },
+  {
+    "key": "blog.dm_message.copy_text",
+    "values": {
+      "ru": "Копировать текст",
+      "en": "Copy text",
+      "uk": "Копіювати текст",
+      "be": "Капіяваць тэкст"
+    }
+  },
+  {
+    "key": "blog.dm_message.delete",
+    "values": {
+      "ru": "Удалить у всех",
+      "en": "Delete for everyone",
+      "uk": "Видалити для всіх",
+      "be": "Выдаліць для ўсіх"
+    }
+  },
+  {
+    "key": "blog.dm_message.delete_confirm",
+    "values": {
+      "ru": "Удалить выбранные сообщения ({{count}}) у обоих участников? Сведения об оплате сохранятся.",
+      "en": "Delete the selected messages ({{count}}) for both participants? Payment records will be retained.",
+      "uk": "Видалити вибрані повідомлення ({{count}}) в обох учасників? Відомості про оплату збережуться.",
+      "be": "Выдаліць выбраныя паведамленні ({{count}}) у абодвух удзельнікаў? Звесткі аб аплаце захаваюцца."
+    }
+  },
+  {
+    "key": "blog.dm_message.delete_partial",
+    "values": {
+      "ru": "Удалено {{removed}} из {{total}} сообщений.",
+      "en": "Deleted {{removed}} of {{total}} messages.",
+      "uk": "Видалено {{removed}} з {{total}} повідомлень.",
+      "be": "Выдалена {{removed}} з {{total}} паведамленняў."
+    }
+  },
+  {
+    "key": "blog.dm_message.delete_selected",
+    "values": {
+      "ru": "Удалить выбранные у всех",
+      "en": "Delete selected for everyone",
+      "uk": "Видалити вибрані для всіх",
+      "be": "Выдаліць выбраныя для ўсіх"
+    }
+  },
+  {
+    "key": "blog.dm_message.deleted",
+    "values": {
+      "ru": "Сообщение удалено",
+      "en": "Message deleted",
+      "uk": "Повідомлення видалено",
+      "be": "Паведамленне выдалена"
+    }
+  },
+  {
+    "key": "blog.dm_message.edit",
+    "values": {
+      "ru": "Редактировать",
+      "en": "Edit",
+      "uk": "Редагувати",
+      "be": "Рэдагаваць"
+    }
+  },
+  {
+    "key": "blog.dm_message.edited",
+    "values": {
+      "ru": "Изменено",
+      "en": "Edited",
+      "uk": "Змінено",
+      "be": "Зменена"
+    }
+  },
+  {
+    "key": "blog.dm_message.editing",
+    "values": {
+      "ru": "Редактирование сообщения",
+      "en": "Editing message",
+      "uk": "Редагування повідомлення",
+      "be": "Рэдагаванне паведамлення"
+    }
+  },
+  {
+    "key": "blog.dm_message.hide",
+    "values": {
+      "ru": "Удалить у себя",
+      "en": "Delete for me",
+      "uk": "Видалити в себе",
+      "be": "Выдаліць у сябе"
+    }
+  },
+  {
+    "key": "blog.dm_message.hide_attachment",
+    "values": {
+      "ru": "Скрыть вложение",
+      "en": "Hide attachment",
+      "uk": "Приховати вкладення",
+      "be": "Схаваць далучэнне"
+    }
+  },
+  {
+    "key": "blog.dm_message.hide_confirm",
+    "values": {
+      "ru": "Удалить выбранные сообщения ({{count}}) только из вашей переписки?",
+      "en": "Delete the selected messages ({{count}}) only from your conversation?",
+      "uk": "Видалити вибрані повідомлення ({{count}}) лише з вашої переписки?",
+      "be": "Выдаліць выбраныя паведамленні ({{count}}) толькі з вашай перапіскі?"
+    }
+  },
+  {
+    "key": "blog.dm_message.hide_selected",
+    "values": {
+      "ru": "Удалить выбранные у себя",
+      "en": "Delete selected for me",
+      "uk": "Видалити вибрані в себе",
+      "be": "Выдаліць выбраныя ў сябе"
+    }
+  },
+  {
+    "key": "blog.dm_message.hide_spoiler",
+    "values": {
+      "ru": "Скрыть спойлер",
+      "en": "Hide spoiler",
+      "uk": "Приховати спойлер",
+      "be": "Схаваць спойлер"
+    }
+  },
+  {
+    "key": "blog.dm_message.link_preview",
+    "values": {
+      "ru": "Предпросмотр",
+      "en": "Preview",
+      "uk": "Попередній перегляд",
+      "be": "Папярэдні прагляд"
+    }
+  },
+  {
+    "key": "blog.dm_message.message_actions",
+    "values": {
+      "ru": "Действия с сообщением",
+      "en": "Message actions",
+      "uk": "Дії з повідомленням",
+      "be": "Дзеянні з паведамленнем"
+    }
+  },
+  {
+    "key": "blog.dm_message.open_attachment",
+    "values": {
+      "ru": "Открыть вложение {{name}}",
+      "en": "Open attachment {{name}}",
+      "uk": "Відкрити вкладення {{name}}",
+      "be": "Адкрыць далучэнне {{name}}"
+    }
+  },
+  {
+    "key": "blog.dm_message.open_player",
+    "values": {
+      "ru": "Открыть плеер",
+      "en": "Open player",
+      "uk": "Відкрити плеєр",
+      "be": "Адкрыць плэер"
+    }
+  },
+  {
+    "key": "blog.dm_message.player_unavailable",
+    "values": {
+      "ru": "Этот трек недоступен для встраивания. Откройте оригинальную ссылку.",
+      "en": "This track cannot be embedded. Open the original link.",
+      "uk": "Цей трек недоступний для вбудовування. Відкрийте оригінальне посилання.",
+      "be": "Гэты трэк недаступны для ўбудавання. Адкрыйце арыгінальную спасылку."
+    }
+  },
+  {
+    "key": "blog.dm_message.read",
+    "values": {
+      "ru": "Прочитано",
+      "en": "Read",
+      "uk": "Прочитано",
+      "be": "Прачытана"
+    }
+  },
+  {
+    "key": "blog.dm_message.remove_attachment",
+    "values": {
+      "ru": "Удалить вложение {{name}}",
+      "en": "Remove attachment {{name}}",
+      "uk": "Видалити вкладення {{name}}",
+      "be": "Выдаліць далучэнне {{name}}"
+    }
+  },
+  {
+    "key": "blog.dm_message.reply",
+    "values": {
+      "ru": "Ответить",
+      "en": "Reply",
+      "uk": "Відповісти",
+      "be": "Адказаць"
+    }
+  },
+  {
+    "key": "blog.dm_message.reply_to",
+    "values": {
+      "ru": "Ответ: {{name}}",
+      "en": "Reply to {{name}}",
+      "uk": "Відповідь: {{name}}",
+      "be": "Адказ: {{name}}"
+    }
+  },
+  {
+    "key": "blog.dm_message.reveal_attachment",
+    "values": {
+      "ru": "Показать вложение под спойлером",
+      "en": "Reveal attachment spoiler",
+      "uk": "Показати вкладення під спойлером",
+      "be": "Паказаць далучэнне пад спойлерам"
+    }
+  },
+  {
+    "key": "blog.dm_message.reveal_spoiler",
+    "values": {
+      "ru": "Показать спойлер",
+      "en": "Reveal spoiler",
+      "uk": "Показати спойлер",
+      "be": "Паказаць спойлер"
+    }
+  },
+  {
+    "key": "blog.dm_message.select",
+    "values": {
+      "ru": "Выбрать сообщение",
+      "en": "Select message",
+      "uk": "Вибрати повідомлення",
+      "be": "Выбраць паведамленне"
+    }
+  },
+  {
+    "key": "blog.dm_message.selected",
+    "values": {
+      "ru": "Выбрано: {{count}}",
+      "en": "Selected: {{count}}",
+      "uk": "Вибрано: {{count}}",
+      "be": "Выбрана: {{count}}"
+    }
+  },
+  {
+    "key": "blog.dm_message.sent",
+    "values": {
+      "ru": "Отправлено",
+      "en": "Sent",
+      "uk": "Надіслано",
+      "be": "Адпраўлена"
+    }
+  },
+  {
+    "key": "blog.dm_message.spoiler_preview",
+    "values": {
+      "ru": "спойлер",
+      "en": "spoiler",
+      "uk": "спойлер",
+      "be": "спойлер"
+    }
+  },
+  {
+    "key": "blog.dm_message.track_preview",
+    "values": {
+      "ru": "Сниппет трека",
+      "en": "Track preview",
+      "uk": "Уривок треку",
+      "be": "Урывак трэка"
+    }
+  },
+  {
+    "key": "blog.dm_message.unavailable",
+    "values": {
+      "ru": "Исходное сообщение недоступно",
+      "en": "Original message unavailable",
+      "uk": "Початкове повідомлення недоступне",
+      "be": "Зыходнае паведамленне недаступнае"
+    }
+  },
+  {
+    "key": "blog.dm.chat_empty_title",
+    "values": {
+      "ru": "Начните диалог",
+      "en": "Start the conversation",
+      "uk": "Почніть розмову",
+      "be": "Пачніце размову"
+    }
+  },
+  {
+    "key": "blog.dm.conversation",
+    "values": {
+      "ru": "Диалог",
+      "en": "Conversation",
+      "uk": "Розмова",
+      "be": "Размова"
+    }
+  },
+  {
+    "key": "blog.dm.empty",
+    "values": {
+      "ru": "Диалогов пока нет",
+      "en": "No conversations yet",
+      "uk": "Розмов поки немає",
+      "be": "Размоў пакуль няма"
+    }
+  },
+  {
+    "key": "blog.dm.empty_hint",
+    "values": {
+      "ru": "Напишите автору со страницы его канала",
+      "en": "Message a creator from their channel page",
+      "uk": "Напишіть автору зі сторінки його каналу",
+      "be": "Напішыце аўтару з яго старонкі канала"
+    }
+  },
+  {
+    "key": "blog.dm.inbox_hint",
+    "values": {
+      "ru": "Личные диалоги",
+      "en": "Private conversations",
+      "uk": "Приватні розмови",
+      "be": "Прыватныя размовы"
+    }
+  },
+  {
+    "key": "blog.dm.keyboard_hint",
+    "values": {
+      "ru": "Enter — отправить, Shift+Enter — новая строка",
+      "en": "Enter — send, Shift+Enter — new line",
+      "uk": "Enter — надіслати, Shift+Enter — новий рядок",
+      "be": "Enter — адправіць, Shift+Enter — новы радок"
+    }
+  },
+  {
+    "key": "blog.dm.list_failed",
+    "values": {
+      "ru": "Не удалось загрузить диалоги",
+      "en": "Could not load conversations",
+      "uk": "Не вдалося завантажити розмови",
+      "be": "Не ўдалося загрузіць размовы"
+    }
+  },
+  {
+    "key": "blog.dm.message_history",
+    "values": {
+      "ru": "История сообщений",
+      "en": "Message history",
+      "uk": "Історія повідомлень",
+      "be": "Гісторыя паведамленняў"
+    }
+  },
+  {
+    "key": "blog.dm.new_messages",
+    "values": {
+      "ru": "Новые сообщения · {{count}}",
+      "en": "New messages · {{count}}",
+      "uk": "Нові повідомлення · {{count}}",
+      "be": "Новыя паведамленні · {{count}}"
+    }
+  },
+  {
+    "key": "blog.dm.no_messages",
+    "values": {
+      "ru": "Сообщений пока нет. Напишите первым!",
+      "en": "No messages yet. Say hi!",
+      "uk": "Повідомлень поки немає. Привітайтеся!",
+      "be": "Паведамленняў пакуль няма. Павітайцеся!"
+    }
+  },
+  {
+    "key": "blog.dm.no_results",
+    "values": {
+      "ru": "Ничего не найдено",
+      "en": "No conversations found",
+      "uk": "Нічого не знайдено",
+      "be": "Нічога не знойдзена"
+    }
+  },
+  {
+    "key": "blog.dm.open_failed",
+    "values": {
+      "ru": "Не удалось открыть диалог",
+      "en": "Could not open the conversation",
+      "uk": "Не вдалося відкрити розмову",
+      "be": "Не ўдалося адкрыць размову"
+    }
+  },
+  {
+    "key": "blog.dm.paid_hint",
+    "values": {
+      "ru": "Автор берёт {{price}} за это сообщение (оплата из кошелька Sharpy).",
+      "en": "The author charges {{price}} for this message (paid from your Sharpy wallet).",
+      "uk": "Автор стягує {{price}} за це повідомлення (оплата з вашого гаманця Sharpy).",
+      "be": "Аўтар спаганяе {{price}} за гэтае паведамленне (аплата з кашалька Sharpy)."
+    }
+  },
+  {
+    "key": "blog.dm.paid_message",
+    "values": {
+      "ru": "Платное сообщение",
+      "en": "Paid message",
+      "uk": "Платне повідомлення",
+      "be": "Платнае паведамленне"
+    }
+  },
+  {
+    "key": "blog.dm.pay_and_send",
+    "values": {
+      "ru": "Оплатить {{price}} и отправить",
+      "en": "Pay {{price}} and send",
+      "uk": "Сплатити {{price}} й надіслати",
+      "be": "Аплаціць {{price}} і адправіць"
+    }
+  },
+  {
+    "key": "blog.dm.placeholder",
+    "values": {
+      "ru": "Сообщение",
+      "en": "Message",
+      "uk": "Повідомлення",
+      "be": "Паведамленне"
+    }
+  },
+  {
+    "key": "blog.dm.search",
+    "values": {
+      "ru": "Поиск диалогов",
+      "en": "Search conversations",
+      "uk": "Пошук розмов",
+      "be": "Пошук размоў"
+    }
+  },
+  {
+    "key": "blog.dm.search_hint",
+    "values": {
+      "ru": "Проверьте имя или логин собеседника.",
+      "en": "Check the participant’s name or username.",
+      "uk": "Перевірте ім’я або логін співрозмовника.",
+      "be": "Праверце імя або лагін суразмоўцы."
+    }
+  },
+  {
+    "key": "blog.dm.select_thread",
+    "values": {
+      "ru": "Выберите диалог",
+      "en": "Choose a conversation",
+      "uk": "Оберіть розмову",
+      "be": "Абярыце размову"
+    }
+  },
+  {
+    "key": "blog.dm.select_thread_hint",
+    "values": {
+      "ru": "Откройте переписку слева, чтобы продолжить общение.",
+      "en": "Open a conversation on the left to continue chatting.",
+      "uk": "Відкрийте листування ліворуч, щоб продовжити спілкування.",
+      "be": "Адкрыйце перапіску злева, каб працягнуць зносіны."
+    }
+  },
+  {
+    "key": "blog.dm.send",
+    "values": {
+      "ru": "Отправить",
+      "en": "Send",
+      "uk": "Надіслати",
+      "be": "Адправіць"
+    }
+  },
+  {
+    "key": "blog.dm.sending",
+    "values": {
+      "ru": "Отправляется",
+      "en": "Sending",
+      "uk": "Надсилається",
+      "be": "Адпраўляецца"
+    }
+  },
+  {
+    "key": "blog.dm.thread_no_messages",
+    "values": {
+      "ru": "Сообщений пока нет",
+      "en": "No messages yet",
+      "uk": "Повідомлень поки немає",
+      "be": "Паведамленняў пакуль няма"
+    }
+  },
+  {
+    "key": "blog.dm.thread_unread",
+    "values": {
+      "ru": "{{name}}, непрочитанных: {{count}}",
+      "en": "{{name}}, unread: {{count}}",
+      "uk": "{{name}}, непрочитаних: {{count}}",
+      "be": "{{name}}, непрачытаных: {{count}}"
+    }
+  },
+  {
+    "key": "blog.dm.title",
+    "values": {
+      "ru": "Сообщения",
+      "en": "Messages",
+      "uk": "Повідомлення",
+      "be": "Паведамленні"
+    }
+  },
+  {
+    "key": "blog.dm.title_count",
+    "values": {
+      "ru": "Сообщения, непрочитанных: {{count}}",
+      "en": "Messages, unread: {{count}}",
+      "uk": "Повідомлення, непрочитаних: {{count}}",
+      "be": "Паведамленні, непрачытаных: {{count}}"
+    }
+  },
+  {
+    "key": "blog.dm.today",
+    "values": {
+      "ru": "Сегодня",
+      "en": "Today",
+      "uk": "Сьогодні",
+      "be": "Сёння"
+    }
+  },
+  {
+    "key": "blog.dm.unknown_date",
+    "values": {
+      "ru": "Дата неизвестна",
+      "en": "Unknown date",
+      "uk": "Дата невідома",
+      "be": "Дата невядомая"
+    }
+  },
+  {
+    "key": "blog.dm.write",
+    "values": {
+      "ru": "Написать",
+      "en": "Message",
+      "uk": "Повідомлення",
+      "be": "Напісаць"
+    }
+  },
+  {
+    "key": "blog.dm.yesterday",
+    "values": {
+      "ru": "Вчера",
+      "en": "Yesterday",
+      "uk": "Учора",
+      "be": "Учора"
+    }
+  },
+  {
+    "key": "blog.dm.you",
+    "values": {
+      "ru": "Вы",
+      "en": "You",
+      "uk": "Ви",
+      "be": "Вы"
+    }
+  },
+  {
+    "key": "blog.donate.amount",
+    "values": {
+      "ru": "Сумма, ₽",
+      "en": "Amount, ₽",
+      "uk": "Сума, ₽",
+      "be": "Сума, ₽"
+    }
+  },
+  {
+    "key": "blog.donate.button",
+    "values": {
+      "ru": "Поддержать",
+      "en": "Donate",
+      "uk": "Донатити",
+      "be": "Адправіць данат"
+    }
+  },
+  {
+    "key": "blog.donate.fx_settlement",
+    "values": {
+      "ru": "Списание из кошелька: {{amount}} в рублях.",
+      "en": "Wallet debit: {{amount}} in RUB.",
+      "uk": "Списання з гаманця: {{amount}} у рублях.",
+      "be": "Спісанне з кашалька: {{amount}} у RUB."
+    }
+  },
+  {
+    "key": "blog.donate.hint",
+    "values": {
+      "ru": "Оплата из кошелька Sharpy. Автор получит сумму за вычетом комиссии платформы.",
+      "en": "Paid from your Sharpy wallet. The author receives the amount minus the platform fee.",
+      "uk": "Оплата з вашого гаманця Sharpy. Автор отримує суму за вирахуванням комісії платформи.",
+      "be": "Аплата з вашага кашалька Sharpy. Аўтар атрымлівае суму за вылікам камісіі платформы."
+    }
+  },
+  {
+    "key": "blog.donate.message",
+    "values": {
+      "ru": "Сообщение (необязательно)",
+      "en": "Message (optional)",
+      "uk": "Повідомлення (необов’язково)",
+      "be": "Паведамленне (неабавязкова)"
+    }
+  },
+  {
+    "key": "blog.donate.min",
+    "values": {
+      "ru": "Минимум {{min}}",
+      "en": "Minimum {{min}}",
+      "uk": "Мінімум {{min}}",
+      "be": "Мінімум {{min}}"
+    }
+  },
+  {
+    "key": "blog.donate.pay",
+    "values": {
+      "ru": "Отправить {{price}}",
+      "en": "Send {{price}}",
+      "uk": "Надіслати {{price}}",
+      "be": "Адправіць {{price}}"
+    }
+  },
+  {
+    "key": "blog.donate.success",
+    "values": {
+      "ru": "Спасибо! Донат отправлен",
+      "en": "Thank you! The donation was sent",
+      "uk": "Дякуємо! Донат надіслано",
+      "be": "Дзякуй! Данат адпраўлены"
+    }
+  },
+  {
+    "key": "blog.donate.title",
+    "values": {
+      "ru": "Поддержать {{name}}",
+      "en": "Support {{name}}",
+      "uk": "Підтримати {{name}}",
+      "be": "Падтрымаць {{name}}"
+    }
+  },
+  {
+    "key": "blog.editor.access",
+    "values": {
+      "ru": "Доступ",
+      "en": "Access",
+      "uk": "Доступ",
+      "be": "Доступ"
+    }
+  },
+  {
+    "key": "blog.editor.access_free",
+    "values": {
+      "ru": "Бесплатно",
+      "en": "Free",
+      "uk": "Безкоштовно",
+      "be": "Бясплатна"
+    }
+  },
+  {
+    "key": "blog.editor.access_paid",
+    "values": {
+      "ru": "Разовая покупка",
+      "en": "One-off purchase",
+      "uk": "Одноразова покупка",
+      "be": "Разавая пакупка"
+    }
+  },
+  {
+    "key": "blog.editor.access_tier",
+    "values": {
+      "ru": "Уровень подписки",
+      "en": "Subscription tier",
+      "uk": "Рівень підписки",
+      "be": "Узровень падпіскі"
+    }
+  },
+  {
+    "key": "blog.editor.add_media",
+    "values": {
+      "ru": "Добавить из медиатеки",
+      "en": "Add from library",
+      "uk": "Додати з медіатеки",
+      "be": "Дадаць з бібліятэкі"
+    }
+  },
+  {
+    "key": "blog.editor.align_center",
+    "values": {
+      "ru": "По центру",
+      "en": "Align center",
+      "uk": "За центром",
+      "be": "Па цэнтры"
+    }
+  },
+  {
+    "key": "blog.editor.align_justify",
+    "values": {
+      "ru": "По ширине",
+      "en": "Justify",
+      "uk": "За шириною",
+      "be": "Па шырыні"
+    }
+  },
+  {
+    "key": "blog.editor.align_left",
+    "values": {
+      "ru": "По левому краю",
+      "en": "Align left",
+      "uk": "За лівим краєм",
+      "be": "Па левым краі"
+    }
+  },
+  {
+    "key": "blog.editor.align_right",
+    "values": {
+      "ru": "По правому краю",
+      "en": "Align right",
+      "uk": "За правим краєм",
+      "be": "Па правым краі"
+    }
+  },
+  {
+    "key": "blog.editor.body",
+    "values": {
+      "ru": "Текст",
+      "en": "Text",
+      "uk": "Текст",
+      "be": "Тэкст"
+    }
+  },
+  {
+    "key": "blog.editor.body_placeholder",
+    "values": {
+      "ru": "Начните писать…",
+      "en": "Start writing…",
+      "uk": "Почніть писати…",
+      "be": "Пачніце пісаць…"
+    }
+  },
+  {
+    "key": "blog.editor.body_too_long",
+    "values": {
+      "ru": "Текст слишком большой. Максимум {{max}} символов с учётом форматирования.",
+      "en": "The body is too large. Maximum {{max}} characters including formatting.",
+      "uk": "Текст надто великий. Максимум {{max}} символів з урахуванням форматування.",
+      "be": "Тэкст занадта вялікі. Максімум {{max}} сімвалаў з улікам фарматавання."
+    }
+  },
+  {
+    "key": "blog.editor.bold",
+    "values": {
+      "ru": "Жирный",
+      "en": "Bold",
+      "uk": "Жирний",
+      "be": "Тлусты"
+    }
+  },
+  {
+    "key": "blog.editor.clear",
+    "values": {
+      "ru": "Очистить форматирование",
+      "en": "Clear formatting",
+      "uk": "Очистити форматування",
+      "be": "Ачысціць фарматаванне"
+    }
+  },
+  {
+    "key": "blog.editor.code",
+    "values": {
+      "ru": "Блок кода",
+      "en": "Code block",
+      "uk": "Блок коду",
+      "be": "Блок кода"
+    }
+  },
+  {
+    "key": "blog.editor.cover",
+    "values": {
+      "ru": "Обложка",
+      "en": "Cover",
+      "uk": "Обкладинка",
+      "be": "Вокладка"
+    }
+  },
+  {
+    "key": "blog.editor.cover_hint",
+    "values": {
+      "ru": "PNG, JPEG, GIF или WebP до 8 МБ",
+      "en": "PNG, JPEG, GIF or WebP up to 8 MB",
+      "uk": "PNG, JPEG, GIF або WebP до 8 МБ",
+      "be": "PNG, JPEG, GIF або WebP да 8 МБ"
+    }
+  },
+  {
+    "key": "blog.editor.cover_library",
+    "values": {
+      "ru": "Выбрать из библиотеки",
+      "en": "Choose from library",
+      "uk": "Вибрати з медіатеки",
+      "be": "Выбраць з бібліятэкі"
+    }
+  },
+  {
+    "key": "blog.editor.cover_remove",
+    "values": {
+      "ru": "Удалить обложку",
+      "en": "Remove cover",
+      "uk": "Видалити обкладинку",
+      "be": "Выдаліць вокладку"
+    }
+  },
+  {
+    "key": "blog.editor.cover_replace",
+    "values": {
+      "ru": "Заменить",
+      "en": "Replace",
+      "uk": "Замінити",
+      "be": "Замяніць"
+    }
+  },
+  {
+    "key": "blog.editor.create_tier",
+    "values": {
+      "ru": "Создать уровни",
+      "en": "Create tiers",
+      "uk": "Створити рівні",
+      "be": "Стварыць узроўні"
+    }
+  },
+  {
+    "key": "blog.editor.delete",
+    "values": {
+      "ru": "Удалить",
+      "en": "Delete",
+      "uk": "Видалити",
+      "be": "Выдаліць"
+    }
+  },
+  {
+    "key": "blog.editor.delete_confirm",
+    "values": {
+      "ru": "Удалить пост навсегда?",
+      "en": "Delete the post for good?",
+      "uk": "Видалити допис назавжди?",
+      "be": "Назаўсёды выдаліць публікацыю?"
+    }
+  },
+  {
+    "key": "blog.editor.deleted",
+    "values": {
+      "ru": "Удалено",
+      "en": "Deleted",
+      "uk": "Видалено",
+      "be": "Выдалена"
+    }
+  },
+  {
+    "key": "blog.editor.edit_title",
+    "values": {
+      "ru": "Редактирование поста",
+      "en": "Edit post",
+      "uk": "Редагувати допис",
+      "be": "Рэдагаваць публікацыю"
+    }
+  },
+  {
+    "key": "blog.editor.free_hint",
+    "values": {
+      "ru": "Пост могут читать все.",
+      "en": "Everyone can read the post.",
+      "uk": "Усі можуть прочитати допис.",
+      "be": "Усе могуць прачытаць публікацыю."
+    }
+  },
+  {
+    "key": "blog.editor.gallery",
+    "values": {
+      "ru": "Галерея",
+      "en": "Gallery",
+      "uk": "Галерея",
+      "be": "Галерэя"
+    }
+  },
+  {
+    "key": "blog.editor.gallery_hint",
+    "values": {
+      "ru": "Изображения и видео из медиатеки, до {{max}}. В закрытых постах читатели видят только размытые на сервере превью.",
+      "en": "Images and videos from your media library, up to {{max}}. Locked posts show readers only server-blurred previews.",
+      "uk": "Зображення та відео з вашої медіатеки, до {{max}}. У закритих дописах читачам показуються лише розмиті на сервері зображення попереднього перегляду.",
+      "be": "Выявы і відэа з вашай медыятэкі, да {{max}}. Для закрытых публікацый чытачам паказваюцца толькі размытыя на серверы выявы."
+    }
+  },
+  {
+    "key": "blog.editor.h2",
+    "values": {
+      "ru": "Заголовок",
+      "en": "Heading",
+      "uk": "Заголовок",
+      "be": "Загаловак"
+    }
+  },
+  {
+    "key": "blog.editor.h3",
+    "values": {
+      "ru": "Подзаголовок",
+      "en": "Subheading",
+      "uk": "Підзаголовок",
+      "be": "Падзагаловак"
+    }
+  },
+  {
+    "key": "blog.editor.has_buyers",
+    "values": {
+      "ru": "У поста есть покупатели: его можно только снять с публикации",
+      "en": "The post has buyers: it can only be unpublished",
+      "uk": "У допису є покупці: його можна лише зняти з публікації",
+      "be": "У публікацыі ёсць пакупнікі: яе можна толькі зняць з публікацыі"
+    }
+  },
+  {
+    "key": "blog.editor.italic",
+    "values": {
+      "ru": "Курсив",
+      "en": "Italic",
+      "uk": "Курсив",
+      "be": "Курсіў"
+    }
+  },
+  {
+    "key": "blog.editor.link",
+    "values": {
+      "ru": "Ссылка",
+      "en": "Link",
+      "uk": "Посилання",
+      "be": "Спасылка"
+    }
+  },
+  {
+    "key": "blog.editor.link_apply",
+    "values": {
+      "ru": "Применить",
+      "en": "Apply",
+      "uk": "Застосувати",
+      "be": "Ужыць"
+    }
+  },
+  {
+    "key": "blog.editor.link_invalid",
+    "values": {
+      "ru": "Укажите действительный адрес HTTP или HTTPS.",
+      "en": "Enter a valid HTTP or HTTPS address.",
+      "uk": "Вкажіть дійсну адресу HTTP або HTTPS.",
+      "be": "Укажыце сапраўдны адрас HTTP або HTTPS."
+    }
+  },
+  {
+    "key": "blog.editor.min_tier",
+    "values": {
+      "ru": "Минимальный уровень",
+      "en": "Minimum tier",
+      "uk": "Мінімальний рівень",
+      "be": "Мінімальны ўзровень"
+    }
+  },
+  {
+    "key": "blog.editor.new_title",
+    "values": {
+      "ru": "Новый пост",
+      "en": "New post",
+      "uk": "Новий допис",
+      "be": "Новая публікацыя"
+    }
+  },
+  {
+    "key": "blog.editor.no_tiers",
+    "values": {
+      "ru": "У вас пока нет уровней.",
+      "en": "You have no tiers yet.",
+      "uk": "У вас поки немає рівнів.",
+      "be": "У вас пакуль няма ўзроўняў."
+    }
+  },
+  {
+    "key": "blog.editor.ol",
+    "values": {
+      "ru": "Нумерованный список",
+      "en": "Numbered list",
+      "uk": "Нумерований список",
+      "be": "Нумараваны спіс"
+    }
+  },
+  {
+    "key": "blog.editor.one_off_hint",
+    "values": {
+      "ru": "Доступ только к этому посту после отдельной покупки: подписка не требуется и не открывает его. Комиссия платформы {{fee}}%.",
+      "en": "Access to this post only after a separate purchase: no subscription is required, and a subscription does not unlock it. The platform fee is {{fee}}%.",
+      "uk": "Доступ до цього допису лише після окремої покупки: підписка не потрібна й не розблоковує його. Комісія платформи – {{fee}}%.",
+      "be": "Доступ да гэтай публікацыі толькі пасля асобнай пакупкі: падпіска не патрабуецца і не адкрывае яе. Камісія платформы – {{fee}}%."
+    }
+  },
+  {
+    "key": "blog.editor.paid_disabled",
+    "values": {
+      "ru": "Платные посты пока недоступны",
+      "en": "Paid posts are not available yet",
+      "uk": "Платні дописи поки недоступні",
+      "be": "Платныя публікацыі пакуль недаступныя"
+    }
+  },
+  {
+    "key": "blog.editor.paid_hint",
+    "values": {
+      "ru": "Читатели открывают пост кошельком Sharpy; комиссия платформы {{fee}}%, остальное доступно к выводу.",
+      "en": "Readers unlock it with the Sharpy wallet; the platform fee is {{fee}}%, the rest is withdrawable.",
+      "uk": "Читачі розблоковують допис із гаманця Sharpy; комісія платформи – {{fee}}%, решту можна вивести.",
+      "be": "Чытачы адкрываюць яе з кашалька Sharpy; камісія платформы – {{fee}}%, астатняе даступна для вываду."
+    }
+  },
+  {
+    "key": "blog.editor.paragraph",
+    "values": {
+      "ru": "Обычный текст",
+      "en": "Normal text",
+      "uk": "Звичайний текст",
+      "be": "Звычайны тэкст"
+    }
+  },
+  {
+    "key": "blog.editor.poster",
+    "values": {
+      "ru": "Обложка видео",
+      "en": "Video poster",
+      "uk": "Постер відео",
+      "be": "Вокладка відэа"
+    }
+  },
+  {
+    "key": "blog.editor.price",
+    "values": {
+      "ru": "Цена, ₽",
+      "en": "Price, ₽",
+      "uk": "Ціна, ₽",
+      "be": "Кошт, ₽"
+    }
+  },
+  {
+    "key": "blog.editor.price_hint",
+    "values": {
+      "ru": "От {{min}} до {{max}} ₽",
+      "en": "From {{min}} to {{max}} ₽",
+      "uk": "Від {{min}} до {{max}} ₽",
+      "be": "Ад {{min}} да {{max}} ₽"
+    }
+  },
+  {
+    "key": "blog.editor.price_optional",
+    "values": {
+      "ru": "Или купить за, ₽ (необязательно)",
+      "en": "Or buy for, ₽ (optional)",
+      "uk": "Або купити за, ₽ (необов’язково)",
+      "be": "Або купіць за, ₽ (неабавязкова)"
+    }
+  },
+  {
+    "key": "blog.editor.publish",
+    "values": {
+      "ru": "Опубликовать",
+      "en": "Publish",
+      "uk": "Опублікувати",
+      "be": "Апублікаваць"
+    }
+  },
+  {
+    "key": "blog.editor.published_toast",
+    "values": {
+      "ru": "Опубликовано",
+      "en": "Published",
+      "uk": "Опубліковано",
+      "be": "Апублікавана"
+    }
+  },
+  {
+    "key": "blog.editor.quote",
+    "values": {
+      "ru": "Цитата",
+      "en": "Quote",
+      "uk": "Цитата",
+      "be": "Цытата"
+    }
+  },
+  {
+    "key": "blog.editor.redo",
+    "values": {
+      "ru": "Повторить",
+      "en": "Redo",
+      "uk": "Повторити",
+      "be": "Паўтарыць"
+    }
+  },
+  {
+    "key": "blog.editor.remove_media",
+    "values": {
+      "ru": "Убрать",
+      "en": "Remove",
+      "uk": "Видалити",
+      "be": "Выдаліць"
+    }
+  },
+  {
+    "key": "blog.editor.save_error",
+    "values": {
+      "ru": "Не удалось сохранить",
+      "en": "Could not save",
+      "uk": "Не вдалося зберегти",
+      "be": "Не ўдалося захаваць"
+    }
+  },
+  {
+    "key": "blog.editor.sign_in",
+    "values": {
+      "ru": "Войдите, чтобы писать посты",
+      "en": "Sign in to write posts",
+      "uk": "Увійдіть, щоб писати дописи",
+      "be": "Увайдзіце, каб пісаць публікацыі"
+    }
+  },
+  {
+    "key": "blog.editor.strike",
+    "values": {
+      "ru": "Зачёркнутый",
+      "en": "Strikethrough",
+      "uk": "Закреслений",
+      "be": "Закрэслены"
+    }
+  },
+  {
+    "key": "blog.editor.tags",
+    "values": {
+      "ru": "Теги",
+      "en": "Tags",
+      "uk": "Теги",
+      "be": "Тэгі"
+    }
+  },
+  {
+    "key": "blog.editor.tags_hint",
+    "values": {
+      "ru": "Через запятую, до 8",
+      "en": "Comma-separated, up to 8",
+      "uk": "Через кому, до 8",
+      "be": "Праз коску, да 8"
+    }
+  },
+  {
+    "key": "blog.editor.teaser",
+    "values": {
+      "ru": "Анонс",
+      "en": "Teaser",
+      "uk": "Анонс",
+      "be": "Анонс"
+    }
+  },
+  {
+    "key": "blog.editor.teaser_hint",
+    "values": {
+      "ru": "Единственный текст, который видят без доступа. Текст и медиа им никогда не отправляются.",
+      "en": "The only text non-subscribers see. The body and media are never sent to them.",
+      "uk": "Єдиний текст, який бачать читачі без підписки. Основний текст і медіа їм ніколи не надсилаються.",
+      "be": "Адзіны тэкст, які бачаць непадпісаныя карыстальнікі. Асноўны тэкст і медыя ім ніколі не адпраўляюцца."
+    }
+  },
+  {
+    "key": "blog.editor.title",
+    "values": {
+      "ru": "Заголовок",
+      "en": "Title",
+      "uk": "Заголовок",
+      "be": "Загаловак"
+    }
+  },
+  {
+    "key": "blog.editor.title_placeholder",
+    "values": {
+      "ru": "Заголовок поста",
+      "en": "Post title",
+      "uk": "Заголовок допису",
+      "be": "Загаловак публікацыі"
+    }
+  },
+  {
+    "key": "blog.editor.toolbar",
+    "values": {
+      "ru": "Форматирование",
+      "en": "Formatting",
+      "uk": "Форматування",
+      "be": "Фарматаванне"
+    }
+  },
+  {
+    "key": "blog.editor.ul",
+    "values": {
+      "ru": "Маркированный список",
+      "en": "Bulleted list",
+      "uk": "Маркований список",
+      "be": "Маркіраваны спіс"
+    }
+  },
+  {
+    "key": "blog.editor.underline",
+    "values": {
+      "ru": "Подчёркнутый",
+      "en": "Underline",
+      "uk": "Підкреслений",
+      "be": "Падкрэслены"
+    }
+  },
+  {
+    "key": "blog.editor.undo",
+    "values": {
+      "ru": "Отменить",
+      "en": "Undo",
+      "uk": "Скасувати",
+      "be": "Адмяніць"
+    }
+  },
+  {
+    "key": "blog.editor.unlink",
+    "values": {
+      "ru": "Удалить ссылку",
+      "en": "Remove link",
+      "uk": "Видалити посилання",
+      "be": "Выдаліць спасылку"
+    }
+  },
+  {
+    "key": "blog.editor.unpublish",
+    "values": {
+      "ru": "Снять с публикации",
+      "en": "Unpublish",
+      "uk": "Зняти з публікації",
+      "be": "Зняць з публікацыі"
+    }
+  },
+  {
+    "key": "blog.editor.update",
+    "values": {
+      "ru": "Обновить",
+      "en": "Update",
+      "uk": "Оновити",
+      "be": "Абнавіць"
+    }
+  },
+  {
+    "key": "blog.editor.view",
+    "values": {
+      "ru": "Открыть пост",
+      "en": "Open post",
+      "uk": "Відкрити допис",
+      "be": "Адкрыць публікацыю"
+    }
+  },
+  {
+    "key": "blog.emote_reactions.available",
+    "values": {
+      "ru": "Смайлики вашего канала 7TV",
+      "en": "Your 7TV channel emotes",
+      "uk": "Смайли вашого каналу 7TV",
+      "be": "Смайлікі вашага канала 7TV"
+    }
+  },
+  {
+    "key": "blog.emote_reactions.empty",
+    "values": {
+      "ru": "Автор ещё не выбрал реакции из своих смайликов 7TV.",
+      "en": "The creator has not selected any 7TV reactions yet.",
+      "uk": "Автор ще не вибрав реакції зі своїх смайлів 7TV.",
+      "be": "Аўтар яшчэ не выбраў рэакцыі са сваіх смайлікаў 7TV."
+    }
+  },
+  {
+    "key": "blog.emote_reactions.limit",
+    "values": {
+      "ru": "Выбраны все 6 реакций. Удалите одну, чтобы добавить другую.",
+      "en": "All six reactions are selected. Remove one to add another.",
+      "uk": "Вибрано всі 6 реакцій. Видаліть одну, щоб додати іншу.",
+      "be": "Выбраны ўсе 6 рэакцый. Выдаліце адну, каб дадаць іншую."
+    }
+  },
+  {
+    "key": "blog.emote_reactions.no_channel_emotes",
+    "values": {
+      "ru": "В вашем наборе 7TV нет доступных смайликов.",
+      "en": "Your 7TV channel set has no available emotes.",
+      "uk": "У вашому наборі 7TV немає доступних смайлів.",
+      "be": "У вашым наборы 7TV няма даступных смайлікаў."
+    }
+  },
+  {
+    "key": "blog.emote_reactions.no_results",
+    "values": {
+      "ru": "Ничего не найдено.",
+      "en": "No emotes found.",
+      "uk": "Нічого не знайдено.",
+      "be": "Нічога не знойдзена."
+    }
+  },
+  {
+    "key": "blog.emote_reactions.previous",
+    "values": {
+      "ru": "Ранее оставленные реакции",
+      "en": "Previously added reactions",
+      "uk": "Раніше додані реакції",
+      "be": "Раней дададзеныя рэакцыі"
+    }
+  },
+  {
+    "key": "blog.emote_reactions.remove",
+    "values": {
+      "ru": "Убрать мою реакцию",
+      "en": "Remove my reaction",
+      "uk": "Прибрати мою реакцію",
+      "be": "Прыбраць маю рэакцыю"
+    }
+  },
+  {
+    "key": "blog.emote_reactions.remove_named",
+    "values": {
+      "ru": "Удалить реакцию {{name}}",
+      "en": "Remove reaction {{name}}",
+      "uk": "Видалити реакцію {{name}}",
+      "be": "Выдаліць рэакцыю {{name}}"
+    }
+  },
+  {
+    "key": "blog.emote_reactions.search",
+    "values": {
+      "ru": "Поиск смайлика 7TV",
+      "en": "Search 7TV emotes",
+      "uk": "Пошук смайлів 7TV",
+      "be": "Пошук смайлікаў 7TV"
+    }
+  },
+  {
+    "key": "blog.emote_reactions.selected",
+    "values": {
+      "ru": "Выбранные реакции",
+      "en": "Selected reactions",
+      "uk": "Вибрані реакції",
+      "be": "Выбраныя рэакцыі"
+    }
+  },
+  {
+    "key": "blog.emote_reactions.settings_desc",
+    "values": {
+      "ru": "Выберите до шести смайликов из набора 7TV своего канала. Только они будут доступны для новых реакций.",
+      "en": "Choose up to six emotes from your channel's own 7TV set. Only these will be available for new reactions.",
+      "uk": "Виберіть до шести смайлів зі свого набору 7TV. Лише вони будуть доступні для нових реакцій.",
+      "be": "Выберыце да шасці смайлікаў са свайго набора 7TV. Толькі яны будуць даступныя для новых рэакцый."
+    }
+  },
+  {
+    "key": "blog.emote_reactions.settings_title",
+    "values": {
+      "ru": "Реакции на публикации",
+      "en": "Post reactions",
+      "uk": "Реакції на публікації",
+      "be": "Рэакцыі на публікацыі"
+    }
+  },
+  {
+    "key": "blog.empty",
+    "values": {
+      "ru": "Постов пока нет",
+      "en": "No posts yet",
+      "uk": "Дописів поки немає",
+      "be": "Публікацый пакуль няма"
+    }
+  },
+  {
+    "key": "blog.empty_author",
+    "values": {
+      "ru": "У автора пока нет постов",
+      "en": "This author has no posts yet",
+      "uk": "У цього автора поки немає дописів",
+      "be": "У гэтага аўтара пакуль няма публікацый"
+    }
+  },
+  {
+    "key": "blog.empty_subs",
+    "values": {
+      "ru": "В подписках пока нет постов",
+      "en": "No posts from your subscriptions yet",
+      "uk": "Поки немає дописів із ваших підписок",
+      "be": "Публікацый ад вашых падпісак пакуль няма"
+    }
+  },
+  {
+    "key": "blog.err.active_subscription",
+    "values": {
+      "ru": "Сначала отмените платную подписку – она закончится вместе с оплаченным периодом",
+      "en": "Cancel the paid subscription first; it ends with the paid period",
+      "uk": "Спочатку скасуйте платну підписку; вона завершиться з оплаченим періодом",
+      "be": "Спачатку скасуйце платную падпіску; яна скончыцца з аплачаным перыядам"
+    }
+  },
+  {
+    "key": "blog.err.bad_media",
+    "values": {
+      "ru": "Выберите файлы из своей медиатеки",
+      "en": "Pick files from your own media library",
+      "uk": "Виберіть файли з власної медіатеки",
+      "be": "Выберыце файлы з уласнай медыятэкі"
+    }
+  },
+  {
+    "key": "blog.err.bad_price",
+    "values": {
+      "ru": "Проверьте цену",
+      "en": "Check the price",
+      "uk": "Перевірте ціну",
+      "be": "Праверце кошт"
+    }
+  },
+  {
+    "key": "blog.err.bad_tier",
+    "values": {
+      "ru": "Этот уровень недоступен",
+      "en": "This tier is not available",
+      "uk": "Цей рівень недоступний",
+      "be": "Гэты ўзровень недаступны"
+    }
+  },
+  {
+    "key": "blog.err.below_min",
+    "values": {
+      "ru": "Сумма меньше минимальной",
+      "en": "The amount is below the minimum",
+      "uk": "Сума нижча за мінімальну",
+      "be": "Сума ніжэй за мінімальную"
+    }
+  },
+  {
+    "key": "blog.err.dm_blocked",
+    "values": {
+      "ru": "Отправка сообщений в этот чат заблокирована.",
+      "en": "Sending messages to this chat is blocked.",
+      "uk": "Надсилання повідомлень у цей чат заблоковано.",
+      "be": "Адпраўка паведамленняў у гэты чат заблакаваная."
+    }
+  },
+  {
+    "key": "blog.err.dm_disabled",
+    "values": {
+      "ru": "Автор не принимает сообщения",
+      "en": "The author does not accept messages",
+      "uk": "Автор не приймає повідомлень",
+      "be": "Аўтар не прымае паведамленні"
+    }
+  },
+  {
+    "key": "blog.err.donations_disabled",
+    "values": {
+      "ru": "Автор не принимает донаты",
+      "en": "The author does not accept donations",
+      "uk": "Автор не приймає донатів",
+      "be": "Аўтар не прымае данаты"
+    }
+  },
+  {
+    "key": "blog.err.generic",
+    "values": {
+      "ru": "Что-то пошло не так. Попробуйте позже.",
+      "en": "Something went wrong. Try again later.",
+      "uk": "Щось пішло не так. Спробуйте пізніше.",
+      "be": "Нешта пайшло не так. Паўтарыце пазней."
+    }
+  },
+  {
+    "key": "blog.err.in_progress",
+    "values": {
+      "ru": "Платёж уже обрабатывается",
+      "en": "The payment is already being processed",
+      "uk": "Платіж уже обробляється",
+      "be": "Плацёж ужо апрацоўваецца"
+    }
+  },
+  {
+    "key": "blog.err.locked",
+    "values": {
+      "ru": "Доступно после открытия поста",
+      "en": "Available after unlocking the post",
+      "uk": "Доступно після розблокування допису",
+      "be": "Даступна пасля адкрыцця публікацыі"
+    }
+  },
+  {
+    "key": "blog.err.market_quote_changed",
+    "values": {
+      "ru": "Курс изменился. Проверьте сумму и повторите попытку.",
+      "en": "The rate has changed. Check the amount and try again.",
+      "uk": "Курс змінився. Перевірте суму та повторіть спробу.",
+      "be": "Курс змяніўся. Праверце суму і паўтарыце спробу."
+    }
+  },
+  {
+    "key": "blog.err.market_quote_unavailable",
+    "values": {
+      "ru": "Котировка валюты недоступна.",
+      "en": "Currency quote unavailable.",
+      "uk": "Котирування валюти недоступне.",
+      "be": "Валютная каціроўка недаступная."
+    }
+  },
+  {
+    "key": "blog.err.money_disabled",
+    "values": {
+      "ru": "Платные функции временно недоступны",
+      "en": "Paid features are temporarily unavailable",
+      "uk": "Платні функції тимчасово недоступні",
+      "be": "Платныя функцыі часова недаступныя"
+    }
+  },
+  {
+    "key": "blog.err.not_a_follower",
+    "values": {
+      "ru": "Писать можно только тем, кто вас отслеживает или подписан",
+      "en": "You can write only to your followers and subscribers",
+      "uk": "Ви можете писати лише своїм читачам і підписникам",
+      "be": "Вы можаце пісаць толькі сваім падпісчыкам"
+    }
+  },
+  {
+    "key": "blog.err.not_subscribed",
+    "values": {
+      "ru": "Нет активной подписки",
+      "en": "No active subscription",
+      "uk": "Немає активної підписки",
+      "be": "Няма актыўнай падпіскі"
+    }
+  },
+  {
+    "key": "blog.err.own_blog",
+    "values": {
+      "ru": "Это ваш собственный блог",
+      "en": "This is your own blog",
+      "uk": "Це ваш власний блог",
+      "be": "Гэта ваш уласны блог"
+    }
+  },
+  {
+    "key": "blog.err.rate_limited",
+    "values": {
+      "ru": "Слишком много запросов, попробуйте чуть позже",
+      "en": "Too many requests, try a bit later",
+      "uk": "Забагато запитів, спробуйте трохи пізніше",
+      "be": "Занадта шмат запытаў, паўтарыце крыху пазней"
+    }
+  },
+  {
+    "key": "blog.err.storage_full",
+    "values": {
+      "ru": "Хранилище сервера заполнено. Попробуйте позже.",
+      "en": "The server storage is full. Try later.",
+      "uk": "Сховище сервера заповнено. Спробуйте пізніше.",
+      "be": "Сховішча сервера запоўнена. Паўтарыце пазней."
+    }
+  },
+  {
+    "key": "blog.err.subscribers_only",
+    "values": {
+      "ru": "Писать автору могут только платные подписчики",
+      "en": "Only paid subscribers can message this author",
+      "uk": "Лише платні підписники можуть писати цьому автору",
+      "be": "Толькі платныя падпісчыкі могуць пісаць гэтаму аўтару"
+    }
+  },
+  {
+    "key": "blog.err.tier_in_use",
+    "values": {
+      "ru": "У уровня есть подписчики или посты – архивируйте его",
+      "en": "The tier has subscribers or posts: archive it instead",
+      "uk": "Рівень має підписників або дописи: натомість архівуйте його",
+      "be": "На ўзроўні ёсць падпісчыкі або публікацыі: замест выдалення архівуйце яго"
+    }
+  },
+  {
+    "key": "blog.err.title_required",
+    "values": {
+      "ru": "Добавьте заголовок, чтобы опубликовать",
+      "en": "Add a title to publish",
+      "uk": "Додайте заголовок для публікації",
+      "be": "Дадайце загаловак для публікацыі"
+    }
+  },
+  {
+    "key": "blog.explore.tab",
+    "values": {
+      "ru": "Обзор",
+      "en": "Explore",
+      "uk": "Огляд",
+      "be": "Агляд"
+    }
+  },
+  {
+    "key": "blog.explore.title",
+    "values": {
+      "ru": "Обзор постов",
+      "en": "Explore posts",
+      "uk": "Переглянути дописи",
+      "be": "Агляд публікацый"
+    }
+  },
+  {
+    "key": "blog.feed.compose_prompt",
+    "values": {
+      "ru": "Что нового, {name}?",
+      "en": "What's new, {name}?",
+      "uk": "Що нового, {name}?",
+      "be": "Што новага, {name}?"
+    }
+  },
+  {
+    "key": "blog.feed.end",
+    "values": {
+      "ru": "Вы всё посмотрели",
+      "en": "You're all caught up",
+      "uk": "Ви переглянули все нове",
+      "be": "Вы ўсё прачыталі"
+    }
+  },
+  {
+    "key": "blog.feed.find_creators",
+    "values": {
+      "ru": "Найти авторов",
+      "en": "Find creators",
+      "uk": "Знайти авторів",
+      "be": "Знайсці аўтараў"
+    }
+  },
+  {
+    "key": "blog.feed.following_empty",
+    "values": {
+      "ru": "Подпишитесь на авторов, чтобы видеть их здесь.",
+      "en": "Follow creators to see them here.",
+      "uk": "Стежте за авторами, щоб бачити їх тут.",
+      "be": "Сачыце за аўтарамі, каб бачыць іх тут."
+    }
+  },
+  {
+    "key": "blog.feed.following_title",
+    "values": {
+      "ru": "Подписки",
+      "en": "Following",
+      "uk": "Відстежувані",
+      "be": "Падпіскі"
+    }
+  },
+  {
+    "key": "blog.feed.loading_more",
+    "values": {
+      "ru": "Загружаем ещё посты",
+      "en": "Loading more posts",
+      "uk": "Завантаження інших дописів",
+      "be": "Загрузка дадатковых публікацый"
+    }
+  },
+  {
+    "key": "blog.feed.new_posts",
+    "values": {
+      "ru": "Новые посты: {count}",
+      "en": "New posts: {count}",
+      "uk": "Нових дописів: {count}",
+      "be": "Новыя публікацыі: {count}"
+    }
+  },
+  {
+    "key": "blog.feed.tab",
+    "values": {
+      "ru": "Лента",
+      "en": "Feed",
+      "uk": "Стрічка",
+      "be": "Стужка"
+    }
+  },
+  {
+    "key": "blog.feed.tabs",
+    "values": {
+      "ru": "Разделы ленты",
+      "en": "Feed sections",
+      "uk": "Розділи стрічки",
+      "be": "Раздзелы стужкі"
+    }
+  },
+  {
+    "key": "blog.filter.access",
+    "values": {
+      "ru": "Доступ",
+      "en": "Access",
+      "uk": "Доступ",
+      "be": "Доступ"
+    }
+  },
+  {
+    "key": "blog.filter.access_all",
+    "values": {
+      "ru": "Все посты",
+      "en": "All posts",
+      "uk": "Усі дописи",
+      "be": "Усе публікацыі"
+    }
+  },
+  {
+    "key": "blog.filter.access_available",
+    "values": {
+      "ru": "Доступные мне",
+      "en": "Available to me",
+      "uk": "Доступні мені",
+      "be": "Даступныя мне"
+    }
+  },
+  {
+    "key": "blog.filter.access_purchased",
+    "values": {
+      "ru": "Только купленные",
+      "en": "Purchased only",
+      "uk": "Лише придбані",
+      "be": "Толькі набытыя"
+    }
+  },
+  {
+    "key": "blog.filter.all_tags",
+    "values": {
+      "ru": "Все теги",
+      "en": "All tags",
+      "uk": "Усі теги",
+      "be": "Усе тэгі"
+    }
+  },
+  {
+    "key": "blog.filter.no_results",
+    "values": {
+      "ru": "Нет постов по выбранному фильтру",
+      "en": "No posts match the filter",
+      "uk": "Жоден допис не відповідає фільтру",
+      "be": "Няма публікацый, якія адпавядаюць фільтру"
+    }
+  },
+  {
+    "key": "blog.filter.period",
+    "values": {
+      "ru": "Период",
+      "en": "Period",
+      "uk": "Період",
+      "be": "Перыяд"
+    }
+  },
+  {
+    "key": "blog.filter.period_all",
+    "values": {
+      "ru": "За всё время",
+      "en": "All time",
+      "uk": "За весь час",
+      "be": "За ўвесь час"
+    }
+  },
+  {
+    "key": "blog.filter.period_day",
+    "values": {
+      "ru": "За сутки",
+      "en": "Last 24 hours",
+      "uk": "Останні 24 години",
+      "be": "Апошнія 24 гадзіны"
+    }
+  },
+  {
+    "key": "blog.filter.period_month",
+    "values": {
+      "ru": "За месяц",
+      "en": "Last month",
+      "uk": "Останній місяць",
+      "be": "Апошні месяц"
+    }
+  },
+  {
+    "key": "blog.filter.period_week",
+    "values": {
+      "ru": "За неделю",
+      "en": "Last week",
+      "uk": "Останній тиждень",
+      "be": "Апошні тыдзень"
+    }
+  },
+  {
+    "key": "blog.filter.reset",
+    "values": {
+      "ru": "Сбросить фильтр",
+      "en": "Reset filter",
+      "uk": "Скинути фільтр",
+      "be": "Скінуць фільтр"
+    }
+  },
+  {
+    "key": "blog.filter.tags",
+    "values": {
+      "ru": "Теги",
+      "en": "Tags",
+      "uk": "Теги",
+      "be": "Тэгі"
+    }
+  },
+  {
+    "key": "blog.filter.title",
+    "values": {
+      "ru": "Фильтр ленты",
+      "en": "Feed filter",
+      "uk": "Фільтр стрічки",
+      "be": "Фільтр стужкі"
+    }
+  },
+  {
+    "key": "blog.follow",
+    "values": {
+      "ru": "Отслеживать",
+      "en": "Follow",
+      "uk": "Стежити",
+      "be": "Сачыць"
+    }
+  },
+  {
+    "key": "blog.following",
+    "values": {
+      "ru": "Отслеживаете",
+      "en": "Following",
+      "uk": "Стежите",
+      "be": "Сочыце"
+    }
+  },
+  {
+    "key": "blog.form.save_error",
+    "values": {
+      "ru": "Не сохранено – повторим при следующем изменении",
+      "en": "Not saved – we'll retry on the next change",
+      "uk": "Не збережено – повторимо під час наступної зміни",
+      "be": "Не захавана – паўтор пры наступным змяненні"
+    }
+  },
+  {
+    "key": "blog.form.saved",
+    "values": {
+      "ru": "Сохранено",
+      "en": "Saved",
+      "uk": "Збережено",
+      "be": "Захавана"
+    }
+  },
+  {
+    "key": "blog.home.description",
+    "values": {
+      "ru": "Читайте публикации, обсуждайте их и поддерживайте любимых авторов. Здесь есть бесплатные материалы, уровни подписки и посты для разовой покупки.",
+      "en": "Read posts, join the conversation and support your favourite creators. Discover free publications, subscription tiers and posts available as one-off purchases.",
+      "uk": "Читайте дописи, долучайтеся до обговорень і підтримуйте улюблених авторів. Відкривайте безкоштовні публікації, рівні підписки та дописи для одноразової покупки.",
+      "be": "Чытайце публікацыі, далучайцеся да абмеркаванняў і падтрымлівайце любімых аўтараў. Адкрыйце бясплатныя публікацыі, узроўні падпіскі і асобныя платныя допісы."
+    }
+  },
+  {
+    "key": "blog.home.eyebrow",
+    "values": {
+      "ru": "Сообщество Sharpy",
+      "en": "The Sharpy community",
+      "uk": "Спільнота Sharpy",
+      "be": "Супольнасць Sharpy"
+    }
+  },
+  {
+    "key": "blog.home.sign_in",
+    "values": {
+      "ru": "Войти и создать блог",
+      "en": "Sign in and start a blog",
+      "uk": "Увійти й розпочати блог",
+      "be": "Увайсці і пачаць блог"
+    }
+  },
+  {
+    "key": "blog.home.title",
+    "values": {
+      "ru": "Авторы Sharpy – ближе к своей аудитории",
+      "en": "Sharpy creators, closer to their audience",
+      "uk": "Автори Sharpy ближче до своєї аудиторії",
+      "be": "Аўтары Sharpy бліжэй да сваёй аўдыторыі"
+    }
+  },
+  {
+    "key": "blog.landing.explore",
+    "values": {
+      "ru": "Смотреть посты",
+      "en": "Explore posts",
+      "uk": "Переглянути дописи",
+      "be": "Агляд публікацый"
+    }
+  },
+  {
+    "key": "blog.landing.features",
+    "values": {
+      "ru": "Что есть в Sharpy Blog",
+      "en": "What Sharpy Blog offers",
+      "uk": "Що пропонує Sharpy Blog",
+      "be": "Што прапануе блог Sharpy"
+    }
+  },
+  {
+    "key": "blog.landing.features_list.feed.description",
+    "values": {
+      "ru": "Посты авторов, на которых вы подписаны, приходят в реальном времени.",
+      "en": "Posts from creators you follow arrive in real time.",
+      "uk": "Дописи авторів, за якими ви стежите, надходять у реальному часі.",
+      "be": "Публікацыі аўтараў, за якімі вы сочыце, паступаюць у рэальным часе."
+    }
+  },
+  {
+    "key": "blog.landing.features_list.feed.title",
+    "values": {
+      "ru": "Своя лента",
+      "en": "Your feed",
+      "uk": "Ваша стрічка",
+      "be": "Ваша стужка"
+    }
+  },
+  {
+    "key": "blog.landing.features_list.posts.description",
+    "values": {
+      "ru": "Текст, фото и видео из вашей медиатеки.",
+      "en": "Text, photos and videos from your media library.",
+      "uk": "Текст, фото й відео з вашої медіатеки.",
+      "be": "Тэкст, фота і відэа з вашай медыятэкі."
+    }
+  },
+  {
+    "key": "blog.landing.features_list.posts.title",
+    "values": {
+      "ru": "Посты с медиа",
+      "en": "Posts with media",
+      "uk": "Дописи з медіа",
+      "be": "Публікацыі з медыя"
+    }
+  },
+  {
+    "key": "blog.landing.features_list.support.description",
+    "values": {
+      "ru": "Донаты и сообщения авторам из кошелька Sharpy.",
+      "en": "Donations and messages to creators from the Sharpy wallet.",
+      "uk": "Донати й повідомлення авторам із гаманця Sharpy.",
+      "be": "Данаты і паведамленні аўтарам з кашалька Sharpy."
+    }
+  },
+  {
+    "key": "blog.landing.features_list.support.title",
+    "values": {
+      "ru": "Прямая поддержка",
+      "en": "Direct support",
+      "uk": "Пряма підтримка",
+      "be": "Непасрэдная падтрымка"
+    }
+  },
+  {
+    "key": "blog.landing.features_list.tiers.description",
+    "values": {
+      "ru": "Уровни с эмодзи или картинкой и эксклюзивные посты.",
+      "en": "Tiers with an emoji or an image badge and exclusive posts.",
+      "uk": "Рівні зі значком емодзі або зображенням та ексклюзивними дописами.",
+      "be": "Узроўні са значком эмодзі або выявай і эксклюзіўнымі публікацыямі."
+    }
+  },
+  {
+    "key": "blog.landing.features_list.tiers.title",
+    "values": {
+      "ru": "Уровни подписки",
+      "en": "Membership tiers",
+      "uk": "Рівні підписки",
+      "be": "Узроўні падпіскі"
+    }
+  },
+  {
+    "key": "blog.landing.preview_title",
+    "values": {
+      "ru": "Свежее от авторов",
+      "en": "Fresh from creators",
+      "uk": "Нове від авторів",
+      "be": "Новае ад аўтараў"
+    }
+  },
+  {
+    "key": "blog.load_error",
+    "values": {
+      "ru": "Не удалось загрузить. Проверьте соединение и повторите.",
+      "en": "Could not load. Check your connection and try again.",
+      "uk": "Не вдалося завантажити. Перевірте підключення та спробуйте ще раз.",
+      "be": "Не ўдалося загрузіць. Праверце злучэнне і паўтарыце спробу."
+    }
+  },
+  {
+    "key": "blog.load_more",
+    "values": {
+      "ru": "Показать ещё",
+      "en": "Show more",
+      "uk": "Показати ще",
+      "be": "Паказаць яшчэ"
+    }
+  },
+  {
+    "key": "blog.locked_badge",
+    "values": {
+      "ru": "Закрыто",
+      "en": "Locked",
+      "uk": "Закрито",
+      "be": "Закрыта"
+    }
+  },
+  {
+    "key": "blog.locked_media",
+    "values": {
+      "ru": "Закрытых медиафайлов: {{count}}",
+      "en": "{{count}} locked media files",
+      "uk": "Закритих медіафайлів: {{count}}",
+      "be": "Закрытых медыяфайлаў: {{count}}"
+    }
+  },
+  {
+    "key": "blog.locked.busy",
+    "values": {
+      "ru": "Оплачиваем…",
+      "en": "Paying…",
+      "uk": "Оплата…",
+      "be": "Аплата…"
+    }
+  },
+  {
+    "key": "blog.locked.confirm",
+    "values": {
+      "ru": "Оплатить {{price}} из кошелька",
+      "en": "Pay {{price}} from the wallet",
+      "uk": "Сплатити {{price}} з гаманця",
+      "be": "Аплаціць {{price}} з кашалька"
+    }
+  },
+  {
+    "key": "blog.locked.disabled",
+    "values": {
+      "ru": "Платные посты временно недоступны",
+      "en": "Paid posts are temporarily unavailable",
+      "uk": "Платні дописи тимчасово недоступні",
+      "be": "Платныя публікацыі часова недаступныя"
+    }
+  },
+  {
+    "key": "blog.locked.error",
+    "values": {
+      "ru": "Оплата не прошла. Повторите позже.",
+      "en": "Payment failed. Try again later.",
+      "uk": "Платіж не вдався. Спробуйте пізніше.",
+      "be": "Плацёж не прайшоў. Паўтарыце пазней."
+    }
+  },
+  {
+    "key": "blog.locked.insufficient",
+    "values": {
+      "ru": "Не хватает средств: нужно ещё {{missing}}. Открываем кошелёк…",
+      "en": "Not enough funds: {{missing}} more needed. Opening the wallet…",
+      "uk": "Недостатньо коштів: потрібно ще {{missing}}. Відкриваємо гаманець…",
+      "be": "Недастаткова сродкаў: трэба яшчэ {{missing}}. Адкрываецца кашалёк…"
+    }
+  },
+  {
+    "key": "blog.locked.need_tier",
+    "values": {
+      "ru": "Нужен уровень: {{name}}",
+      "en": "Required tier: {{name}}",
+      "uk": "Потрібний рівень: {{name}}",
+      "be": "Патрэбны ўзровень: {{name}}"
+    }
+  },
+  {
+    "key": "blog.locked.or_buy",
+    "values": {
+      "ru": "Или купить пост за {{price}}",
+      "en": "Or buy this post for {{price}}",
+      "uk": "Або придбайте цей допис за {{price}}",
+      "be": "Або купіць гэтую публікацыю за {{price}}"
+    }
+  },
+  {
+    "key": "blog.locked.paid_post",
+    "values": {
+      "ru": "Платный пост",
+      "en": "Paid post",
+      "uk": "Платний допис",
+      "be": "Платная публікацыя"
+    }
+  },
+  {
+    "key": "blog.locked.sign_in",
+    "values": {
+      "ru": "Войдите, чтобы открыть",
+      "en": "Sign in to unlock",
+      "uk": "Увійдіть, щоб розблокувати",
+      "be": "Увайдзіце, каб адкрыць"
+    }
+  },
+  {
+    "key": "blog.locked.subscribe_from",
+    "values": {
+      "ru": "Подписаться за {{price}}",
+      "en": "Subscribe for {{price}}",
+      "uk": "Підписатися за {{price}}",
+      "be": "Падпісацца за {{price}}"
+    }
+  },
+  {
+    "key": "blog.locked.success",
+    "values": {
+      "ru": "Пост открыт",
+      "en": "Post unlocked",
+      "uk": "Допис розблоковано",
+      "be": "Публікацыя адкрыта"
+    }
+  },
+  {
+    "key": "blog.locked.text",
+    "values": {
+      "ru": "Откройте его с помощью кошелька Sharpy. Оплата уходит автору, платформа удерживает {{fee}}%.",
+      "en": "Unlock it with your Sharpy wallet. The author receives the payment, the platform keeps {{fee}}%.",
+      "uk": "Розблокуйте його за допомогою гаманця Sharpy. Автор отримує оплату, платформа утримує {{fee}}%.",
+      "be": "Адкрыйце яе з дапамогай кашалька Sharpy. Аўтар атрымлівае аплату, платформа ўтрымлівае {{fee}}%."
+    }
+  },
+  {
+    "key": "blog.locked.tier_text",
+    "values": {
+      "ru": "Пост для уровня «{{name}}» и выше. Оформите подписку через кошелёк Sharpy, чтобы читать его и смотреть медиа.",
+      "en": "This post is for the “{{name}}” tier and higher. Subscribe with your Sharpy wallet to read it and see the media.",
+      "uk": "Цей допис для рівня «{{name}}» і вище. Оформіть підписку з гаманця Sharpy, щоб прочитати його й переглянути медіа.",
+      "be": "Гэтая публікацыя для ўзроўню «{{name}}» і вышэй. Аформіце падпіску з кашалька Sharpy, каб прачытаць яе і ўбачыць медыя."
+    }
+  },
+  {
+    "key": "blog.locked.tier_title",
+    "values": {
+      "ru": "Доступно подписчикам",
+      "en": "Available to subscribers",
+      "uk": "Доступно підписникам",
+      "be": "Даступна падпісчыкам"
+    }
+  },
+  {
+    "key": "blog.locked.title",
+    "values": {
+      "ru": "Это платный пост",
+      "en": "This post is paid",
+      "uk": "Цей допис платний",
+      "be": "Гэта платная публікацыя"
+    }
+  },
+  {
+    "key": "blog.locked.unlock",
+    "values": {
+      "ru": "Открыть за {{price}}",
+      "en": "Unlock for {{price}}",
+      "uk": "Розблокувати за {{price}}",
+      "be": "Адкрыць за {{price}}"
+    }
+  },
+  {
+    "key": "blog.media_count",
+    "values": {
+      "ru": "Медиа: {{count}}",
+      "en": "Media: {{count}}",
+      "uk": "Медіа: {{count}}",
+      "be": "Медыя: {{count}}"
+    }
+  },
+  {
+    "key": "blog.media.carousel",
+    "values": {
+      "ru": "Карусель",
+      "en": "Carousel",
+      "uk": "Карусель",
+      "be": "Карусель"
+    }
+  },
+  {
+    "key": "blog.media.empty",
+    "values": {
+      "ru": "Нет медиа по выбранным фильтрам.",
+      "en": "No media matches these filters.",
+      "uk": "Немає медіа за вибраними фільтрами.",
+      "be": "Няма медыя па выбраных фільтрах."
+    }
+  },
+  {
+    "key": "blog.media.error",
+    "values": {
+      "ru": "Не удалось загрузить медиафайл.",
+      "en": "This media could not be loaded.",
+      "uk": "Не вдалося завантажити медіафайл.",
+      "be": "Не ўдалося загрузіць медыяфайл."
+    }
+  },
+  {
+    "key": "blog.media.filter",
+    "values": {
+      "ru": "Тип медиа",
+      "en": "Media type",
+      "uk": "Тип медіа",
+      "be": "Тып медыя"
+    }
+  },
+  {
+    "key": "blog.media.filter_all",
+    "values": {
+      "ru": "Фото и видео",
+      "en": "Photos and videos",
+      "uk": "Фото й відео",
+      "be": "Фота і відэа"
+    }
+  },
+  {
+    "key": "blog.media.filter_images",
+    "values": {
+      "ru": "Фото",
+      "en": "Photos",
+      "uk": "Фото",
+      "be": "Фота"
+    }
+  },
+  {
+    "key": "blog.media.filter_videos",
+    "values": {
+      "ru": "Видео",
+      "en": "Videos",
+      "uk": "Відео",
+      "be": "Відэа"
+    }
+  },
+  {
+    "key": "blog.media.gallery",
+    "values": {
+      "ru": "Медиа публикации",
+      "en": "Post media",
+      "uk": "Медіа публікації",
+      "be": "Медыя публікацыі"
+    }
+  },
+  {
+    "key": "blog.media.image",
+    "values": {
+      "ru": "Фото",
+      "en": "Photo",
+      "uk": "Фото",
+      "be": "Фота"
+    }
+  },
+  {
+    "key": "blog.media.navigation",
+    "values": {
+      "ru": "Навигация по медиа",
+      "en": "Media navigation",
+      "uk": "Навігація медіа",
+      "be": "Навігацыя па медыя"
+    }
+  },
+  {
+    "key": "blog.media.next",
+    "values": {
+      "ru": "Следующий медиафайл",
+      "en": "Next media",
+      "uk": "Наступний медіафайл",
+      "be": "Наступны медыяфайл"
+    }
+  },
+  {
+    "key": "blog.media.open",
+    "values": {
+      "ru": "Открыть медиа {{current}} из {{total}}",
+      "en": "Open media {{current}} of {{total}}",
+      "uk": "Відкрити медіа {{current}} з {{total}}",
+      "be": "Адкрыць медыя {{current}} з {{total}}"
+    }
+  },
+  {
+    "key": "blog.media.position",
+    "values": {
+      "ru": "{{current}} / {{total}}",
+      "en": "{{current}} / {{total}}",
+      "uk": "{{current}} / {{total}}",
+      "be": "{{current}} / {{total}}"
+    }
+  },
+  {
+    "key": "blog.media.previous",
+    "values": {
+      "ru": "Предыдущий медиафайл",
+      "en": "Previous media",
+      "uk": "Попередній медіафайл",
+      "be": "Папярэдні медыяфайл"
+    }
+  },
+  {
+    "key": "blog.media.video",
+    "values": {
+      "ru": "Видео",
+      "en": "Video",
+      "uk": "Відео",
+      "be": "Відэа"
+    }
+  },
+  {
+    "key": "blog.media.viewer",
+    "values": {
+      "ru": "Полноэкранный просмотр медиа",
+      "en": "Full-screen media viewer",
+      "uk": "Повноекранний перегляд медіа",
+      "be": "Поўнаэкранны прагляд медыя"
+    }
+  },
+  {
+    "key": "blog.mine.edit",
+    "values": {
+      "ru": "Изменить",
+      "en": "Edit",
+      "uk": "Редагувати",
+      "be": "Рэдагаваць"
+    }
+  },
+  {
+    "key": "blog.mine.empty",
+    "values": {
+      "ru": "У вас пока нет постов",
+      "en": "You have no posts yet",
+      "uk": "У вас поки немає дописів",
+      "be": "У вас пакуль няма публікацый"
+    }
+  },
+  {
+    "key": "blog.my_subs.all",
+    "values": {
+      "ru": "Все",
+      "en": "All",
+      "uk": "Усі",
+      "be": "Усе"
+    }
+  },
+  {
+    "key": "blog.my_subs.title",
+    "values": {
+      "ru": "Мои подписки",
+      "en": "My subscriptions",
+      "uk": "Мої підписки",
+      "be": "Мае падпіскі"
+    }
+  },
+  {
+    "key": "blog.nav.home",
+    "values": {
+      "ru": "Главная",
+      "en": "Home",
+      "uk": "Головна",
+      "be": "Галоўная"
+    }
+  },
+  {
+    "key": "blog.nav.studio_panel",
+    "values": {
+      "ru": "Панель студии",
+      "en": "Studio dashboard",
+      "uk": "Панель студії",
+      "be": "Панэль студыі"
+    }
+  },
+  {
+    "key": "blog.not_found",
+    "values": {
+      "ru": "Пост не найден",
+      "en": "Post not found",
+      "uk": "Допис не знайдено",
+      "be": "Публікацыя не знойдзена"
+    }
+  },
+  {
+    "key": "blog.per_month",
+    "values": {
+      "ru": "{{price}} в месяц",
+      "en": "{{price}} / month",
+      "uk": "{{price}} / місяць",
+      "be": "{{price}} / месяц"
+    }
+  },
+  {
+    "key": "blog.post_sidebar.all_tiers",
+    "values": {
+      "ru": "Все уровни подписки",
+      "en": "All subscription tiers",
+      "uk": "Усі рівні підписки",
+      "be": "Усе ўзроўні падпіскі"
+    }
+  },
+  {
+    "key": "blog.post_sidebar.my_blog",
+    "values": {
+      "ru": "Мой блог",
+      "en": "My blog",
+      "uk": "Мій блог",
+      "be": "Мой блог"
+    }
+  },
+  {
+    "key": "blog.post_sidebar.related",
+    "values": {
+      "ru": "Ещё у автора",
+      "en": "More from this creator",
+      "uk": "Більше від цього автора",
+      "be": "Яшчэ ад гэтага аўтара"
+    }
+  },
+  {
+    "key": "blog.post_sidebar.title",
+    "values": {
+      "ru": "Об авторе и других публикациях",
+      "en": "Creator and related posts",
+      "uk": "Автор і пов’язані дописи",
+      "be": "Аўтар і звязаныя публікацыі"
+    }
+  },
+  {
+    "key": "blog.posts_title",
+    "values": {
+      "ru": "Посты",
+      "en": "Posts",
+      "uk": "Дописи",
+      "be": "Публікацыі"
+    }
+  },
+  {
+    "key": "blog.reaction.clap",
+    "values": {
+      "ru": "Аплодисменты",
+      "en": "Applause",
+      "uk": "Оплески",
+      "be": "Апладысменты"
+    }
+  },
+  {
+    "key": "blog.reaction.fire",
+    "values": {
+      "ru": "Огонь",
+      "en": "Fire",
+      "uk": "Вогонь",
+      "be": "Агонь"
+    }
+  },
+  {
+    "key": "blog.reaction.heart",
+    "values": {
+      "ru": "Нравится",
+      "en": "Love",
+      "uk": "Любов",
+      "be": "Любоў"
+    }
+  },
+  {
+    "key": "blog.reaction.laugh",
+    "values": {
+      "ru": "Смешно",
+      "en": "Funny",
+      "uk": "Смішно",
+      "be": "Смешна"
+    }
+  },
+  {
+    "key": "blog.reaction.sad",
+    "values": {
+      "ru": "Грустно",
+      "en": "Sad",
+      "uk": "Сумно",
+      "be": "Сумна"
+    }
+  },
+  {
+    "key": "blog.reaction.wow",
+    "values": {
+      "ru": "Вау",
+      "en": "Wow",
+      "uk": "Вау",
+      "be": "Ваў"
+    }
+  },
+  {
+    "key": "blog.reactions_count",
+    "values": {
+      "ru": "Реакции: {{count}}",
+      "en": "Reactions: {{count}}",
+      "uk": "Реакцій: {{count}}",
+      "be": "Рэакцыі: {{count}}"
+    }
+  },
+  {
+    "key": "blog.retry",
+    "values": {
+      "ru": "Повторить",
+      "en": "Retry",
+      "uk": "Повторити",
+      "be": "Паўтарыць"
+    }
+  },
+  {
+    "key": "blog.sign_in",
+    "values": {
+      "ru": "Войти",
+      "en": "Sign in",
+      "uk": "Увійти",
+      "be": "Увайсці"
+    }
+  },
+  {
+    "key": "blog.sign_in_hint",
+    "values": {
+      "ru": "Войдите, чтобы открыть эту страницу",
+      "en": "Sign in to see this page",
+      "uk": "Увійдіть, щоб переглянути цю сторінку",
+      "be": "Увайдзіце, каб убачыць гэтую старонку"
+    }
+  },
+  {
+    "key": "blog.stats.followers",
+    "values": {
+      "ru": "Отслеживают",
+      "en": "Followers",
+      "uk": "Читачі",
+      "be": "Падпісчыкі"
+    }
+  },
+  {
+    "key": "blog.stats.posts",
+    "values": {
+      "ru": "Посты",
+      "en": "Posts",
+      "uk": "Дописи",
+      "be": "Публікацыі"
+    }
+  },
+  {
+    "key": "blog.stats.subscribers",
+    "values": {
+      "ru": "Платные подписчики",
+      "en": "Paid subscribers",
+      "uk": "Платні підписники",
+      "be": "Платныя падпісчыкі"
+    }
+  },
+  {
+    "key": "blog.studio.about",
+    "values": {
+      "ru": "О канале",
+      "en": "About the channel",
+      "uk": "Про канал",
+      "be": "Пра канал"
+    }
+  },
+  {
+    "key": "blog.studio.about_desc",
+    "values": {
+      "ru": "Так читатели видят ваш канал. Изменения сохраняются автоматически.",
+      "en": "This is how readers see your channel. Changes are saved automatically.",
+      "uk": "Так читачі бачать ваш канал. Зміни зберігаються автоматично.",
+      "be": "Так чытачы бачаць ваш канал. Змяненні захоўваюцца аўтаматычна."
+    }
+  },
+  {
+    "key": "blog.studio.add_tier",
+    "values": {
+      "ru": "Добавить уровень",
+      "en": "Add tier",
+      "uk": "Додати рівень",
+      "be": "Дадаць узровень"
+    }
+  },
+  {
+    "key": "blog.studio.archive",
+    "values": {
+      "ru": "Архивировать (скрыть от новых подписчиков)",
+      "en": "Archive (hide from new subscribers)",
+      "uk": "Архівувати (приховати від нових підписників)",
+      "be": "Архіваваць (схаваць ад новых падпісчыкаў)"
+    }
+  },
+  {
+    "key": "blog.studio.banned_words",
+    "values": {
+      "ru": "Запрещённые слова",
+      "en": "Banned words",
+      "uk": "Заборонені слова",
+      "be": "Забароненыя словы"
+    }
+  },
+  {
+    "key": "blog.studio.banned_words_hint",
+    "values": {
+      "ru": "Через запятую. Они скрываются в комментариях, сообщениях и сообщениях к донатам (запрещённые слова вашего канала тоже действуют).",
+      "en": "Comma-separated. They are masked in comments, messages and donation messages (your channel's banned words apply too).",
+      "uk": "Через кому. Вони маскуються в коментарях, повідомленнях і повідомленнях донатів (також діють заборонені слова вашого каналу).",
+      "be": "Праз коску. Яны маскіруюцца ў каментарыях, паведамленнях і паведамленнях данатаў (таксама ўжываюцца забароненыя словы вашага канала)."
+    }
+  },
+  {
+    "key": "blog.studio.banner",
+    "values": {
+      "ru": "Баннер",
+      "en": "Banner",
+      "uk": "Банер",
+      "be": "Банер"
+    }
+  },
+  {
+    "key": "blog.studio.banner_crop",
+    "values": {
+      "ru": "Обрезать баннер",
+      "en": "Crop banner",
+      "uk": "Обрізати банер",
+      "be": "Абрэзаць банер"
+    }
+  },
+  {
+    "key": "blog.studio.banner_desc",
+    "values": {
+      "ru": "Выберите область изображения 4:1. Пунктир показывает видимую область на мобильных устройствах.",
+      "en": "Choose a 4:1 image area. The dashed guide shows the area visible on mobile devices.",
+      "uk": "Виберіть область зображення 4:1. Пунктир показує область, видиму на мобільних пристроях.",
+      "be": "Выберыце вобласць выявы 4:1. Пункцір паказвае вобласць, бачную на мабільных прыладах."
+    }
+  },
+  {
+    "key": "blog.studio.bio",
+    "values": {
+      "ru": "О себе",
+      "en": "About you",
+      "uk": "Про себе",
+      "be": "Пра вас"
+    }
+  },
+  {
+    "key": "blog.studio.bio_hint",
+    "values": {
+      "ru": "Пара строк о том, о чём ваш блог и как часто выходят посты.",
+      "en": "A couple of lines about your blog and how often you post.",
+      "uk": "Кілька рядків про ваш блог і частоту публікацій.",
+      "be": "Некалькі радкоў пра ваш блог і частату публікацый."
+    }
+  },
+  {
+    "key": "blog.studio.content.actions",
+    "values": {
+      "ru": "Действия",
+      "en": "Actions",
+      "uk": "Дії",
+      "be": "Дзеянні"
+    }
+  },
+  {
+    "key": "blog.studio.content.date",
+    "values": {
+      "ru": "Дата",
+      "en": "Date",
+      "uk": "Дата",
+      "be": "Дата"
+    }
+  },
+  {
+    "key": "blog.studio.content.deleting",
+    "values": {
+      "ru": "Удаляем «{title}»",
+      "en": "Deleting “{title}”",
+      "uk": "Видалення «{title}»",
+      "be": "Выдаленне «{title}»"
+    }
+  },
+  {
+    "key": "blog.studio.content.edited",
+    "values": {
+      "ru": "изменён {when}",
+      "en": "edited {when}",
+      "uk": "відредаговано {when}",
+      "be": "зменена {when}"
+    }
+  },
+  {
+    "key": "blog.studio.content.no_drafts",
+    "values": {
+      "ru": "Черновиков нет. Всё, что вы начинаете писать, сохраняется здесь автоматически.",
+      "en": "No drafts. Everything you start writing is saved here automatically.",
+      "uk": "Чернеток немає. Усе, що ви починаєте писати, автоматично зберігається тут.",
+      "be": "Няма чарнавікоў. Усё, што вы пачынаеце пісаць, аўтаматычна захоўваецца тут."
+    }
+  },
+  {
+    "key": "blog.studio.content.post",
+    "values": {
+      "ru": "Пост",
+      "en": "Post",
+      "uk": "Допис",
+      "be": "Публікацыя"
+    }
+  },
+  {
+    "key": "blog.studio.credited",
+    "values": {
+      "ru": "зачислено {{amount}}",
+      "en": "credited {{amount}}",
+      "uk": "зараховано {{amount}}",
+      "be": "залічана {{amount}}"
+    }
+  },
+  {
+    "key": "blog.studio.dash.comments",
+    "values": {
+      "ru": "Комментарии",
+      "en": "Comments",
+      "uk": "Коментарі",
+      "be": "Каментарыі"
+    }
+  },
+  {
+    "key": "blog.studio.dash.drafts",
+    "values": {
+      "ru": "Черновиков: {count}",
+      "en": "Drafts: {count}",
+      "uk": "Чернеток: {count}",
+      "be": "Чарнавікі: {count}"
+    }
+  },
+  {
+    "key": "blog.studio.dash.engagement",
+    "values": {
+      "ru": "На пост",
+      "en": "Per post",
+      "uk": "На допис",
+      "be": "На публікацыю"
+    }
+  },
+  {
+    "key": "blog.studio.dash.engagement_hint",
+    "values": {
+      "ru": "Реакции и комментарии на один пост",
+      "en": "Reactions and comments per post",
+      "uk": "Реакції та коментарі на допис",
+      "be": "Рэакцыі і каментарыі на публікацыю"
+    }
+  },
+  {
+    "key": "blog.studio.dash.latest_drafts",
+    "values": {
+      "ru": "Последние черновики",
+      "en": "Latest drafts",
+      "uk": "Останні чернетки",
+      "be": "Апошнія чарнавікі"
+    }
+  },
+  {
+    "key": "blog.studio.dash.new_followers",
+    "values": {
+      "ru": "+{count} за 30 дней",
+      "en": "+{count} in 30 days",
+      "uk": "+{count} за 30 днів",
+      "be": "+{count} за 30 дзён"
+    }
+  },
+  {
+    "key": "blog.studio.dash.no_drafts",
+    "values": {
+      "ru": "Черновиков нет",
+      "en": "No drafts",
+      "uk": "Немає чернеток",
+      "be": "Няма чарнавікоў"
+    }
+  },
+  {
+    "key": "blog.studio.dash.reactions",
+    "values": {
+      "ru": "Реакции",
+      "en": "Reactions",
+      "uk": "Реакції",
+      "be": "Рэакцыі"
+    }
+  },
+  {
+    "key": "blog.studio.dash.summary",
+    "values": {
+      "ru": "Сводка канала",
+      "en": "Channel summary",
+      "uk": "Зведення каналу",
+      "be": "Агляд канала"
+    }
+  },
+  {
+    "key": "blog.studio.dash.top",
+    "values": {
+      "ru": "Лучшие посты",
+      "en": "Top posts",
+      "uk": "Найкращі дописи",
+      "be": "Топ публікацый"
+    }
+  },
+  {
+    "key": "blog.studio.dash.top_empty",
+    "values": {
+      "ru": "Опубликуйте пост, чтобы увидеть статистику.",
+      "en": "Publish a post to see its stats.",
+      "uk": "Опублікуйте допис, щоб побачити його статистику.",
+      "be": "Апублікуйце допіс, каб убачыць яго статыстыку."
+    }
+  },
+  {
+    "key": "blog.studio.dm_every",
+    "values": {
+      "ru": "Каждое сообщение",
+      "en": "Every message",
+      "uk": "Кожне повідомлення",
+      "be": "Кожнае паведамленне"
+    }
+  },
+  {
+    "key": "blog.studio.dm_every_desc",
+    "values": {
+      "ru": "Оплачивается за каждое сообщение читателя. 0 или пусто – бесплатно.",
+      "en": "Paid for every reader message. 0 or empty – free.",
+      "uk": "Оплачується за кожне повідомлення читача. 0 або порожнє поле – безкоштовно.",
+      "be": "Аплачваецца кожнае паведамленне чытача. 0 або пустое значэнне – бясплатна."
+    }
+  },
+  {
+    "key": "blog.studio.dm_first",
+    "values": {
+      "ru": "Первое сообщение",
+      "en": "First message",
+      "uk": "Перше повідомлення",
+      "be": "Першае паведамленне"
+    }
+  },
+  {
+    "key": "blog.studio.dm_first_desc",
+    "values": {
+      "ru": "Оплачивается один раз при начале переписки. 0 или пусто – бесплатно.",
+      "en": "Paid once when a conversation starts. 0 or empty – free.",
+      "uk": "Оплачується один раз на початку розмови. 0 або порожнє поле – безкоштовно.",
+      "be": "Аплачваецца адзін раз пры пачатку размовы. 0 або пустое значэнне – бясплатна."
+    }
+  },
+  {
+    "key": "blog.studio.dm_on",
+    "values": {
+      "ru": "Разрешить личные сообщения",
+      "en": "Allow private messages",
+      "uk": "Дозволити особисті повідомлення",
+      "be": "Дазволіць асабістыя паведамленні"
+    }
+  },
+  {
+    "key": "blog.studio.dm_on_desc",
+    "values": {
+      "ru": "Читатели смогут начать с вами переписку.",
+      "en": "Readers can start a conversation with you.",
+      "uk": "Читачі можуть розпочати розмову з вами.",
+      "be": "Чытачы могуць пачынаць размову з вамі."
+    }
+  },
+  {
+    "key": "blog.studio.dm_paid",
+    "values": {
+      "ru": "Платные сообщения",
+      "en": "Paid messages",
+      "uk": "Платні повідомлення",
+      "be": "Платныя паведамленні"
+    }
+  },
+  {
+    "key": "blog.studio.dm_paid_hint",
+    "values": {
+      "ru": "Читатель оплачивает сообщение из кошелька до доставки; ваши ответы бесплатны. «Каждое сообщение» важнее «первого».",
+      "en": "Readers pay from the wallet before the message is delivered; your replies are free. “Every message” overrides “first message”.",
+      "uk": "Читачі сплачують із гаманця до доставки повідомлення; ваші відповіді безкоштовні. «Кожне повідомлення» має пріоритет над «першим повідомленням».",
+      "be": "Чытачы плацяць з кашалька перад дастаўкай паведамлення; вашы адказы бясплатныя. «Кожнае паведамленне» мае прыярытэт над «першым паведамленнем»."
+    }
+  },
+  {
+    "key": "blog.studio.dm_section",
+    "values": {
+      "ru": "Личные сообщения",
+      "en": "Direct messages",
+      "uk": "Особисті повідомлення",
+      "be": "Асабістыя паведамленні"
+    }
+  },
+  {
+    "key": "blog.studio.dm_section_desc",
+    "values": {
+      "ru": "Кто и как может написать вам в личку.",
+      "en": "Who can message you and how.",
+      "uk": "Хто і як може вам писати.",
+      "be": "Хто і як можа вам пісаць."
+    }
+  },
+  {
+    "key": "blog.studio.dm_subs_only",
+    "values": {
+      "ru": "Писать могут только платные подписчики",
+      "en": "Only paid subscribers can write",
+      "uk": "Лише платні підписники можуть писати",
+      "be": "Пісаць могуць толькі платныя падпісчыкі"
+    }
+  },
+  {
+    "key": "blog.studio.dm_subs_only_desc",
+    "values": {
+      "ru": "Писать смогут только читатели с активным уровнем.",
+      "en": "Only readers with an active tier can message you.",
+      "uk": "Лише читачі з активним рівнем підписки можуть вам писати.",
+      "be": "Толькі чытачы з актыўным узроўнем могуць вам пісаць."
+    }
+  },
+  {
+    "key": "blog.studio.donation_min",
+    "values": {
+      "ru": "Минимальный донат",
+      "en": "Minimum donation",
+      "uk": "Мінімальний донат",
+      "be": "Мінімальны данат"
+    }
+  },
+  {
+    "key": "blog.studio.donation_min_desc",
+    "values": {
+      "ru": "Донаты меньше этой суммы не принимаются.",
+      "en": "Donations below this amount are not accepted.",
+      "uk": "Донати нижче цієї суми не приймаються.",
+      "be": "Данаты ніжэй за гэтую суму не прымаюцца."
+    }
+  },
+  {
+    "key": "blog.studio.donation_min_error",
+    "values": {
+      "ru": "Минимум 1 ₽",
+      "en": "At least 1 ₽",
+      "uk": "Щонайменше 1 ₽",
+      "be": "Не менш за 1 ₽"
+    }
+  },
+  {
+    "key": "blog.studio.donations",
+    "values": {
+      "ru": "Донаты",
+      "en": "Donations",
+      "uk": "Донати",
+      "be": "Данаты"
+    }
+  },
+  {
+    "key": "blog.studio.donations_count",
+    "values": {
+      "ru": "Донатов: {{count}}",
+      "en": "Donations: {{count}}",
+      "uk": "Донатів: {{count}}",
+      "be": "Данаты: {{count}}"
+    }
+  },
+  {
+    "key": "blog.studio.donations_desc",
+    "values": {
+      "ru": "Разовая поддержка из кошелька Sharpy без подписки.",
+      "en": "One-off support from the Sharpy wallet, no subscription needed.",
+      "uk": "Одноразова підтримка з гаманця Sharpy, підписка не потрібна.",
+      "be": "Разавая падтрымка з кашалька Sharpy, падпіска не патрэбна."
+    }
+  },
+  {
+    "key": "blog.studio.donations_on",
+    "values": {
+      "ru": "Принимать донаты из кошелька",
+      "en": "Accept donations from the wallet",
+      "uk": "Приймати донати з гаманця",
+      "be": "Прымаць данаты з кашалька"
+    }
+  },
+  {
+    "key": "blog.studio.donations_on_desc",
+    "values": {
+      "ru": "На странице канала появится кнопка «Поддержать».",
+      "en": "A \"Support\" button appears on your channel page.",
+      "uk": "На сторінці вашого каналу з’являється кнопка «Підтримати».",
+      "be": "На старонцы вашага канала з'яўляецца кнопка «Падтрымаць»."
+    }
+  },
+  {
+    "key": "blog.studio.donations_total",
+    "values": {
+      "ru": "Зачислено {{amount}}",
+      "en": "Credited {{amount}}",
+      "uk": "Зараховано {{amount}}",
+      "be": "Залічана {{amount}}"
+    }
+  },
+  {
+    "key": "blog.studio.no_donations",
+    "values": {
+      "ru": "Донатов пока нет",
+      "en": "No donations yet",
+      "uk": "Донатів поки немає",
+      "be": "Данатаў пакуль няма"
+    }
+  },
+  {
+    "key": "blog.studio.no_donations_text",
+    "values": {
+      "ru": "Включите донаты в настройках канала, и поддержка читателей появится здесь.",
+      "en": "Turn on donations in the channel settings and reader support will show up here.",
+      "uk": "Увімкніть донати в налаштуваннях каналу, і підтримка читачів з’явиться тут.",
+      "be": "Уключыце данаты ў наладах канала, і падтрымка чытачоў з'явіцца тут."
+    }
+  },
+  {
+    "key": "blog.studio.no_subscribers",
+    "values": {
+      "ru": "Подписчиков пока нет",
+      "en": "No subscribers yet",
+      "uk": "Підписників поки немає",
+      "be": "Падпісчыкаў пакуль няма"
+    }
+  },
+  {
+    "key": "blog.studio.no_subscribers_text",
+    "values": {
+      "ru": "Публикуйте посты и делитесь ссылкой на канал – подписчики появятся здесь.",
+      "en": "Publish posts and share your channel link – followers will show up here.",
+      "uk": "Публікуйте дописи й діліться посиланням на канал – читачі з’являтимуться тут.",
+      "be": "Публікуйце допісы і дзяліцеся спасылкай на свой канал – падпісчыкі з'явяцца тут."
+    }
+  },
+  {
+    "key": "blog.studio.remove_tier",
+    "values": {
+      "ru": "Удалить уровень",
+      "en": "Remove tier",
+      "uk": "Видалити рівень",
+      "be": "Выдаліць узровень"
+    }
+  },
+  {
+    "key": "blog.studio.storage",
+    "values": {
+      "ru": "Хранилище медиа",
+      "en": "Media storage",
+      "uk": "Медіасховище",
+      "be": "Сховішча медыя"
+    }
+  },
+  {
+    "key": "blog.studio.storage_desc",
+    "values": {
+      "ru": "Место под баннер, обложки и галереи постов.",
+      "en": "Space for the banner, covers and post galleries.",
+      "uk": "Місце для банера, обкладинок і галерей дописів.",
+      "be": "Месца для банера, вокладак і галерэй публікацый."
+    }
+  },
+  {
+    "key": "blog.studio.storage_levels",
+    "values": {
+      "ru": "Уровни: базовый {{base}}; подписчики → объём: {{levels}}",
+      "en": "Levels: {{base}} base; subscribers → quota: {{levels}}",
+      "uk": "Рівні: базовий {{base}}; підписники → квота: {{levels}}",
+      "be": "Узроўні: базавы {{base}}; падпісчыкі → квота: {{levels}}"
+    }
+  },
+  {
+    "key": "blog.studio.storage_next",
+    "values": {
+      "ru": "Ещё {{count}} платных подписчиков → {{quota}}",
+      "en": "{{count}} more paid subscribers → {{quota}}",
+      "uk": "Ще {{count}} платних підписників → {{quota}}",
+      "be": "Яшчэ {{count}} платных падпісчыкаў → {{quota}}"
+    }
+  },
+  {
+    "key": "blog.studio.storage_top",
+    "values": {
+      "ru": "У вас максимальный уровень хранилища",
+      "en": "You have the top storage level",
+      "uk": "Ви маєте найвищий рівень сховища",
+      "be": "У вас найвышэйшы ўзровень сховішча"
+    }
+  },
+  {
+    "key": "blog.studio.storage_used",
+    "values": {
+      "ru": "Занято {{used}} из {{quota}}",
+      "en": "Used {{used}} of {{quota}}",
+      "uk": "Використано {{used}} із {{quota}}",
+      "be": "Выкарыстана {{used}} з {{quota}}"
+    }
+  },
+  {
+    "key": "blog.studio.subscribers_count",
+    "values": {
+      "ru": "Всего подписчиков: {{count}}",
+      "en": "Followers: {{count}}",
+      "uk": "Читачів: {{count}}",
+      "be": "Падпісчыкі: {{count}}"
+    }
+  },
+  {
+    "key": "blog.studio.subscribers_paid",
+    "values": {
+      "ru": "Из них платных: {{count}}",
+      "en": "Paid: {{count}}",
+      "uk": "Платних: {{count}}",
+      "be": "Платныя: {{count}}"
+    }
+  },
+  {
+    "key": "blog.studio.tab.content",
+    "values": {
+      "ru": "Контент",
+      "en": "Content",
+      "uk": "Вміст",
+      "be": "Змесціва"
+    }
+  },
+  {
+    "key": "blog.studio.tab.dashboard",
+    "values": {
+      "ru": "Панель",
+      "en": "Dashboard",
+      "uk": "Панель керування",
+      "be": "Панэль кіравання"
+    }
+  },
+  {
+    "key": "blog.studio.tab.donations",
+    "values": {
+      "ru": "Донаты",
+      "en": "Donations",
+      "uk": "Донати",
+      "be": "Данаты"
+    }
+  },
+  {
+    "key": "blog.studio.tab.drafts",
+    "values": {
+      "ru": "Черновики",
+      "en": "Drafts",
+      "uk": "Чернетки",
+      "be": "Чарнавікі"
+    }
+  },
+  {
+    "key": "blog.studio.tab.messages",
+    "values": {
+      "ru": "Сообщения",
+      "en": "Messages",
+      "uk": "Повідомлення",
+      "be": "Паведамленні"
+    }
+  },
+  {
+    "key": "blog.studio.tab.profile",
+    "values": {
+      "ru": "Канал",
+      "en": "Channel",
+      "uk": "Канал",
+      "be": "Канал"
+    }
+  },
+  {
+    "key": "blog.studio.tab.subscribers",
+    "values": {
+      "ru": "Подписчики",
+      "en": "Subscribers",
+      "uk": "Підписники",
+      "be": "Падпісчыкі"
+    }
+  },
+  {
+    "key": "blog.studio.tab.tiers",
+    "values": {
+      "ru": "Уровни",
+      "en": "Tiers",
+      "uk": "Рівні",
+      "be": "Узроўні"
+    }
+  },
+  {
+    "key": "blog.studio.tier_color",
+    "values": {
+      "ru": "Цвет уровня",
+      "en": "Tier color",
+      "uk": "Колір рівня",
+      "be": "Колер узроўню"
+    }
+  },
+  {
+    "key": "blog.studio.tier_name",
+    "values": {
+      "ru": "Название уровня",
+      "en": "Tier name",
+      "uk": "Назва рівня",
+      "be": "Назва ўзроўню"
+    }
+  },
+  {
+    "key": "blog.studio.tier_perks",
+    "values": {
+      "ru": "Что входит",
+      "en": "Perks",
+      "uk": "Переваги",
+      "be": "Прывілеі"
+    }
+  },
+  {
+    "key": "blog.studio.tier_perks_hint",
+    "values": {
+      "ru": "По одному пункту в строке",
+      "en": "One per line",
+      "uk": "По одному в рядку",
+      "be": "Па адным на радок"
+    }
+  },
+  {
+    "key": "blog.studio.tier_price",
+    "values": {
+      "ru": "Цена в месяц, ₽",
+      "en": "Price per month, ₽",
+      "uk": "Ціна на місяць, ₽",
+      "be": "Кошт за месяц, ₽"
+    }
+  },
+  {
+    "key": "blog.studio.tiers_hint",
+    "values": {
+      "ru": "Читатели платят ежемесячно из кошелька Sharpy. Старшие уровни открывают посты младших. Уровень с подписчиками или постами можно только архивировать.",
+      "en": "Readers pay monthly from their Sharpy wallet. Higher tiers include posts of lower ones. A tier with subscribers or posts can only be archived.",
+      "uk": "Читачі сплачують щомісяця з гаманця Sharpy. Вищі рівні включають дописи нижчих. Рівень із підписниками або дописами можна лише архівувати.",
+      "be": "Чытачы плацяць штомесяц з кашалька Sharpy. Вышэйшыя ўзроўні ўключаюць публікацыі ніжэйшых. Узровень з падпісчыкамі або публікацыямі можна толькі архіваваць."
+    }
+  },
+  {
+    "key": "blog.studio.title",
+    "values": {
+      "ru": "Студия",
+      "en": "Studio",
+      "uk": "Студія",
+      "be": "Студыя"
+    }
+  },
+  {
+    "key": "blog.studio.unarchive",
+    "values": {
+      "ru": "Восстановить",
+      "en": "Restore",
+      "uk": "Відновити",
+      "be": "Аднавіць"
+    }
+  },
+  {
+    "key": "blog.sub.active_ends",
+    "values": {
+      "ru": "{{name}} · действует до {{date}}",
+      "en": "{{name}} · active until {{date}}",
+      "uk": "{{name}} · діє до {{date}}",
+      "be": "{{name}} · дзейнічае да {{date}}"
+    }
+  },
+  {
+    "key": "blog.sub.active_renews",
+    "values": {
+      "ru": "{{name}} · продление {{date}}",
+      "en": "{{name}} · renews on {{date}}",
+      "uk": "{{name}} · поновлення {{date}}",
+      "be": "{{name}} · падаўжэнне {{date}}"
+    }
+  },
+  {
+    "key": "blog.sub.cancel",
+    "values": {
+      "ru": "Отменить подписку",
+      "en": "Cancel subscription",
+      "uk": "Скасувати підписку",
+      "be": "Скасаваць падпіску"
+    }
+  },
+  {
+    "key": "blog.sub.cancel_confirm",
+    "values": {
+      "ru": "Отменить подписку? Доступ сохранится до конца оплаченного периода.",
+      "en": "Cancel the subscription? Access stays until the end of the paid period.",
+      "uk": "Скасувати підписку? Доступ збережеться до кінця оплаченого періоду.",
+      "be": "Скасаваць падпіску? Доступ застанецца да канца аплачанага перыяду."
+    }
+  },
+  {
+    "key": "blog.sub.cancelled",
+    "values": {
+      "ru": "Продление отменено",
+      "en": "Renewal is cancelled",
+      "uk": "Поновлення скасовано",
+      "be": "Падаўжэнне скасавана"
+    }
+  },
+  {
+    "key": "blog.sub.current",
+    "values": {
+      "ru": "Ваш уровень",
+      "en": "Your tier",
+      "uk": "Ваш рівень",
+      "be": "Ваш узровень"
+    }
+  },
+  {
+    "key": "blog.sub.pay",
+    "values": {
+      "ru": "Оплатить {{price}}",
+      "en": "Pay {{price}}",
+      "uk": "Сплатити {{price}}",
+      "be": "Аплаціць {{price}}"
+    }
+  },
+  {
+    "key": "blog.sub.resume",
+    "values": {
+      "ru": "Возобновить",
+      "en": "Resume",
+      "uk": "Відновити",
+      "be": "Аднавіць"
+    }
+  },
+  {
+    "key": "blog.sub.subscribe",
+    "values": {
+      "ru": "Подписаться",
+      "en": "Subscribe",
+      "uk": "Підписатися",
+      "be": "Падпісацца"
+    }
+  },
+  {
+    "key": "blog.sub.success",
+    "values": {
+      "ru": "Вы подписались: {{name}}",
+      "en": "You are subscribed: {{name}}",
+      "uk": "Ви підписані: {{name}}",
+      "be": "Вы падпісаліся: {{name}}"
+    }
+  },
+  {
+    "key": "blog.sub.terms",
+    "values": {
+      "ru": "{{price}} спишется из кошелька Sharpy сейчас и затем каждые 30 дней, пока вы не отмените подписку. Комиссия платформы – {{fee}}%.",
+      "en": "{{price}} is charged from your Sharpy wallet now and every 30 days until you cancel. The platform keeps {{fee}}%.",
+      "uk": "{{price}} списується з вашого гаманця Sharpy зараз і кожні 30 днів до скасування підписки. Платформа утримує {{fee}}%.",
+      "be": "{{price}} спісваецца з кашалька Sharpy зараз і кожныя 30 дзён, пакуль вы не скасуеце падпіску. Платформа ўтрымлівае {{fee}}%."
+    }
+  },
+  {
+    "key": "blog.sub.title",
+    "values": {
+      "ru": "Подписка",
+      "en": "Subscription",
+      "uk": "Підписка",
+      "be": "Падпіска"
+    }
+  },
+  {
+    "key": "blog.subscriptions.empty",
+    "values": {
+      "ru": "Подписок пока нет",
+      "en": "You have no subscriptions yet",
+      "uk": "У вас поки немає підписок",
+      "be": "У вас пакуль няма падпісак"
+    }
+  },
+  {
+    "key": "blog.subscriptions.empty_text",
+    "values": {
+      "ru": "Подпишитесь на авторов, чтобы их новые посты появлялись в вашей ленте.",
+      "en": "Follow creators to see their new posts in your feed.",
+      "uk": "Стежте за авторами, щоб бачити їхні нові дописи у своїй стрічці.",
+      "be": "Сачыце за аўтарамі, каб бачыць іх новыя публікацыі ў сваёй стужцы."
+    }
+  },
+  {
+    "key": "blog.subscriptions.ends",
+    "values": {
+      "ru": "Действует до {{date}}, продление выключено",
+      "en": "Active until {{date}}, renewal is off",
+      "uk": "Діє до {{date}}, поновлення вимкнено",
+      "be": "Дзейнічае да {{date}}, падаўжэнне выключана"
+    }
+  },
+  {
+    "key": "blog.subscriptions.find_authors",
+    "values": {
+      "ru": "Найти авторов",
+      "en": "Find creators",
+      "uk": "Знайти авторів",
+      "be": "Знайсці аўтараў"
+    }
+  },
+  {
+    "key": "blog.subscriptions.follow",
+    "values": {
+      "ru": "Бесплатное отслеживание",
+      "en": "Free follow",
+      "uk": "Безкоштовне стеження",
+      "be": "Бясплатная падпіска"
+    }
+  },
+  {
+    "key": "blog.subscriptions.renews",
+    "values": {
+      "ru": "Продление {{date}} за {{price}}",
+      "en": "Renews on {{date}} for {{price}}",
+      "uk": "Поновлення {{date}} за {{price}}",
+      "be": "Падаўжаецца {{date}} за {{price}}"
+    }
+  },
+  {
+    "key": "blog.subscriptions.title",
+    "values": {
+      "ru": "Подписки",
+      "en": "Subscriptions",
+      "uk": "Підписки",
+      "be": "Падпіскі"
+    }
+  },
+  {
+    "key": "blog.tag",
+    "values": {
+      "ru": "Тег: #{{tag}}",
+      "en": "Tag: #{{tag}}",
+      "uk": "Тег: #{{tag}}",
+      "be": "Тэг: #{{tag}}"
+    }
+  },
+  {
+    "key": "blog.tier_from",
+    "values": {
+      "ru": "{{name}} и выше",
+      "en": "{{name}} and up",
+      "uk": "{{name}} і вище",
+      "be": "{{name}} і вышэй"
+    }
+  },
+  {
+    "key": "blog.tiers_title",
+    "values": {
+      "ru": "Уровни подписки",
+      "en": "Subscription tiers",
+      "uk": "Рівні підписки",
+      "be": "Узроўні падпіскі"
+    }
+  },
+  {
+    "key": "blog.tiers.archived",
+    "values": {
+      "ru": "в архиве",
+      "en": "archived",
+      "uk": "архівовано",
+      "be": "архіваваны"
+    }
+  },
+  {
+    "key": "blog.tiers.autosave_hint",
+    "values": {
+      "ru": "Заполните название и цену у каждого уровня – после этого изменения сохранятся автоматически.",
+      "en": "Fill in a name and price for every tier – changes are then saved automatically.",
+      "uk": "Заповніть назву й ціну кожного рівня – зміни тоді зберігаються автоматично.",
+      "be": "Запоўніце назву і кошт кожнага ўзроўню – пасля гэтага змяненні захоўваюцца аўтаматычна."
+    }
+  },
+  {
+    "key": "blog.tiers.badge",
+    "values": {
+      "ru": "Значок",
+      "en": "Badge",
+      "uk": "Значок",
+      "be": "Значок"
+    }
+  },
+  {
+    "key": "blog.tiers.badge_color",
+    "values": {
+      "ru": "Цвет",
+      "en": "Color",
+      "uk": "Колір",
+      "be": "Колер"
+    }
+  },
+  {
+    "key": "blog.tiers.badge_emoji",
+    "values": {
+      "ru": "Эмодзи",
+      "en": "Emoji",
+      "uk": "Емодзі",
+      "be": "Эмодзі"
+    }
+  },
+  {
+    "key": "blog.tiers.badge_image",
+    "values": {
+      "ru": "Картинка",
+      "en": "Image",
+      "uk": "Зображення",
+      "be": "Выява"
+    }
+  },
+  {
+    "key": "blog.tiers.empty",
+    "values": {
+      "ru": "Уровней пока нет",
+      "en": "No tiers yet",
+      "uk": "Рівнів поки немає",
+      "be": "Узроўняў пакуль няма"
+    }
+  },
+  {
+    "key": "blog.tiers.empty_text",
+    "values": {
+      "ru": "Уровни – это ежемесячная подписка с бонусами. Начните с одного.",
+      "en": "Tiers are monthly memberships with perks. Start with one.",
+      "uk": "Рівні – щомісячні підписки з перевагами. Почніть з одного.",
+      "be": "Узроўні – штомесячныя падпіскі з прывілеямі. Пачніце з аднаго."
+    }
+  },
+  {
+    "key": "blog.tiers.image_hint",
+    "values": {
+      "ru": "Статичная картинка из медиатеки (показывается в круге).",
+      "en": "A static image from your media library (shown in a circle).",
+      "uk": "Статичне зображення з вашої медіатеки (відображається в колі).",
+      "be": "Статычная выява з вашай медыятэкі (паказваецца ў крузе)."
+    }
+  },
+  {
+    "key": "blog.tiers.name_hint",
+    "values": {
+      "ru": "Короткое и понятное, например «Поддержка».",
+      "en": "Short and clear, e.g. \"Supporter\".",
+      "uk": "Коротко й зрозуміло, напр. «Прихильник».",
+      "be": "Кароткая і зразумелая, напрыклад «Прыхільнік»."
+    }
+  },
+  {
+    "key": "blog.tiers.pick_image",
+    "values": {
+      "ru": "Выбрать из медиатеки",
+      "en": "Pick from library",
+      "uk": "Вибрати з медіатеки",
+      "be": "Выбраць з бібліятэкі"
+    }
+  },
+  {
+    "key": "blog.tiers.remove_confirm",
+    "values": {
+      "ru": "Удалить уровень? Это сразу сохранится.",
+      "en": "Delete this tier? This is saved immediately.",
+      "uk": "Видалити цей рівень? Зміна зберігається негайно.",
+      "be": "Выдаліць гэты ўзровень? Змяненне захоўваецца адразу."
+    }
+  },
+  {
+    "key": "blog.unfollow",
+    "values": {
+      "ru": "Не отслеживать",
+      "en": "Unfollow",
+      "uk": "Не стежити",
+      "be": "Перастаць сачыць"
+    }
+  },
+  {
+    "key": "blog.unlocked",
+    "values": {
+      "ru": "Открыт",
+      "en": "Unlocked",
+      "uk": "Розблоковано",
+      "be": "Адкрыта"
+    }
+  },
+  {
+    "key": "blog.untitled",
+    "values": {
+      "ru": "Без названия",
+      "en": "Untitled",
+      "uk": "Без назви",
+      "be": "Без назвы"
+    }
+  },
+  {
+    "key": "blog.write",
+    "values": {
+      "ru": "Написать",
+      "en": "Write",
+      "uk": "Написати",
+      "be": "Напісаць"
+    }
+  }
+]

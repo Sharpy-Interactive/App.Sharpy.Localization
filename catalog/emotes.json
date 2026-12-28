@@ -1,0 +1,398 @@
+[
+  {
+    "key": "emotes.picker.channel",
+    "values": {
+      "ru": "канал",
+      "en": "channel",
+      "uk": "канал",
+      "be": "канал"
+    }
+  },
+  {
+    "key": "emotes.picker.emoji_categories",
+    "values": {
+      "ru": "Категории эмодзи",
+      "en": "Emoji categories",
+      "uk": "Категорії емодзі",
+      "be": "Катэгорыі эмодзі"
+    }
+  },
+  {
+    "key": "emotes.picker.emoji_group.g0",
+    "values": {
+      "ru": "Смайлики и эмоции",
+      "en": "Smileys & emotion",
+      "uk": "Смайлики та емоції",
+      "be": "Смайлікі і эмоцыі"
+    }
+  },
+  {
+    "key": "emotes.picker.emoji_group.g1",
+    "values": {
+      "ru": "Люди и тело",
+      "en": "People & body",
+      "uk": "Люди й тіло",
+      "be": "Людзі і цела"
+    }
+  },
+  {
+    "key": "emotes.picker.emoji_group.g3",
+    "values": {
+      "ru": "Животные и природа",
+      "en": "Animals & nature",
+      "uk": "Тварини та природа",
+      "be": "Жывёлы і прырода"
+    }
+  },
+  {
+    "key": "emotes.picker.emoji_group.g4",
+    "values": {
+      "ru": "Еда и напитки",
+      "en": "Food & drink",
+      "uk": "Їжа та напої",
+      "be": "Ежа і напоі"
+    }
+  },
+  {
+    "key": "emotes.picker.emoji_group.g5",
+    "values": {
+      "ru": "Путешествия и места",
+      "en": "Travel & places",
+      "uk": "Подорожі та місця",
+      "be": "Падарожжы і месцы"
+    }
+  },
+  {
+    "key": "emotes.picker.emoji_group.g6",
+    "values": {
+      "ru": "Занятия",
+      "en": "Activities",
+      "uk": "Заняття",
+      "be": "Заняткі"
+    }
+  },
+  {
+    "key": "emotes.picker.emoji_group.g7",
+    "values": {
+      "ru": "Предметы",
+      "en": "Objects",
+      "uk": "Предмети",
+      "be": "Прадметы"
+    }
+  },
+  {
+    "key": "emotes.picker.emoji_group.g8",
+    "values": {
+      "ru": "Символы",
+      "en": "Symbols",
+      "uk": "Символи",
+      "be": "Сімвалы"
+    }
+  },
+  {
+    "key": "emotes.picker.emoji_group.g9",
+    "values": {
+      "ru": "Флаги",
+      "en": "Flags",
+      "uk": "Прапори",
+      "be": "Сцягі"
+    }
+  },
+  {
+    "key": "emotes.picker.empty",
+    "values": {
+      "ru": "Смайлики не найдены",
+      "en": "No emotes found",
+      "uk": "Емоцій не знайдено",
+      "be": "Смайлы не знойдзены"
+    }
+  },
+  {
+    "key": "emotes.picker.error",
+    "values": {
+      "ru": "Не удалось загрузить смайлики",
+      "en": "Couldn't load emotes",
+      "uk": "Не вдалося завантажити емоції",
+      "be": "Не ўдалося загрузіць смайлы"
+    }
+  },
+  {
+    "key": "emotes.picker.global",
+    "values": {
+      "ru": "общие",
+      "en": "global",
+      "uk": "глобальні",
+      "be": "глабальныя"
+    }
+  },
+  {
+    "key": "emotes.picker.hint",
+    "values": {
+      "ru": "Наведите на смайлик, чтобы увидеть код",
+      "en": "Hover an emote to see its code",
+      "uk": "Наведіть курсор на емоцію, щоб побачити її код",
+      "be": "Навядзіце курсор на смайл, каб убачыць яго код"
+    }
+  },
+  {
+    "key": "emotes.picker.hint_touch",
+    "values": {
+      "ru": "Нажмите на смайлик, чтобы вставить его",
+      "en": "Tap an emote to insert it",
+      "uk": "Торкніться емоції, щоб вставити її",
+      "be": "Націсніце на смайл, каб уставіць яго"
+    }
+  },
+  {
+    "key": "emotes.picker.loading",
+    "values": {
+      "ru": "Загрузка смайликов…",
+      "en": "Loading emotes…",
+      "uk": "Завантаження емоцій…",
+      "be": "Загрузка смайлаў…"
+    }
+  },
+  {
+    "key": "emotes.picker.none_in_source",
+    "values": {
+      "ru": "Здесь пока пусто: {{source}}",
+      "en": "Nothing here yet: {{source}}",
+      "uk": "Тут поки нічого немає: {{source}}",
+      "be": "Тут пакуль нічога няма: {{source}}"
+    }
+  },
+  {
+    "key": "emotes.picker.open",
+    "values": {
+      "ru": "Вставить смайлик",
+      "en": "Insert emote",
+      "uk": "Вставити емоцію",
+      "be": "Уставіць смайл"
+    }
+  },
+  {
+    "key": "emotes.picker.recent",
+    "values": {
+      "ru": "Недавние",
+      "en": "Recent",
+      "uk": "Нещодавні",
+      "be": "Нядаўнія"
+    }
+  },
+  {
+    "key": "emotes.picker.refresh",
+    "values": {
+      "ru": "Обновить смайлики",
+      "en": "Refresh emotes",
+      "uk": "Оновити емоції",
+      "be": "Абнавіць смайлы"
+    }
+  },
+  {
+    "key": "emotes.picker.search",
+    "values": {
+      "ru": "Поиск смайликов",
+      "en": "Search emotes",
+      "uk": "Пошук емоцій",
+      "be": "Пошук смайлаў"
+    }
+  },
+  {
+    "key": "emotes.picker.settings",
+    "values": {
+      "ru": "Настройки смайликов",
+      "en": "Emote settings",
+      "uk": "Налаштування емоцій",
+      "be": "Налады смайлаў"
+    }
+  },
+  {
+    "key": "emotes.picker.settings_back",
+    "values": {
+      "ru": "Назад к смайликам",
+      "en": "Back to emotes",
+      "uk": "Назад до емоцій",
+      "be": "Назад да смайлаў"
+    }
+  },
+  {
+    "key": "emotes.picker.seven_tv_channel",
+    "values": {
+      "ru": "Канал для 7TV",
+      "en": "7TV channel",
+      "uk": "Канал 7TV",
+      "be": "Канал 7TV"
+    }
+  },
+  {
+    "key": "emotes.picker.seven_tv_channel_hint",
+    "values": {
+      "ru": "Чьи смайлики 7TV показывать. По умолчанию – ваш канал.",
+      "en": "Whose 7TV emotes to show. Defaults to your channel.",
+      "uk": "Чиї емоції 7TV показувати. За замовчуванням – вашого каналу.",
+      "be": "Чые смайлы 7TV паказваць. Прадвызначана выкарыстоўваецца ваш канал."
+    }
+  },
+  {
+    "key": "emotes.picker.seven_tv_recipient_hint",
+    "values": {
+      "ru": "При отправке другому пользователю используется канал получателя. Изменить его нельзя.",
+      "en": "Messages sent to another user use the recipient's channel. This cannot be changed.",
+      "uk": "У повідомленнях іншому користувачу використовуються емоції каналу отримувача. Це не можна змінити.",
+      "be": "У паведамленнях іншаму карыстальніку выкарыстоўваецца канал атрымальніка. Гэта нельга змяніць."
+    }
+  },
+  {
+    "key": "emotes.picker.skin_tone",
+    "values": {
+      "ru": "Оттенок кожи",
+      "en": "Skin tone",
+      "uk": "Тон шкіри",
+      "be": "Тон скуры"
+    }
+  },
+  {
+    "key": "emotes.picker.skin.t0",
+    "values": {
+      "ru": "Обычный",
+      "en": "Default",
+      "uk": "За замовчуванням",
+      "be": "Прадвызначаны"
+    }
+  },
+  {
+    "key": "emotes.picker.skin.t1",
+    "values": {
+      "ru": "Светлый",
+      "en": "Light",
+      "uk": "Світлий",
+      "be": "Светлы"
+    }
+  },
+  {
+    "key": "emotes.picker.skin.t2",
+    "values": {
+      "ru": "Умеренно светлый",
+      "en": "Medium-light",
+      "uk": "Середньосвітлий",
+      "be": "Сярэдне-светлы"
+    }
+  },
+  {
+    "key": "emotes.picker.skin.t3",
+    "values": {
+      "ru": "Средний",
+      "en": "Medium",
+      "uk": "Середній",
+      "be": "Сярэдні"
+    }
+  },
+  {
+    "key": "emotes.picker.skin.t4",
+    "values": {
+      "ru": "Умеренно тёмный",
+      "en": "Medium-dark",
+      "uk": "Середньотемний",
+      "be": "Сярэдне-цёмны"
+    }
+  },
+  {
+    "key": "emotes.picker.skin.t5",
+    "values": {
+      "ru": "Тёмный",
+      "en": "Dark",
+      "uk": "Темний",
+      "be": "Цёмны"
+    }
+  },
+  {
+    "key": "emotes.picker.source.seven_tv_channel",
+    "values": {
+      "ru": "7TV канала",
+      "en": "7TV channel",
+      "uk": "Канал 7TV",
+      "be": "Канал 7TV"
+    }
+  },
+  {
+    "key": "emotes.picker.source.system",
+    "values": {
+      "ru": "Эмодзи",
+      "en": "Emoji",
+      "uk": "Емодзі",
+      "be": "Эмодзі"
+    }
+  },
+  {
+    "key": "emotes.picker.source.twitch_channel",
+    "values": {
+      "ru": "Twitch канала",
+      "en": "Twitch channel",
+      "uk": "Канал Twitch",
+      "be": "Канал Twitch"
+    }
+  },
+  {
+    "key": "emotes.picker.source.twitch_global",
+    "values": {
+      "ru": "Twitch общие",
+      "en": "Twitch global",
+      "uk": "Глобальні Twitch",
+      "be": "Глабальныя смайлы Twitch"
+    }
+  },
+  {
+    "key": "emotes.picker.sources",
+    "values": {
+      "ru": "Набор смайликов",
+      "en": "Emote set",
+      "uk": "Набір емоцій",
+      "be": "Набор смайлаў"
+    }
+  },
+  {
+    "key": "emotes.picker.system_emoji",
+    "values": {
+      "ru": "Системные эмодзи",
+      "en": "System emoji",
+      "uk": "Системні емодзі",
+      "be": "Сістэмныя эмодзі"
+    }
+  },
+  {
+    "key": "emotes.picker.system_emoji_desc",
+    "values": {
+      "ru": "Отдельная вкладка с обычными эмодзи устройства.",
+      "en": "A separate tab with your device's regular emoji.",
+      "uk": "Окрема вкладка зі звичайними емодзі вашого пристрою.",
+      "be": "Асобная ўкладка са звычайнымі эмодзі вашай прылады."
+    }
+  },
+  {
+    "key": "emotes.picker.system_scope",
+    "values": {
+      "ru": "системные",
+      "en": "system",
+      "uk": "системні",
+      "be": "сістэмныя"
+    }
+  },
+  {
+    "key": "emotes.picker.title",
+    "values": {
+      "ru": "Смайлики",
+      "en": "Emotes",
+      "uk": "Емоції",
+      "be": "Смайлы"
+    }
+  },
+  {
+    "key": "emotes.picker.too_long",
+    "values": {
+      "ru": "Не помещается: текст достиг лимита",
+      "en": "Doesn't fit: the text is at its limit",
+      "uk": "Не вміщується: досягнуто ліміту тексту",
+      "be": "Не змяшчаецца: дасягнута мяжа даўжыні тэксту"
+    }
+  }
+]

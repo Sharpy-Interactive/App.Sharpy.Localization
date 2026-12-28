@@ -1,0 +1,461 @@
+[
+  {
+    "key": "announcements.auto.queue_empty",
+    "values": {
+      "ru": "Очередь треков опустела",
+      "en": "Your track queue is empty",
+      "uk": "Ваша черга треків порожня",
+      "be": "Ваша чарга трэкаў пустая"
+    }
+  },
+  {
+    "key": "announcements.auto.queue_empty_body",
+    "values": {
+      "ru": "В очереди ничего нет: добавьте треки или откройте заказы",
+      "en": "Viewers have nothing queued: add tracks or open requests",
+      "uk": "Глядачі нічого не замовили: додайте треки або відкрийте замовлення",
+      "be": "Гледачы нічога не заказалі: дадайце трэкі або адкрыйце заказы"
+    }
+  },
+  {
+    "key": "announcements.auto.requests_closed",
+    "values": {
+      "ru": "{{channel}} закрыл заказ треков",
+      "en": "{{channel}} closed track requests",
+      "uk": "{{channel}} закрив замовлення треків",
+      "be": "{{channel}} закрыў заказы трэкаў"
+    }
+  },
+  {
+    "key": "announcements.auto.requests_open",
+    "values": {
+      "ru": "{{channel}} открыл заказ треков",
+      "en": "{{channel}} opened track requests",
+      "uk": "{{channel}} відкрив замовлення треків",
+      "be": "{{channel}} адкрыў заказы трэкаў"
+    }
+  },
+  {
+    "key": "announcements.auto.requests_open_body",
+    "values": {
+      "ru": "Сейчас можно заказать трек",
+      "en": "You can request a track now",
+      "uk": "Тепер можна замовити трек",
+      "be": "Цяпер можна заказаць трэк"
+    }
+  },
+  {
+    "key": "announcements.auto.stream_online",
+    "values": {
+      "ru": "{{channel}} в эфире",
+      "en": "{{channel}} is live now",
+      "uk": "{{channel}} зараз у прямому ефірі",
+      "be": "{{channel}} зараз у эфіры"
+    }
+  },
+  {
+    "key": "announcements.auto.stream_online_body",
+    "values": {
+      "ru": "Заходите на стрим и заказывайте треки",
+      "en": "Join the stream and request a track",
+      "uk": "Приєднуйтеся до трансляції та замовляйте треки",
+      "be": "Далучайцеся да стрыму і заказвайце трэк"
+    }
+  },
+  {
+    "key": "announcements.blog.blog_comment",
+    "values": {
+      "ru": "{actor} прокомментировал(а) «{title}»",
+      "en": "{actor} commented on “{title}”",
+      "uk": "{actor} прокоментував(-ла) «{title}»",
+      "be": "{actor} пракаментаваў «{title}»"
+    }
+  },
+  {
+    "key": "announcements.blog.blog_donation",
+    "values": {
+      "ru": "{actor} отправил(а) вам {amount} ₽",
+      "en": "{actor} sent you {amount} ₽",
+      "uk": "{actor} надіслав(-ла) вам {amount} ₽",
+      "be": "{actor} адправіў вам {amount} ₽"
+    }
+  },
+  {
+    "key": "announcements.blog.blog_expired",
+    "values": {
+      "ru": "Подписка на {actor} закончилась",
+      "en": "Your subscription to {actor} has ended",
+      "uk": "Термін вашої підписки на {actor} закінчився",
+      "be": "Ваша падпіска на {actor} скончылася"
+    }
+  },
+  {
+    "key": "announcements.blog.blog_message",
+    "values": {
+      "ru": "Новое сообщение от {actor}",
+      "en": "New message from {actor}",
+      "uk": "Нове повідомлення від {actor}",
+      "be": "Новае паведамленне ад {actor}"
+    }
+  },
+  {
+    "key": "announcements.blog.blog_post",
+    "values": {
+      "ru": "{actor} опубликовал(а) «{title}»",
+      "en": "{actor} published “{title}”",
+      "uk": "{actor} опублікував(-ла) «{title}»",
+      "be": "{actor} апублікаваў «{title}»"
+    }
+  },
+  {
+    "key": "announcements.blog.blog_reply",
+    "values": {
+      "ru": "{actor} ответил(а) на ваш комментарий к «{title}»",
+      "en": "{actor} replied to your comment on “{title}”",
+      "uk": "{actor} відповів(-ла) на ваш коментар до «{title}»",
+      "be": "{actor} адказаў на ваш каментарый да «{title}»"
+    }
+  },
+  {
+    "key": "announcements.blog.blog_subscriber",
+    "values": {
+      "ru": "{actor} оформил(а) подписку «{title}»",
+      "en": "{actor} subscribed to “{title}”",
+      "uk": "{actor} підписався(-лася) на «{title}»",
+      "be": "{actor} падпісаўся на «{title}»"
+    }
+  },
+  {
+    "key": "announcements.celebrations.achievements",
+    "values": {
+      "ru": "Анимации достижений",
+      "en": "Achievement celebrations",
+      "uk": "Анімації досягнень",
+      "be": "Анімацыі дасягненняў"
+    }
+  },
+  {
+    "key": "announcements.celebrations.desc",
+    "values": {
+      "ru": "Всплывающие уведомления на этом устройстве. История в колокольчике сохраняется.",
+      "en": "Pop-up notifications on this device. Bell history is preserved.",
+      "uk": "Спливні сповіщення на цьому пристрої. Історія в дзвіночку зберігається.",
+      "be": "Усплывальныя апавяшчэнні на гэтай прыладзе. Гісторыя ў званочку захоўваецца."
+    }
+  },
+  {
+    "key": "announcements.celebrations.items",
+    "values": {
+      "ru": "Анимации коллекционных предметов",
+      "en": "Collectible celebrations",
+      "uk": "Анімації колекційних предметів",
+      "be": "Анімацыі калекцыйных прадметаў"
+    }
+  },
+  {
+    "key": "announcements.celebrations.title",
+    "values": {
+      "ru": "Получение наград",
+      "en": "Reward celebrations",
+      "uk": "Отримання нагород",
+      "be": "Атрыманне ўзнагарод"
+    }
+  },
+  {
+    "key": "announcements.channel.audience",
+    "values": {
+      "ru": "Отслеживают канал: {{count}}",
+      "en": "Following your channel: {{count}}",
+      "uk": "Стежать за вашим каналом: {{count}}",
+      "be": "Сочаць за вашым каналам: {{count}}"
+    }
+  },
+  {
+    "key": "announcements.channel.delete_confirm",
+    "values": {
+      "ru": "«{{title}}» исчезнет из уведомлений подписчиков.",
+      "en": "\"{{title}}\" will disappear from followers' notifications.",
+      "uk": "«{{title}}» зникне зі сповіщень підписників.",
+      "be": "«{{title}}» знікне з апавяшчэнняў падпісчыкаў."
+    }
+  },
+  {
+    "key": "announcements.channel.delete_title",
+    "values": {
+      "ru": "Удалить объявление?",
+      "en": "Delete announcement?",
+      "uk": "Видалити оголошення?",
+      "be": "Выдаліць аб'яву?"
+    }
+  },
+  {
+    "key": "announcements.channel.desc",
+    "values": {
+      "ru": "Отправьте новость зрителям, которые отслеживают ваш канал. Они увидят её в колокольчике на всех сайтах Sharpy.",
+      "en": "Post news to the viewers who follow your channel. They see it in the bell on every Sharpy site.",
+      "uk": "Публікуйте новини для глядачів, які стежать за вашим каналом. Вони побачать їх у сповіщеннях на кожному сайті Sharpy.",
+      "be": "Публікуйце навіны для гледачоў, якія сочаць за вашым каналам. Яны ўбачаць іх у апавяшчэннях на кожным сайце Sharpy."
+    }
+  },
+  {
+    "key": "announcements.channel.error",
+    "values": {
+      "ru": "Не удалось сохранить объявление",
+      "en": "Could not save the announcement",
+      "uk": "Не вдалося зберегти оголошення",
+      "be": "Не ўдалося захаваць аб'яву"
+    }
+  },
+  {
+    "key": "announcements.channel.field_body",
+    "values": {
+      "ru": "Текст (необязательно)",
+      "en": "Text (optional)",
+      "uk": "Текст (необов’язково)",
+      "be": "Тэкст (неабавязкова)"
+    }
+  },
+  {
+    "key": "announcements.channel.field_link",
+    "values": {
+      "ru": "Ссылка (необязательно)",
+      "en": "Link (optional)",
+      "uk": "Посилання (необов’язково)",
+      "be": "Спасылка (неабавязкова)"
+    }
+  },
+  {
+    "key": "announcements.channel.field_title",
+    "values": {
+      "ru": "Заголовок",
+      "en": "Title",
+      "uk": "Заголовок",
+      "be": "Загаловак"
+    }
+  },
+  {
+    "key": "announcements.channel.image_pick",
+    "values": {
+      "ru": "Выбрать изображение",
+      "en": "Choose image",
+      "uk": "Вибрати зображення",
+      "be": "Выбраць выяву"
+    }
+  },
+  {
+    "key": "announcements.channel.image_remove",
+    "values": {
+      "ru": "Убрать изображение",
+      "en": "Remove image",
+      "uk": "Видалити зображення",
+      "be": "Выдаліць выяву"
+    }
+  },
+  {
+    "key": "announcements.channel.meta",
+    "values": {
+      "ru": "{{date}} · прочитали: {{count}}",
+      "en": "{{date}} · read by {{count}}",
+      "uk": "{{date}} · прочитали: {{count}}",
+      "be": "{{date}} · прачыталі {{count}}"
+    }
+  },
+  {
+    "key": "announcements.channel.rate_limited",
+    "values": {
+      "ru": "Слишком много объявлений: не больше {{count}} в час",
+      "en": "Too many announcements: up to {{count}} per hour",
+      "uk": "Забагато оголошень: до {{count}} на годину",
+      "be": "Занадта шмат аб'яў: да {{count}} за гадзіну"
+    }
+  },
+  {
+    "key": "announcements.channel.saved",
+    "values": {
+      "ru": "Объявление обновлено",
+      "en": "Announcement updated",
+      "uk": "Оголошення оновлено",
+      "be": "Аб'ява абноўлена"
+    }
+  },
+  {
+    "key": "announcements.channel.send",
+    "values": {
+      "ru": "Отправить подписчикам",
+      "en": "Send to followers",
+      "uk": "Надіслати підписникам",
+      "be": "Адправіць падпісчыкам"
+    }
+  },
+  {
+    "key": "announcements.channel.sent",
+    "values": {
+      "ru": "Объявление отправлено",
+      "en": "Announcement sent",
+      "uk": "Оголошення надіслано",
+      "be": "Аб'ява адпраўлена"
+    }
+  },
+  {
+    "key": "announcements.channel.title",
+    "values": {
+      "ru": "Объявления канала",
+      "en": "Channel announcements",
+      "uk": "Оголошення каналу",
+      "be": "Аб'явы канала"
+    }
+  },
+  {
+    "key": "announcements.days_ago",
+    "values": {
+      "ru": "{{count}} дн назад",
+      "en": "{{count}} d ago",
+      "uk": "{{count}} дн. тому",
+      "be": "{{count}} дз. таму"
+    }
+  },
+  {
+    "key": "announcements.empty",
+    "values": {
+      "ru": "Уведомлений пока нет",
+      "en": "No notifications yet",
+      "uk": "Сповіщень поки немає",
+      "be": "Апавяшчэнняў пакуль няма"
+    }
+  },
+  {
+    "key": "announcements.empty_hint",
+    "values": {
+      "ru": "Здесь появятся новости Sharpy и каналов, которые вы отслеживаете",
+      "en": "News from Sharpy and the channels you follow will appear here",
+      "uk": "Тут з’являтимуться новини Sharpy та каналів, за якими ви стежите",
+      "be": "Тут з'явяцца навіны Sharpy і каналаў, за якімі вы сочыце"
+    }
+  },
+  {
+    "key": "announcements.hide",
+    "values": {
+      "ru": "Скрыть уведомление",
+      "en": "Hide notification",
+      "uk": "Приховати сповіщення",
+      "be": "Схаваць апавяшчэнне"
+    }
+  },
+  {
+    "key": "announcements.hours_ago",
+    "values": {
+      "ru": "{{count}} ч назад",
+      "en": "{{count}} h ago",
+      "uk": "{{count}} год тому",
+      "be": "{{count}} г таму"
+    }
+  },
+  {
+    "key": "announcements.ignore_channel",
+    "values": {
+      "ru": "Игнорировать {{channel}}",
+      "en": "Ignore {{channel}}",
+      "uk": "Ігнорувати {{channel}}",
+      "be": "Ігнараваць {{channel}}"
+    }
+  },
+  {
+    "key": "announcements.just_now",
+    "values": {
+      "ru": "только что",
+      "en": "just now",
+      "uk": "щойно",
+      "be": "толькі што"
+    }
+  },
+  {
+    "key": "announcements.loading",
+    "values": {
+      "ru": "Загрузка…",
+      "en": "Loading…",
+      "uk": "Завантаження…",
+      "be": "Загрузка…"
+    }
+  },
+  {
+    "key": "announcements.mark_all_read",
+    "values": {
+      "ru": "Прочитать все",
+      "en": "Mark all as read",
+      "uk": "Позначити всі як прочитані",
+      "be": "Пазначыць усе як прачытаныя"
+    }
+  },
+  {
+    "key": "announcements.minutes_ago",
+    "values": {
+      "ru": "{{count}} мин назад",
+      "en": "{{count}} min ago",
+      "uk": "{{count}} хв тому",
+      "be": "{{count}} хв таму"
+    }
+  },
+  {
+    "key": "announcements.more_actions",
+    "values": {
+      "ru": "Ещё",
+      "en": "More actions",
+      "uk": "Більше дій",
+      "be": "Іншыя дзеянні"
+    }
+  },
+  {
+    "key": "announcements.open_link",
+    "values": {
+      "ru": "Подробнее",
+      "en": "Learn more",
+      "uk": "Докладніше",
+      "be": "Даведацца больш"
+    }
+  },
+  {
+    "key": "announcements.settings",
+    "values": {
+      "ru": "Настройки уведомлений",
+      "en": "Notification settings",
+      "uk": "Налаштування сповіщень",
+      "be": "Налады апавяшчэнняў"
+    }
+  },
+  {
+    "key": "announcements.system.data_cleanup",
+    "values": {
+      "ru": "Очистка старых данных {{when}}",
+      "en": "Old data cleanup on {{when}}",
+      "uk": "Очищення старих даних {{when}}",
+      "be": "Ачыстка старых даных {{when}}"
+    }
+  },
+  {
+    "key": "announcements.system.data_cleanup_body",
+    "values": {
+      "ru": "Будут удалены история входов, история воспроизведения и отчёты о сбоях старше {{days}} дн. Остальные данные не затрагиваются.",
+      "en": "Login history, playback history and crash reports older than {{days}} days will be deleted. Everything else stays.",
+      "uk": "Історію входів, історію відтворення та звіти про збої, старші за {{days}} дн., буде видалено. Решта залишиться.",
+      "be": "Гісторыя ўваходаў, прайгравання і справаздачы пра збоі старэйшыя за {{days}} дзён будуць выдалены. Астатняе застанецца."
+    }
+  },
+  {
+    "key": "announcements.title",
+    "values": {
+      "ru": "Уведомления",
+      "en": "Notifications",
+      "uk": "Сповіщення",
+      "be": "Апавяшчэнні"
+    }
+  },
+  {
+    "key": "announcements.unread_count",
+    "values": {
+      "ru": "Непрочитанные уведомления: {{count}}",
+      "en": "Unread notifications: {{count}}",
+      "uk": "Непрочитаних сповіщень: {{count}}",
+      "be": "Непрачытаныя апавяшчэнні: {{count}}"
+    }
+  }
+]

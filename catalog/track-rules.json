@@ -1,0 +1,2711 @@
+[
+  {
+    "key": "fields.cmd_description_placeholder",
+    "values": {
+      "ru": "Например: Показывает ссылку на Discord",
+      "en": "E.g.: Shows the Discord link",
+      "uk": "Напр.: показує посилання Discord",
+      "be": "Напрыклад: паказвае спасылку Discord"
+    }
+  },
+  {
+    "key": "fields.example_value",
+    "values": {
+      "ru": "Например: {value}",
+      "en": "E.g.: {value}",
+      "uk": "Напр.: {value}",
+      "be": "Напрыклад: {value}"
+    }
+  },
+  {
+    "key": "market.empty",
+    "values": {
+      "ru": "Здесь пока ничего нет",
+      "en": "Nothing here yet",
+      "uk": "Тут поки нічого немає",
+      "be": "Тут пакуль нічога няма"
+    }
+  },
+  {
+    "key": "market.subtitle",
+    "values": {
+      "ru": "Каталог звуков и расширений",
+      "en": "Catalog of sounds and extensions",
+      "uk": "Каталог звуків і розширень",
+      "be": "Каталог гукаў і пашырэнняў"
+    }
+  },
+  {
+    "key": "market.title",
+    "values": {
+      "ru": "Маркет",
+      "en": "Market",
+      "uk": "Маркетплейс",
+      "be": "Каталог"
+    }
+  },
+  {
+    "key": "modals.blacklist.block_confirm_message",
+    "values": {
+      "ru": "Заблокировать трек \"{name}\"?",
+      "en": "Block track \"{name}\"?",
+      "uk": "Заблокувати трек «{name}»?",
+      "be": "Заблакіраваць трэк «{name}»?"
+    }
+  },
+  {
+    "key": "modals.blacklist.block_confirm_title",
+    "values": {
+      "ru": "Блокировка трека",
+      "en": "Block Track",
+      "uk": "Заблокувати трек",
+      "be": "Заблакіраваць трэк"
+    }
+  },
+  {
+    "key": "modals.blacklist.block_track_label",
+    "values": {
+      "ru": "Ссылка или название",
+      "en": "Link or title",
+      "uk": "Посилання або назва",
+      "be": "Спасылка або назва"
+    }
+  },
+  {
+    "key": "modals.blacklist.clear_search",
+    "values": {
+      "ru": "Очистить поиск",
+      "en": "Clear search",
+      "uk": "Очистити пошук",
+      "be": "Ачысціць пошук"
+    }
+  },
+  {
+    "key": "modals.blacklist.col_moderator",
+    "values": {
+      "ru": "Модератор",
+      "en": "Moderator",
+      "uk": "Модератор",
+      "be": "Мадэратар"
+    }
+  },
+  {
+    "key": "modals.blacklist.col_reason",
+    "values": {
+      "ru": "Причина",
+      "en": "Reason",
+      "uk": "Причина",
+      "be": "Прычына"
+    }
+  },
+  {
+    "key": "modals.blacklist.col_requester",
+    "values": {
+      "ru": "Заказчик",
+      "en": "Requester",
+      "uk": "Замовник",
+      "be": "Заказчык"
+    }
+  },
+  {
+    "key": "modals.blacklist.col_time",
+    "values": {
+      "ru": "Дата блокировки",
+      "en": "Blocked at",
+      "uk": "Дата блокування",
+      "be": "Дата блакіроўкі"
+    }
+  },
+  {
+    "key": "modals.blacklist.col_track",
+    "values": {
+      "ru": "Трек",
+      "en": "Track",
+      "uk": "Трек",
+      "be": "Трэк"
+    }
+  },
+  {
+    "key": "modals.blacklist.empty_link",
+    "values": {
+      "ru": "Вставьте ссылку на трек",
+      "en": "Paste a track link",
+      "uk": "Вставте посилання на трек",
+      "be": "Устаўце спасылку на трэк"
+    }
+  },
+  {
+    "key": "modals.blacklist.go_to_channel_tooltip",
+    "values": {
+      "ru": "Перейти на страницу канала @{username}",
+      "en": "Go to channel page @{username}",
+      "uk": "Перейти на сторінку каналу @{username}",
+      "be": "Перайсці на старонку канала @{username}"
+    }
+  },
+  {
+    "key": "modals.blacklist.invalid_link",
+    "values": {
+      "ru": "Это не ссылка на трек. Вставьте ссылку (YouTube, SoundCloud и т. п.)",
+      "en": "This is not a track link. Paste a link (YouTube, SoundCloud, etc.)",
+      "uk": "Це не посилання на трек. Вставте посилання (YouTube, SoundCloud тощо)",
+      "be": "Гэта не спасылка на трэк. Устаўце спасылку (YouTube, SoundCloud і інш.)"
+    }
+  },
+  {
+    "key": "modals.blacklist.list_title",
+    "values": {
+      "ru": "Заблокированные треки",
+      "en": "Blocked tracks",
+      "uk": "Заблоковані треки",
+      "be": "Заблакіраваныя трэкі"
+    }
+  },
+  {
+    "key": "modals.blacklist.no_blocked_tracks",
+    "values": {
+      "ru": "Заблокированных треков нет",
+      "en": "No blocked tracks",
+      "uk": "Немає заблокованих треків",
+      "be": "Няма заблакіраваных трэкаў"
+    }
+  },
+  {
+    "key": "modals.blacklist.no_blocked_tracks_sub",
+    "values": {
+      "ru": "В этой очереди пока нет заблокированных треков.",
+      "en": "There are no blocked tracks in this queue yet.",
+      "uk": "У цій черзі поки немає заблокованих треків.",
+      "be": "У гэтай чарзе пакуль няма заблакіраваных трэкаў."
+    }
+  },
+  {
+    "key": "modals.blacklist.no_matches",
+    "values": {
+      "ru": "Ничего не найдено",
+      "en": "No matches",
+      "uk": "Нічого не знайдено",
+      "be": "Нічога не знойдзена"
+    }
+  },
+  {
+    "key": "modals.blacklist.no_matches_sub",
+    "values": {
+      "ru": "Попробуйте искать по треку, причине, заказчику или модератору.",
+      "en": "Try searching by track, reason, requester or moderator.",
+      "uk": "Спробуйте шукати за треком, причиною, замовником або модератором.",
+      "be": "Паспрабуйце шукаць па трэку, прычыне, заказчыку або мадэратару."
+    }
+  },
+  {
+    "key": "modals.blacklist.open_track",
+    "values": {
+      "ru": "Открыть трек «{name}»",
+      "en": "Open track “{name}”",
+      "uk": "Відкрити трек «{name}»",
+      "be": "Адкрыць трэк «{name}»"
+    }
+  },
+  {
+    "key": "modals.blacklist.results_count",
+    "values": {
+      "ru": "Показано: {count} из {total}",
+      "en": "Showing {count} of {total}",
+      "uk": "Показано: {count} із {total}",
+      "be": "Паказана: {count} з {total}"
+    }
+  },
+  {
+    "key": "modals.blacklist.search_label",
+    "values": {
+      "ru": "Поиск по блокировкам",
+      "en": "Search blocked tracks",
+      "uk": "Пошук блокувань",
+      "be": "Пошук блакіровак"
+    }
+  },
+  {
+    "key": "modals.blacklist.subtitle",
+    "values": {
+      "ru": "Треки из этого списка недоступны для заказа в очереди.",
+      "en": "Tracks on this list cannot be requested in this queue.",
+      "uk": "Треки з цього списку недоступні для замовлення в черзі.",
+      "be": "Трэкі з гэтага спісу недаступныя для заказу ў чарзе."
+    }
+  },
+  {
+    "key": "modals.blacklist.system",
+    "values": {
+      "ru": "Система",
+      "en": "System",
+      "uk": "Система",
+      "be": "Сістэма"
+    }
+  },
+  {
+    "key": "modals.blacklist.table_scroll_hint",
+    "values": {
+      "ru": "Прокрутите таблицу, чтобы увидеть остальные столбцы.",
+      "en": "Scroll the table to see the remaining columns.",
+      "uk": "Прокрутіть таблицю, щоб побачити решту стовпців.",
+      "be": "Пракруціце табліцу, каб убачыць астатнія слупкі."
+    }
+  },
+  {
+    "key": "modals.blacklist.title",
+    "values": {
+      "ru": "Управление блокировками",
+      "en": "Block management",
+      "uk": "Керування блокуваннями",
+      "be": "Кіраванне блакіроўкамі"
+    }
+  },
+  {
+    "key": "modals.blacklist.unblock_confirm_message",
+    "values": {
+      "ru": "Разблокировать трек \"{name}\"?",
+      "en": "Unblock track \"{name}\"?",
+      "uk": "Розблокувати трек «{name}»?",
+      "be": "Разблакіраваць трэк «{name}»?"
+    }
+  },
+  {
+    "key": "modals.blacklist.unblock_title",
+    "values": {
+      "ru": "Разблокировка трека",
+      "en": "Unblock Track",
+      "uk": "Розблокувати трек",
+      "be": "Разблакіраваць трэк"
+    }
+  },
+  {
+    "key": "modals.blacklist.unblock_track_name",
+    "values": {
+      "ru": "Разблокировать трек «{name}»",
+      "en": "Unblock track “{name}”",
+      "uk": "Розблокувати трек «{name}»",
+      "be": "Разблакіраваць трэк «{name}»"
+    }
+  },
+  {
+    "key": "modals.blacklist.unblock_track_tooltip",
+    "values": {
+      "ru": "Разблокировать трек",
+      "en": "Unblock track",
+      "uk": "Розблокувати трек",
+      "be": "Разблакіраваць трэк"
+    }
+  },
+  {
+    "key": "track_rules_page.access_level_owner",
+    "values": {
+      "ru": "Только владелец",
+      "en": "Owner Only",
+      "uk": "Лише власник",
+      "be": "Толькі ўладальнік"
+    }
+  },
+  {
+    "key": "track_rules_page.access_level_whitelist",
+    "values": {
+      "ru": "Белый список",
+      "en": "Whitelist",
+      "uk": "Білий список",
+      "be": "Белы спіс"
+    }
+  },
+  {
+    "key": "track_rules_page.add_custom_command_btn",
+    "values": {
+      "ru": "+ Добавить команду",
+      "en": "+ Add Command",
+      "uk": "+ Додати команду",
+      "be": "+ Дадаць каманду"
+    }
+  },
+  {
+    "key": "track_rules_page.all_users",
+    "values": {
+      "ru": "Все пользователи",
+      "en": "All users",
+      "uk": "Усі користувачі",
+      "be": "Усе карыстальнікі"
+    }
+  },
+  {
+    "key": "track_rules_page.allowed_platforms",
+    "values": {
+      "ru": "Разрешенные платформы",
+      "en": "Allowed Platforms",
+      "uk": "Дозволені платформи",
+      "be": "Дазволеныя платформы"
+    }
+  },
+  {
+    "key": "track_rules_page.allowed_platforms_desc",
+    "values": {
+      "ru": "Включите или отключите музыкальные сервисы, с которых зрители могут заказывать треки:",
+      "en": "Enable or disable music services from which viewers can order tracks:",
+      "uk": "Увімкніть або вимкніть музичні сервіси, з яких глядачі можуть замовляти треки:",
+      "be": "Уключайце або выключайце музычныя сэрвісы, з якіх гледачы могуць заказваць трэкі:"
+    }
+  },
+  {
+    "key": "track_rules_page.assign_actions",
+    "values": {
+      "ru": "Назначьте действия для наград за баллы канала:",
+      "en": "Assign actions for channel point rewards:",
+      "uk": "Призначте дії для винагород за бали каналу:",
+      "be": "Прызначце дзеянні для ўзнагарод за балы канала:"
+    }
+  },
+  {
+    "key": "track_rules_page.autoplay_disable",
+    "values": {
+      "ru": "Отключить автозапуск",
+      "en": "Disable autostart",
+      "uk": "Вимкнути автозапуск",
+      "be": "Выключыць аўтазапуск"
+    }
+  },
+  {
+    "key": "track_rules_page.autoplay_enable",
+    "values": {
+      "ru": "Включить автозапуск",
+      "en": "Enable autostart",
+      "uk": "Увімкнути автозапуск",
+      "be": "Уключыць аўтазапуск"
+    }
+  },
+  {
+    "key": "track_rules_page.binding_unavailable",
+    "values": {
+      "ru": "Привязка наград недоступна (Ограничение Twitch API)",
+      "en": "Reward Binding Unavailable (Twitch API Limitation)",
+      "uk": "Прив’язування винагород недоступне (обмеження Twitch API)",
+      "be": "Прывязка ўзнагарод недаступная (абмежаванне API Twitch)"
+    }
+  },
+  {
+    "key": "track_rules_page.binding_unavailable_desc",
+    "values": {
+      "ru": "Канал не имеет статуса Компаньона или Партнера на Twitch.",
+      "en": "Channel does not have Affiliate or Partner status on Twitch.",
+      "uk": "Канал не має статусу компаньйона або партнера Twitch.",
+      "be": "Канал не мае статусу Affiliate або Partner у Twitch."
+    }
+  },
+  {
+    "key": "track_rules_page.bot_hello",
+    "values": {
+      "ru": "Привет, {command.requester.nickname}!",
+      "en": "Hi, {command.requester.nickname}!",
+      "uk": "Привіт, {command.requester.nickname}!",
+      "be": "Вітаю, {command.requester.nickname}!"
+    }
+  },
+  {
+    "key": "track_rules_page.bot_on_channel",
+    "values": {
+      "ru": "Чтение чата канала",
+      "en": "Read channel chat",
+      "uk": "Читати чат каналу",
+      "be": "Чытаць чат канала"
+    }
+  },
+  {
+    "key": "track_rules_page.bot_on_channel_desc",
+    "values": {
+      "ru": "Разрешить Sharpy читать ваш Twitch-чат и выполнять команды. Ответы бота настраиваются отдельно ниже.",
+      "en": "Allow Sharpy to read your Twitch chat and execute commands. Chat replies are controlled separately below.",
+      "uk": "Дозволити Sharpy читати чат Twitch і виконувати команди. Відповіді в чаті налаштовуються окремо нижче.",
+      "be": "Дазволіць Sharpy чытаць ваш чат Twitch і выконваць каманды. Адказы ў чаце кіруюцца асобна ніжэй."
+    }
+  },
+  {
+    "key": "track_rules_page.bot_responses",
+    "values": {
+      "ru": "Ответы бота в чат",
+      "en": "Bot replies in chat",
+      "uk": "Відповіді бота в чаті",
+      "be": "Адказы бота ў чаце"
+    }
+  },
+  {
+    "key": "track_rules_page.bot_responses_desc",
+    "values": {
+      "ru": "Разрешить боту отправлять сообщения в чат Twitch (информацию об очереди, ответы на команды). Если выключено – бот продолжит выполнять команды молча.",
+      "en": "Allow the bot to send messages to the Twitch chat (queue info, command replies). If disabled – the bot will continue executing commands silently.",
+      "uk": "Дозволити боту надсилати повідомлення в чат Twitch (відомості про чергу, відповіді на команди). Якщо вимкнено, бот продовжить виконувати команди мовчки.",
+      "be": "Дазволіць боту адпраўляць паведамленні ў чат Twitch (звесткі пра чаргу, адказы на каманды). Калі выключана, бот працягне выконваць каманды моўчкі."
+    }
+  },
+  {
+    "key": "track_rules_page.browse_btn",
+    "values": {
+      "ru": "Обзор",
+      "en": "Browse",
+      "uk": "Огляд",
+      "be": "Агляд"
+    }
+  },
+  {
+    "key": "track_rules_page.browse_files_tooltip",
+    "values": {
+      "ru": "Открыть проводник файлов Консоли",
+      "en": "Open Console file explorer",
+      "uk": "Відкрити провідник файлів консолі",
+      "be": "Адкрыць праваднік файлаў Кансолі"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.access",
+    "values": {
+      "ru": "Кому доступна",
+      "en": "Who can use it",
+      "uk": "Хто може використовувати",
+      "be": "Хто можа выкарыстоўваць"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.access_all",
+    "values": {
+      "ru": "Все пользователи",
+      "en": "Everyone",
+      "uk": "Усі",
+      "be": "Усе"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.access_legacy_whitelist",
+    "values": {
+      "ru": "Белый список (старое правило)",
+      "en": "Allowlist (legacy setting)",
+      "uk": "Білий список (застаріле налаштування)",
+      "be": "Белы спіс (састарэлая налада)"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.access_moderators",
+    "values": {
+      "ru": "Модераторы",
+      "en": "Moderators",
+      "uk": "Модератори",
+      "be": "Мадэратары"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.access_or_hint",
+    "values": {
+      "ru": "Достаточно одной выбранной роли. «Все пользователи» включает или снимает все галочки.",
+      "en": "Any selected role grants access. “Everyone” selects or clears every role.",
+      "uk": "Будь-яка вибрана роль надає доступ. «Усі» вибирає або скасовує всі ролі.",
+      "be": "Любая выбраная роля дае доступ. «Усе» выбірае або здымае ўсе ролі."
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.access_owner",
+    "values": {
+      "ru": "Владелец",
+      "en": "Owner",
+      "uk": "Власник",
+      "be": "Уладальнік"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.access_subscribers",
+    "values": {
+      "ru": "Подписчики",
+      "en": "Subscribers",
+      "uk": "Підписники",
+      "be": "Платныя падпісчыкі"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.access_vip",
+    "values": {
+      "ru": "Випы",
+      "en": "VIPs",
+      "uk": "VIP",
+      "be": "VIP"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.access_whitelist",
+    "values": {
+      "ru": "Белый список",
+      "en": "Allowlist",
+      "uk": "Білий список",
+      "be": "Белы спіс"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.aliases",
+    "values": {
+      "ru": "Псевдонимы",
+      "en": "Aliases",
+      "uk": "Псевдоніми",
+      "be": "Псеўданімы"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.aliases_placeholder",
+    "values": {
+      "ru": "Например: song, песня",
+      "en": "For example: song, sr2",
+      "uk": "Наприклад: song, sr2",
+      "be": "Напрыклад: song, sr2"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.clear",
+    "values": {
+      "ru": "Очистить очередь",
+      "en": "Clear queue",
+      "uk": "Очистити чергу",
+      "be": "Ачысціць чаргу"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.clear_desc",
+    "values": {
+      "ru": "Только для стримера и модераторов",
+      "en": "Streamer and moderators only",
+      "uk": "Лише стример і модератори",
+      "be": "Толькі для стрымера і мадэратараў"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.current",
+    "values": {
+      "ru": "Текущий трек",
+      "en": "Current track",
+      "uk": "Поточний трек",
+      "be": "Бягучы трэк"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.current_desc",
+    "values": {
+      "ru": "Показывает, что сейчас играет",
+      "en": "Shows what is playing",
+      "uk": "Показує, що зараз грає",
+      "be": "Паказвае, што грае"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.help",
+    "values": {
+      "ru": "Список команд",
+      "en": "Command list",
+      "uk": "Список команд",
+      "be": "Спіс каманд"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.help_desc",
+    "values": {
+      "ru": "Отвечает на !help и !команды: перечисляет включённые команды",
+      "en": "Answers !help: lists the enabled commands",
+      "uk": "Відповідає на !help: перелічує ввімкнені команди",
+      "be": "Адказвае на !help: пералічвае ўключаныя каманды"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.info",
+    "values": {
+      "ru": "Мои треки",
+      "en": "My tracks",
+      "uk": "Мої треки",
+      "be": "Мае трэкі"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.info_desc",
+    "values": {
+      "ru": "Позиции треков зрителя в очереди",
+      "en": "Positions of the viewer’s tracks in the queue",
+      "uk": "Позиції треків глядача в черзі",
+      "be": "Пазіцыі трэкаў гледача ў чарзе"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.like",
+    "values": {
+      "ru": "Лайк",
+      "en": "Like",
+      "uk": "Уподобати",
+      "be": "Падабаецца"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.like_desc",
+    "values": {
+      "ru": "Добавить текущий трек в понравившиеся зрителя",
+      "en": "Add the current track to the viewer’s likes",
+      "uk": "Додати поточний трек до вподобаних глядача",
+      "be": "Дадаць бягучы трэк да ўпадабаных гледача"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.order",
+    "values": {
+      "ru": "Заказ трека",
+      "en": "Song request",
+      "uk": "Замовлення пісні",
+      "be": "Заказ песні"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.order_desc",
+    "values": {
+      "ru": "Зритель пишет команду и ссылку или название",
+      "en": "The viewer types the command and a link or a title",
+      "uk": "Глядач вводить команду та посилання або назву",
+      "be": "Глядач уводзіць каманду і спасылку або назву"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.pause",
+    "values": {
+      "ru": "Пауза",
+      "en": "Pause",
+      "uk": "Пауза",
+      "be": "Паўза"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.pause_desc",
+    "values": {
+      "ru": "Приостановить воспроизведение",
+      "en": "Pause playback",
+      "uk": "Призупинити відтворення",
+      "be": "Прыпыніць прайграванне"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.play",
+    "values": {
+      "ru": "Продолжить",
+      "en": "Play",
+      "uk": "Відтворити",
+      "be": "Прайграць"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.play_desc",
+    "values": {
+      "ru": "Запустить или продолжить воспроизведение",
+      "en": "Start or resume playback",
+      "uk": "Почати або відновити відтворення",
+      "be": "Пачаць або працягнуць прайграванне"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.previous",
+    "values": {
+      "ru": "Предыдущий трек",
+      "en": "Previous track",
+      "uk": "Попередній трек",
+      "be": "Папярэдні трэк"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.previous_desc",
+    "values": {
+      "ru": "Вернуться к предыдущему треку",
+      "en": "Return to the previous track",
+      "uk": "Повернутися до попереднього треку",
+      "be": "Вярнуцца да папярэдняга трэка"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.queue",
+    "values": {
+      "ru": "Очередь",
+      "en": "Queue",
+      "uk": "Черга",
+      "be": "Чарга"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.queue_count",
+    "values": {
+      "ru": "Счётчик очереди",
+      "en": "Queue count",
+      "uk": "Розмір черги",
+      "be": "Колькасць у чарзе"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.queue_count_desc",
+    "values": {
+      "ru": "Сколько треков ждёт",
+      "en": "How many tracks are waiting",
+      "uk": "Скільки треків очікує",
+      "be": "Колькі трэкаў чакае"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.queue_desc",
+    "values": {
+      "ru": "Ближайшие треки в очереди",
+      "en": "The next tracks in the queue",
+      "uk": "Наступні треки в черзі",
+      "be": "Наступныя трэкі ў чарзе"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.rules",
+    "values": {
+      "ru": "Правила заказа",
+      "en": "Request rules",
+      "uk": "Правила замовлення",
+      "be": "Правілы заказу"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.rules_desc",
+    "values": {
+      "ru": "Ссылка на правила заказа треков",
+      "en": "Link to song request rules",
+      "uk": "Посилання на правила замовлення треків",
+      "be": "Спасылка на правілы заказу трэкаў"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.skip",
+    "values": {
+      "ru": "Пропуск",
+      "en": "Skip",
+      "uk": "Пропустити",
+      "be": "Прапусціць"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cmd.skip_desc",
+    "values": {
+      "ru": "Пропустить текущий трек (по правам или голосованию)",
+      "en": "Skip the current track (by permission or vote)",
+      "uk": "Пропустити поточний трек (за правами або голосуванням)",
+      "be": "Прапусціць бягучы трэк (паводле правоў або галасавання)"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cooldown",
+    "values": {
+      "ru": "Кулдаун",
+      "en": "Cooldown",
+      "uk": "Затримка",
+      "be": "Затрымка"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cooldown_off",
+    "values": {
+      "ru": "Без кулдауна",
+      "en": "No cooldown",
+      "uk": "Без затримки",
+      "be": "Без затрымкі"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.cooldown_sec",
+    "values": {
+      "ru": "{{n}} с",
+      "en": "{{n}} s",
+      "uk": "{{n}} с",
+      "be": "{{n}} с"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.desc",
+    "values": {
+      "ru": "Включайте и выключайте команды, добавляйте псевдонимы через запятую и задавайте кулдаун. Модераторы и стример кулдаун не ждут",
+      "en": "Turn commands on and off, add comma-separated aliases and set a cooldown. Moderators and the streamer skip the cooldown",
+      "uk": "Вмикайте й вимикайте команди, додавайте псевдоніми через кому та задавайте затримку. Модератори й стример обходять затримку",
+      "be": "Уключайце і выключайце каманды, дадавайце псеўданімы праз коску і задавайце затрымку. Мадэратары і стрымер абыходзяць затрымку"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.enabled_for",
+    "values": {
+      "ru": "Команда «{{cmd}}» включена",
+      "en": "“{{cmd}}” command enabled",
+      "uk": "Команду «{{cmd}}» увімкнено",
+      "be": "Каманда «{{cmd}}» уключана"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.prefix_desc",
+    "values": {
+      "ru": "Символ перед каждой командой в чате",
+      "en": "The character before every chat command",
+      "uk": "Символ перед кожною командою чату",
+      "be": "Сімвал перад кожнай камандай чата"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.prefix_title",
+    "values": {
+      "ru": "Префикс",
+      "en": "Prefix",
+      "uk": "Префікс",
+      "be": "Прэфікс"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.title",
+    "values": {
+      "ru": "Встроенные команды",
+      "en": "Built-in commands",
+      "uk": "Вбудовані команди",
+      "be": "Убудаваныя каманды"
+    }
+  },
+  {
+    "key": "track_rules_page.builtin.trigger",
+    "values": {
+      "ru": "Команда",
+      "en": "Command",
+      "uk": "Команда",
+      "be": "Каманда"
+    }
+  },
+  {
+    "key": "track_rules_page.changes_reset",
+    "values": {
+      "ru": "Изменения сброшены",
+      "en": "Changes reset",
+      "uk": "Зміни скинуто",
+      "be": "Змяненні скінуты"
+    }
+  },
+  {
+    "key": "track_rules_page.click_to_copy",
+    "values": {
+      "ru": "Нажмите на переменную, чтобы скопировать её:",
+      "en": "Click a variable to copy it:",
+      "uk": "Натисніть змінну, щоб скопіювати її:",
+      "be": "Націсніце на зменную, каб скапіраваць яе:"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_access_level_label",
+    "values": {
+      "ru": "Уровень доступа",
+      "en": "Access Level",
+      "uk": "Рівень доступу",
+      "be": "Узровень доступу"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_action_type_label",
+    "values": {
+      "ru": "Тип действия",
+      "en": "Action Type",
+      "uk": "Тип дії",
+      "be": "Тып дзеяння"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_alias_like",
+    "values": {
+      "ru": "лайк",
+      "en": "like",
+      "uk": "like",
+      "be": "like"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_alias_my_tracks",
+    "values": {
+      "ru": "моитреки",
+      "en": "mytracks",
+      "uk": "mytracks",
+      "be": "mytracks"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_alias_queue",
+    "values": {
+      "ru": "очередь",
+      "en": "queue",
+      "uk": "queue",
+      "be": "queue"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_alias_track",
+    "values": {
+      "ru": "трек",
+      "en": "song",
+      "uk": "song",
+      "be": "song"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_alias_when_track",
+    "values": {
+      "ru": "когдатрек",
+      "en": "whentrack",
+      "uk": "whentrack",
+      "be": "whentrack"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_current",
+    "values": {
+      "ru": "Информация о текущем треке",
+      "en": "Current Track Info",
+      "uk": "Відомості про поточний трек",
+      "be": "Звесткі пра бягучы трэк"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_current_desc",
+    "values": {
+      "ru": "Шаблоны сообщений при просмотре текущего воспроизводимого трека.",
+      "en": "Outputs info about the playing song in chat.",
+      "uk": "Виводить відомості про поточну пісню в чат.",
+      "be": "Выводзіць у чат звесткі пра песню, якая грае."
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_empty",
+    "values": {
+      "ru": "Нет добавленных кастомных команд",
+      "en": "No custom commands added yet",
+      "uk": "Власних команд ще не додано",
+      "be": "Уласныя каманды яшчэ не дададзены"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_info",
+    "values": {
+      "ru": "Информация о своей позиции (Инфо-сообщение)",
+      "en": "My Position Info",
+      "uk": "Моя позиція в черзі",
+      "be": "Звесткі пра маю пазіцыю"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_info_desc",
+    "values": {
+      "ru": "Показывает ближайший трек автора команды и ссылку на очередь.",
+      "en": "Shows the user's next track and a link to the queue.",
+      "uk": "Показує наступний трек користувача та посилання на чергу.",
+      "be": "Паказвае наступны трэк карыстальніка і спасылку на чаргу."
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_like",
+    "values": {
+      "ru": "Добавить в понравившиеся (Лайк)",
+      "en": "Add to Favorites (Like)",
+      "uk": "Додати до обраного (Like)",
+      "be": "Дадаць у абранае (падабаецца)"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_like_desc",
+    "values": {
+      "ru": "Шаблоны сообщений при оценке трека зрителями.",
+      "en": "Allows adding the currently playing song to favorites.",
+      "uk": "Дозволяє додати поточну пісню до обраного.",
+      "be": "Дазваляе дадаць песню, якая зараз грае, у абранае."
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_message_text_label",
+    "values": {
+      "ru": "Текст сообщения",
+      "en": "Message Text",
+      "uk": "Текст повідомлення",
+      "be": "Тэкст паведамлення"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_order",
+    "values": {
+      "ru": "Заказ трека",
+      "en": "Song Request",
+      "uk": "Замовлення пісні",
+      "be": "Заказ песні"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_order_desc",
+    "values": {
+      "ru": "Позволяет зрителям заказывать треки.",
+      "en": "Allows viewers to request tracks.",
+      "uk": "Дозволяє глядачам замовляти треки.",
+      "be": "Дазваляе гледачам заказваць трэкі."
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_placeholder",
+    "values": {
+      "ru": "команда",
+      "en": "command",
+      "uk": "команда",
+      "be": "каманда"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_queue_count",
+    "values": {
+      "ru": "Количество своих треков в очереди",
+      "en": "My Queue Track Count",
+      "uk": "Кількість моїх треків у черзі",
+      "be": "Колькасць маіх трэкаў у чарзе"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_queue_count_desc",
+    "values": {
+      "ru": "Позволяет узнать число своих заказанных треков.",
+      "en": "Allows checking how many tracks the user requested.",
+      "uk": "Дозволяє перевірити, скільки треків замовив користувач.",
+      "be": "Дазваляе праверыць, колькі трэкаў заказаў карыстальнік."
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_queue_list",
+    "values": {
+      "ru": "Ближайшие треки в очереди (Список)",
+      "en": "Next Queue Tracks (List)",
+      "uk": "Наступні треки черги (List)",
+      "be": "Наступныя трэкі ў чарзе (спіс)"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_queue_list_desc",
+    "values": {
+      "ru": "Выводит в чат информацию о ближайших 3 треках в очереди.",
+      "en": "Outputs information about the next 3 tracks in the queue.",
+      "uk": "Виводить відомості про наступні 3 треки в черзі.",
+      "be": "Выводзіць звесткі пра наступныя 3 трэкі ў чарзе."
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_skip",
+    "values": {
+      "ru": "Пропуск трека (Скип)",
+      "en": "Skip Track",
+      "uk": "Пропустити трек",
+      "be": "Прапусціць трэк"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_skip_desc",
+    "values": {
+      "ru": "Реакции бота на попытки пропустить текущий трек.",
+      "en": "Allows viewers to skip the current track.",
+      "uk": "Дозволяє глядачам пропустити поточний трек.",
+      "be": "Дазваляе гледачам прапускаць бягучы трэк."
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_trigger_label",
+    "values": {
+      "ru": "Команда (Триггер)",
+      "en": "Command (Trigger)",
+      "uk": "Команда (тригер)",
+      "be": "Каманда (трыгер)"
+    }
+  },
+  {
+    "key": "track_rules_page.cmd_type_message",
+    "values": {
+      "ru": "Сообщение",
+      "en": "Message",
+      "uk": "Повідомлення",
+      "be": "Паведамленне"
+    }
+  },
+  {
+    "key": "track_rules_page.connected",
+    "values": {
+      "ru": "Подключено",
+      "en": "Connected",
+      "uk": "Підключено",
+      "be": "Падключана"
+    }
+  },
+  {
+    "key": "track_rules_page.connecting",
+    "values": {
+      "ru": "Подключение...",
+      "en": "Connecting...",
+      "uk": "Підключення…",
+      "be": "Падключэнне..."
+    }
+  },
+  {
+    "key": "track_rules_page.copied",
+    "values": {
+      "ru": "Скопировано",
+      "en": "Copied",
+      "uk": "Скопійовано",
+      "be": "Скапіравана"
+    }
+  },
+  {
+    "key": "track_rules_page.copy_session_id_tooltip",
+    "values": {
+      "ru": "Скопировать ID сессии",
+      "en": "Copy session ID",
+      "uk": "Копіювати ID сеансу",
+      "be": "Скапіраваць ID сеанса"
+    }
+  },
+  {
+    "key": "track_rules_page.create_reward",
+    "values": {
+      "ru": "Создать награду Twitch",
+      "en": "Create a Twitch reward",
+      "uk": "Створити винагороду Twitch",
+      "be": "Стварыць узнагароду Twitch"
+    }
+  },
+  {
+    "key": "track_rules_page.create_reward_desc",
+    "values": {
+      "ru": "Созданная здесь награда принадлежит приложению Sharpy, поэтому бот сможет управлять её использованием и возвращать баллы. Награду, созданную вручную на Twitch, нужно пересоздать здесь.",
+      "en": "A reward created here belongs to the Sharpy app, so the bot can manage redemptions and refund points. To manage a reward made manually on Twitch, recreate it here.",
+      "uk": "Створена тут винагорода належить застосунку Sharpy, тому бот може керувати активаціями та повертати бали. Щоб керувати винагородою, створеною вручну на Twitch, створіть її тут заново.",
+      "be": "Узнагарода, створаная тут, належыць праграме Sharpy, таму бот можа кіраваць актывацыямі і вяртаць балы. Каб кіраваць узнагародай, створанай уручную ў Twitch, стварыце яе тут нанова."
+    }
+  },
+  {
+    "key": "track_rules_page.custom_commands_desc",
+    "values": {
+      "ru": "Создавайте свои команды для чата Twitch: отправка текста или запуск Low-Code скрипта из Консоли с передачей параметров (params).",
+      "en": "Create custom commands for Twitch chat: send message or execute Low-Code script from Console with params.",
+      "uk": "Створюйте власні команди для чату Twitch: надсилайте повідомлення або виконуйте скрипт Low-Code з консолі з параметрами.",
+      "be": "Стварайце ўласныя каманды для чата Twitch: адпраўляйце паведамленне або выконвайце скрыпт Low-Code з Кансолі з параметрамі."
+    }
+  },
+  {
+    "key": "track_rules_page.custom_commands_title",
+    "values": {
+      "ru": "Кастомные команды",
+      "en": "Custom Commands",
+      "uk": "Власні команди",
+      "be": "Уласныя каманды"
+    }
+  },
+  {
+    "key": "track_rules_page.default_block_reason",
+    "values": {
+      "ru": "Причина блокировки по умолчанию",
+      "en": "Default block reason",
+      "uk": "Стандартна причина блокування",
+      "be": "Прадвызначаная прычына блакіроўкі"
+    }
+  },
+  {
+    "key": "track_rules_page.default_block_reason_desc",
+    "values": {
+      "ru": "Отображается как причина блокировки, если модератор не указал другую.",
+      "en": "Displayed as the block reason if the moderator did not specify another one.",
+      "uk": "Відображається як причина блокування, якщо модератор не вказав іншу.",
+      "be": "Паказваецца як прычына блакіроўкі, калі мадэратар не пазначыў іншую."
+    }
+  },
+  {
+    "key": "track_rules_page.delete_command",
+    "values": {
+      "ru": "Удалить команду",
+      "en": "Delete command",
+      "uk": "Видалити команду",
+      "be": "Выдаліць каманду"
+    }
+  },
+  {
+    "key": "track_rules_page.disconnected",
+    "values": {
+      "ru": "Отключено",
+      "en": "Disconnected",
+      "uk": "Відключено",
+      "be": "Адключана"
+    }
+  },
+  {
+    "key": "track_rules_page.duplicate_badge",
+    "values": {
+      "ru": "Дубликат",
+      "en": "Duplicate",
+      "uk": "Дублікат",
+      "be": "Дублікат"
+    }
+  },
+  {
+    "key": "track_rules_page.duplicate_command_error",
+    "values": {
+      "ru": "Имя команды дублируется или занято стандартной командой",
+      "en": "Command name is duplicated or reserved by a default command",
+      "uk": "Назва команди повторюється або зарезервована стандартною командою",
+      "be": "Назва каманды паўтараецца або зарэзервавана прадвызначанай камандай"
+    }
+  },
+  {
+    "key": "track_rules_page.event_sub_status",
+    "values": {
+      "ru": "Статус подключения:",
+      "en": "EventSub Status (WebSocket):",
+      "uk": "Статус EventSub (WebSocket):",
+      "be": "Стан EventSub (WebSocket):"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.bot_desc",
+    "values": {
+      "ru": "Присутствие бота и его ответы",
+      "en": "Bot presence and replies",
+      "uk": "Присутність і відповіді бота",
+      "be": "Прысутнасць бота і адказы"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.bot_title",
+    "values": {
+      "ru": "Бот в чате",
+      "en": "Bot in chat",
+      "uk": "Бот у чаті",
+      "be": "Бот у чаце"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.closed",
+    "values": {
+      "ru": "Закрыть приём заказов",
+      "en": "Close requests",
+      "uk": "Закрити замовлення",
+      "be": "Закрыць заказы"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.closed_desc",
+    "values": {
+      "ru": "Бот отвечает, что заказы закрыты. Стример и модераторы могут добавлять треки",
+      "en": "The bot replies that requests are closed. The streamer and moderators can still add tracks",
+      "uk": "Бот відповідає, що замовлення закрито. Стример і модератори можуть і далі додавати треки",
+      "be": "Бот адказвае, што заказы закрыты. Стрымер і мадэратары ўсё яшчэ могуць дадаваць трэкі"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.closed_message",
+    "values": {
+      "ru": "Сообщение в чат",
+      "en": "Chat message",
+      "uk": "Повідомлення чату",
+      "be": "Паведамленне ў чаце"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.closed_message_desc",
+    "values": {
+      "ru": "Пусто – стандартный текст бота",
+      "en": "Empty: the default bot text",
+      "uk": "Порожнє поле: стандартний текст бота",
+      "be": "Пустое: прадвызначаны тэкст бота"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.closed_message_placeholder",
+    "values": {
+      "ru": "Например: заказы откроются после игры",
+      "en": "For example: requests reopen after the game",
+      "uk": "Наприклад: замовлення відкриються після гри",
+      "be": "Напрыклад: заказы зноў адкрыюцца пасля гульні"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.fulfill",
+    "values": {
+      "ru": "Отмечать выполненной",
+      "en": "Mark as fulfilled",
+      "uk": "Позначати виконаними",
+      "be": "Пазначаць як выкананыя"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.fulfill_desc",
+    "values": {
+      "ru": "После успешного действия награда отмечается выполненной. Выключите, чтобы проверять вручную",
+      "en": "Successful redemptions are marked fulfilled. Turn off to review them by hand",
+      "uk": "Успішні активації позначаються виконаними. Вимкніть для ручної перевірки",
+      "be": "Паспяховыя актывацыі пазначаюцца як выкананыя. Выключыце для ручной праверкі"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.intake_desc",
+    "values": {
+      "ru": "Когда заказы открыты и как ограничить их приём",
+      "en": "When requests are open and how to restrict intake",
+      "uk": "Коли замовлення відкриті та як обмежити їх прийом",
+      "be": "Калі заказы адкрытыя і як абмежаваць іх прыём"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.intake_title",
+    "values": {
+      "ru": "Приём заказов",
+      "en": "Request intake",
+      "uk": "Приймання замовлень",
+      "be": "Прыём заказаў"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.points_desc",
+    "values": {
+      "ru": "Что делать с наградой в очереди наград Twitch после действия",
+      "en": "What happens to the redemption in the Twitch reward queue after the action",
+      "uk": "Що відбувається з активацією в черзі винагород Twitch після дії",
+      "be": "Што адбываецца з актывацыяй у чарзе ўзнагарод Twitch пасля дзеяння"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.points_title",
+    "values": {
+      "ru": "Обработка наград",
+      "en": "Redemption handling",
+      "uk": "Обробка активацій",
+      "be": "Апрацоўка актывацый"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.refund",
+    "values": {
+      "ru": "Возвращать баллы при отказе",
+      "en": "Refund points on rejection",
+      "uk": "Повертати бали в разі відхилення",
+      "be": "Вяртаць балы пры адхіленні"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.refund_advanced",
+    "values": {
+      "ru": "Расширенные настройки возврата",
+      "en": "Advanced refund settings",
+      "uk": "Розширені налаштування повернення",
+      "be": "Пашыраныя налады вяртання"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.refund_advanced_desc",
+    "values": {
+      "ru": "Укажите причины автоматического возврата. Выключенные причины остаются на ручную проверку; уже начатый возврат завершается. Неопределённые результаты выполнения не возвращаются автоматически.",
+      "en": "Choose which rejected actions are refunded automatically. Disabled categories stay pending for manual review; an existing refund intent still completes. Unconfirmed effects are never automatically refunded.",
+      "uk": "Виберіть причини автоматичного повернення. Вимкнені категорії залишаються для ручної перевірки; розпочате повернення завершується. Непідтверджені результати автоматично не повертаються.",
+      "be": "Выберыце прычыны аўтаматычнага вяртання. Выключаныя катэгорыі застаюцца для ручной праверкі; пачатае вяртанне завяршаецца. Непацверджаныя вынікі аўтаматычна не вяртаюцца."
+    }
+  },
+  {
+    "key": "track_rules_page.extra.refund_category_access",
+    "values": {
+      "ru": "Заказы закрыты, офлайн или нет доступа",
+      "en": "Orders closed, offline or access denied",
+      "uk": "Замовлення закриті, офлайн або немає доступу",
+      "be": "Заказы закрытыя, па-за эфірам або няма доступу"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.refund_category_duplicates",
+    "values": {
+      "ru": "Повторный заказ трека",
+      "en": "Duplicate track request",
+      "uk": "Повторне замовлення треку",
+      "be": "Паўторны заказ трэка"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.refund_category_invalid_input",
+    "values": {
+      "ru": "Неверный запрос или ссылка, Shorts",
+      "en": "Invalid request or link, Shorts",
+      "uk": "Некоректний запит чи посилання, Shorts",
+      "be": "Няправільны запыт ці спасылка, Shorts"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.refund_category_limits",
+    "values": {
+      "ru": "Лимиты очереди, длительности и просмотров",
+      "en": "Queue, duration and view limits",
+      "uk": "Ліміти черги, тривалості та переглядів",
+      "be": "Ліміты чаргі, працягласці і праглядаў"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.refund_category_music_filters",
+    "values": {
+      "ru": "Музыкальные фильтры и кулдауны",
+      "en": "Music filters and cooldowns",
+      "uk": "Музичні фільтри та інтервали",
+      "be": "Музычныя фільтры і інтэрвалы"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.refund_category_other",
+    "values": {
+      "ru": "Другие отказы наград",
+      "en": "Other reward rejections",
+      "uk": "Інші відмови нагород",
+      "be": "Іншыя адмовы ўзнагарод"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.refund_category_skip",
+    "values": {
+      "ru": "Невозможность пропуска трека",
+      "en": "Unable to skip track",
+      "uk": "Неможливо пропустити трек",
+      "be": "Немагчыма прапусціць трэк"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.refund_category_unavailable_track",
+    "values": {
+      "ru": "Трек или источник недоступен",
+      "en": "Unavailable track or source",
+      "uk": "Недоступний трек або джерело",
+      "be": "Недаступны трэк або крыніца"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.refund_desc",
+    "values": {
+      "ru": "Отменять отклонённые награды и возвращать баллы зрителю согласно выбранным причинам",
+      "en": "Cancel rejected redemptions and refund points according to the selected reasons",
+      "uk": "Скасовувати відхилені нагороди та повертати бали глядачеві відповідно до вибраних причин",
+      "be": "Скасоўваць адхіленыя ўзнагароды і вяртаць балы гледачу паводле выбраных прычын"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.reply_desc",
+    "values": {
+      "ru": "Как бот обращается к зрителю",
+      "en": "How the bot addresses the viewer",
+      "uk": "Як бот звертається до глядача",
+      "be": "Як бот звяртаецца да гледача"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.reply_mode",
+    "values": {
+      "ru": "Способ ответа",
+      "en": "Reply style",
+      "uk": "Стиль відповіді",
+      "be": "Стыль адказу"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.reply_mode_mention",
+    "values": {
+      "ru": "Упоминание @зрителя",
+      "en": "@mention the viewer",
+      "uk": "Згадувати глядача через @",
+      "be": "@згадка гледача"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.reply_mode_mention_desc",
+    "values": {
+      "ru": "Сообщение начинается с @имени зрителя",
+      "en": "Messages start with the viewer’s @name",
+      "uk": "Повідомлення починаються з @імені глядача",
+      "be": "Паведамленні пачынаюцца з @імя гледача"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.reply_mode_plain",
+    "values": {
+      "ru": "Без упоминания",
+      "en": "No mention",
+      "uk": "Без згадки",
+      "be": "Без згадкі"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.reply_mode_plain_desc",
+    "values": {
+      "ru": "Просто текст, без @упоминания",
+      "en": "Plain text without an @mention",
+      "uk": "Звичайний текст без згадки через @",
+      "be": "Звычайны тэкст без @згадкі"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.reply_mode_reply",
+    "values": {
+      "ru": "Ответ на сообщение",
+      "en": "Reply to the message",
+      "uk": "Відповідати на повідомлення",
+      "be": "Адказ на паведамленне"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.reply_mode_reply_desc",
+    "values": {
+      "ru": "Ответ в ветке на сообщение зрителя (Twitch показывает, кому ответ)",
+      "en": "A threaded reply to the viewer’s message (Twitch shows who is answered)",
+      "uk": "Відповідь у гілці на повідомлення глядача (Twitch показує, кому відповідають)",
+      "be": "Адказ у галінцы на паведамленне гледача (Twitch паказвае, каму адказваюць)"
+    }
+  },
+  {
+    "key": "track_rules_page.extra.reply_title",
+    "values": {
+      "ru": "Ответы бота",
+      "en": "Bot replies",
+      "uk": "Відповіді бота",
+      "be": "Адказы бота"
+    }
+  },
+  {
+    "key": "track_rules_page.fetching_rewards_desc",
+    "values": {
+      "ru": "Синхронизация списка наград за баллы канала и проверка активных событий...",
+      "en": "Synchronizing channel point rewards and checking active WebSocket EventSub subscriptions...",
+      "uk": "Синхронізація винагород за бали каналу та перевірка активних підписок WebSocket EventSub…",
+      "be": "Сінхранізацыя ўзнагарод за балы канала і праверка актыўных падпісак WebSocket EventSub..."
+    }
+  },
+  {
+    "key": "track_rules_page.fetching_rewards_title",
+    "values": {
+      "ru": "Получение наград с Twitch API",
+      "en": "Fetching Rewards from Twitch API",
+      "uk": "Отримання винагород із Twitch API",
+      "be": "Атрыманне ўзнагарод з API Twitch"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.access_label",
+    "values": {
+      "ru": "Доступ к заказу",
+      "en": "Request access",
+      "uk": "Доступ до замовлень",
+      "be": "Доступ да заказаў"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.block_reason_placeholder",
+    "values": {
+      "ru": "Например: нарушение правил канала",
+      "en": "E.g.: channel rules violation",
+      "uk": "Напр.: порушення правил каналу",
+      "be": "Напрыклад: парушэнне правілаў канала"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.cmd_current_placeholder",
+    "values": {
+      "ru": "Например: трек",
+      "en": "E.g.: song",
+      "uk": "Напр.: song",
+      "be": "Напрыклад: song"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.cmd_order_placeholder",
+    "values": {
+      "ru": "Например: sr",
+      "en": "E.g.: sr",
+      "uk": "Напр.: sr",
+      "be": "Напрыклад: sr"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.cmd_skip_placeholder",
+    "values": {
+      "ru": "Например: skip",
+      "en": "E.g.: skip",
+      "uk": "Напр.: skip",
+      "be": "Напрыклад: skip"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.custom_trigger_placeholder",
+    "values": {
+      "ru": "Например: mycmd",
+      "en": "E.g.: mycmd",
+      "uk": "Напр.: mycmd",
+      "be": "Напрыклад: mycmd"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.format_label",
+    "values": {
+      "ru": "Шаблон вывода",
+      "en": "Output template",
+      "uk": "Шаблон відповіді",
+      "be": "Шаблон вываду"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.format_placeholder",
+    "values": {
+      "ru": "Например: {command.track.artist} – {command.track.title}",
+      "en": "E.g.: {command.track.artist} – {command.track.title}",
+      "uk": "Напр.: {command.track.artist} – {command.track.title}",
+      "be": "Напрыклад: {command.track.artist} – {command.track.title}"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.max_duration_placeholder",
+    "values": {
+      "ru": "Например: 10:00",
+      "en": "E.g.: 10:00",
+      "uk": "Напр.: 10:00",
+      "be": "Напрыклад: 10:00"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.max_tracks_placeholder",
+    "values": {
+      "ru": "Например: 50",
+      "en": "E.g.: 50",
+      "uk": "Напр.: 50",
+      "be": "Напрыклад: 50"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.min_duration_placeholder",
+    "values": {
+      "ru": "Например: 00:30",
+      "en": "E.g.: 00:30",
+      "uk": "Напр.: 00:30",
+      "be": "Напрыклад: 00:30"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.min_views_placeholder",
+    "values": {
+      "ru": "Например: 1000 (0 – без лимита)",
+      "en": "E.g.: 1000 (0 – no limit)",
+      "uk": "Напр.: 1000 (0 – без обмежень)",
+      "be": "Напрыклад: 1000 (0 – без абмежавання)"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.prefix_label",
+    "values": {
+      "ru": "Префикс",
+      "en": "Prefix",
+      "uk": "Префікс",
+      "be": "Прэфікс"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.reward_action_label",
+    "values": {
+      "ru": "Действие награды",
+      "en": "Reward action",
+      "uk": "Дія винагороди",
+      "be": "Дзеянне ўзнагароды"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.reward_message_label",
+    "values": {
+      "ru": "Тестовое сообщение",
+      "en": "Test message",
+      "uk": "Тестове повідомлення",
+      "be": "Тэставае паведамленне"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.session_id_label",
+    "values": {
+      "ru": "Session ID",
+      "en": "Session ID",
+      "uk": "ID сеансу",
+      "be": "ID сеанса"
+    }
+  },
+  {
+    "key": "track_rules_page.fields.streamer_fallback",
+    "values": {
+      "ru": "стримера",
+      "en": "the streamer",
+      "uk": "стример",
+      "be": "стрымер"
+    }
+  },
+  {
+    "key": "track_rules_page.global_prefix",
+    "values": {
+      "ru": "Глобальный префикс команд",
+      "en": "Global command prefix",
+      "uk": "Глобальний префікс команд",
+      "be": "Агульны прэфікс каманд"
+    }
+  },
+  {
+    "key": "track_rules_page.global_prefix_desc",
+    "values": {
+      "ru": "Символ, с которого должны начинаться все команды в чате",
+      "en": "The symbol that all commands in chat must start with",
+      "uk": "Символ, з якого мають починатися всі команди чату",
+      "be": "Сімвал, з якога павінны пачынацца ўсе каманды ў чаце"
+    }
+  },
+  {
+    "key": "track_rules_page.hide_vars",
+    "values": {
+      "ru": "Скрыть переменные шаблона",
+      "en": "Hide Template Variables",
+      "uk": "Приховати змінні шаблону",
+      "be": "Схаваць зменныя шаблона"
+    }
+  },
+  {
+    "key": "track_rules_page.like_guest_reply",
+    "values": {
+      "ru": "Подсказка гостям о входе",
+      "en": "Sign-in hint for guests",
+      "uk": "Підказка про вхід для гостей",
+      "be": "Падказка пра ўваход для гасцей"
+    }
+  },
+  {
+    "key": "track_rules_page.like_guest_reply_desc",
+    "values": {
+      "ru": "Если зритель без аккаунта Sharpy вызывает команду избранного, бот отвечает подсказкой войти на сайт. Выключено – команда для него молчит.",
+      "en": "When a viewer without a Sharpy account uses the favorites command, the bot replies with a sign-in hint. Off: the command stays silent for them.",
+      "uk": "Коли глядач без облікового запису Sharpy використовує команду обраного, бот відповідає підказкою про вхід. Якщо вимкнено, бот не відповідає таким глядачам.",
+      "be": "Калі глядач без уліковага запісу Sharpy выкарыстоўвае каманду абранага, бот адказвае падказкай пра ўваход. Выкл: каманда для іх маўчыць."
+    }
+  },
+  {
+    "key": "track_rules_page.limits_title",
+    "values": {
+      "ru": "Ограничения и параметры очереди",
+      "en": "Queue Limits and Options",
+      "uk": "Обмеження та параметри черги",
+      "be": "Абмежаванні і параметры чаргі"
+    }
+  },
+  {
+    "key": "track_rules_page.load_from_twitch",
+    "values": {
+      "ru": "Обновить список",
+      "en": "Refresh list",
+      "uk": "Оновити список",
+      "be": "Абнавіць спіс"
+    }
+  },
+  {
+    "key": "track_rules_page.manual_binding_desc",
+    "values": {
+      "ru": "Используйте настроенную команду заказа со ссылкой на трек.",
+      "en": "Use your configured request command with a track link instead.",
+      "uk": "Натомість використовуйте налаштовану команду замовлення з посиланням на трек.",
+      "be": "Замест гэтага выкарыстоўвайце наладжаную каманду заказу са спасылкай на трэк."
+    }
+  },
+  {
+    "key": "track_rules_page.manual_binding_required",
+    "values": {
+      "ru": "* Требуется ручная привязка команд чата",
+      "en": "* Manual chat command binding required",
+      "uk": "* Потрібне ручне налаштування команди чату",
+      "be": "* Патрабуецца ручная прывязка каманды чата"
+    }
+  },
+  {
+    "key": "track_rules_page.max_tracks_desc",
+    "values": {
+      "ru": "Ограничение вместимости очереди воспроизведения (от 1 до 500). По умолчанию: 100.",
+      "en": "Limit on playback queue capacity (from 1 to 500). Default: 100.",
+      "uk": "Обмеження місткості черги відтворення (від 1 до 500). За замовчуванням: 100.",
+      "be": "Абмежаванне ёмістасці чаргі прайгравання (ад 1 да 500). Прадвызначана: 100."
+    }
+  },
+  {
+    "key": "track_rules_page.no_custom_commands_message",
+    "values": {
+      "ru": "Кастомные команды пока не добавлены. Нажмите «+ Добавить команду», чтобы создать первую команду для чата.",
+      "en": "No custom commands added yet. Click \"+ Add Command\" to create your first chat command.",
+      "uk": "Власних команд поки немає. Натисніть «+ Додати команду», щоб створити першу команду чату.",
+      "be": "Уласныя каманды яшчэ не дададзены. Націсніце «+ Дадаць каманду», каб стварыць першую каманду чата."
+    }
+  },
+  {
+    "key": "track_rules_page.no_text_rewards",
+    "values": {
+      "ru": "Управляемых наград пока нет",
+      "en": "No manageable rewards yet",
+      "uk": "Керованих винагород поки немає",
+      "be": "Пакуль няма ўзнагарод, якімі можна кіраваць"
+    }
+  },
+  {
+    "key": "track_rules_page.no_text_rewards_desc",
+    "values": {
+      "ru": "Создайте награду здесь, чтобы Sharpy мог завершать её использование и возвращать баллы. Список содержит только награды, созданные через Sharpy.",
+      "en": "Create a reward here so Sharpy can fulfil redemptions and refund points. Only rewards created through Sharpy appear in this list.",
+      "uk": "Створіть винагороду тут, щоб Sharpy міг виконувати активації та повертати бали. У цьому списку відображаються лише винагороди, створені через Sharpy.",
+      "be": "Стварыце ўзнагароду тут, каб Sharpy мог выконваць актывацыі і вяртаць балы. У гэтым спісе толькі ўзнагароды, створаныя праз Sharpy."
+    }
+  },
+  {
+    "key": "track_rules_page.owner_only",
+    "values": {
+      "ru": "Только владелец",
+      "en": "Owner only",
+      "uk": "Лише власник",
+      "be": "Толькі ўладальнік"
+    }
+  },
+  {
+    "key": "track_rules_page.pending_redemptions",
+    "values": {
+      "ru": "Необработанные покупки",
+      "en": "Pending redemptions",
+      "uk": "Необроблені покупки",
+      "be": "Актывацыі ў чаканні"
+    }
+  },
+  {
+    "key": "track_rules_page.placeholder_like",
+    "values": {
+      "ru": "лайк",
+      "en": "like",
+      "uk": "like",
+      "be": "like"
+    }
+  },
+  {
+    "key": "track_rules_page.placeholder_playlist",
+    "values": {
+      "ru": "список",
+      "en": "list",
+      "uk": "list",
+      "be": "list"
+    }
+  },
+  {
+    "key": "track_rules_page.placeholder_queue_count",
+    "values": {
+      "ru": "колвотреков",
+      "en": "count",
+      "uk": "count",
+      "be": "count"
+    }
+  },
+  {
+    "key": "track_rules_page.placeholder_queue_list",
+    "values": {
+      "ru": "очередь",
+      "en": "queue",
+      "uk": "queue",
+      "be": "queue"
+    }
+  },
+  {
+    "key": "track_rules_page.platform_off",
+    "values": {
+      "ru": "Платформа выключена",
+      "en": "Platform disabled",
+      "uk": "Платформу вимкнено",
+      "be": "Платформа выключана"
+    }
+  },
+  {
+    "key": "track_rules_page.platform_on",
+    "values": {
+      "ru": "Платформа включена",
+      "en": "Platform enabled",
+      "uk": "Платформу ввімкнено",
+      "be": "Платформа ўключана"
+    }
+  },
+  {
+    "key": "track_rules_page.platform_wip",
+    "values": {
+      "ru": "Платформа в разработке (будет доступна позже)",
+      "en": "Platform in development (will be available later)",
+      "uk": "Платформа в розробці (буде доступна пізніше)",
+      "be": "Платформа ў распрацоўцы (будзе даступная пазней)"
+    }
+  },
+  {
+    "key": "track_rules_page.platform_wip_short",
+    "values": {
+      "ru": "скоро",
+      "en": "soon",
+      "uk": "незабаром",
+      "be": "хутка"
+    }
+  },
+  {
+    "key": "track_rules_page.preview",
+    "values": {
+      "ru": "Предпросмотр:",
+      "en": "Preview:",
+      "uk": "Попередній перегляд:",
+      "be": "Папярэдні прагляд:"
+    }
+  },
+  {
+    "key": "track_rules_page.reconnect_btn",
+    "values": {
+      "ru": "Переподключить",
+      "en": "Reconnect",
+      "uk": "Підключити знову",
+      "be": "Падключыць зноў"
+    }
+  },
+  {
+    "key": "track_rules_page.reconnect_error",
+    "values": {
+      "ru": "Ошибка переподключения: ",
+      "en": "Reconnect error: ",
+      "uk": "Помилка повторного підключення: ",
+      "be": "Памылка паўторнага падключэння: "
+    }
+  },
+  {
+    "key": "track_rules_page.reconnect_event_sub",
+    "values": {
+      "ru": "Переподключить EventSub",
+      "en": "Reconnect EventSub",
+      "uk": "Повторно підключити EventSub",
+      "be": "Падключыць EventSub зноў"
+    }
+  },
+  {
+    "key": "track_rules_page.reconnect_sent",
+    "values": {
+      "ru": "Запрос на переподключение отправлен!",
+      "en": "Reconnect request sent!",
+      "uk": "Запит на повторне підключення надіслано!",
+      "be": "Запыт паўторнага падключэння адпраўлены!"
+    }
+  },
+  {
+    "key": "track_rules_page.redemption_fulfill",
+    "values": {
+      "ru": "Выполнить",
+      "en": "Fulfill",
+      "uk": "Виконати",
+      "be": "Выканаць"
+    }
+  },
+  {
+    "key": "track_rules_page.redemption_fulfilled",
+    "values": {
+      "ru": "Покупка обработана",
+      "en": "Redemption fulfilled",
+      "uk": "Покупку оброблено",
+      "be": "Актывацыя выканана"
+    }
+  },
+  {
+    "key": "track_rules_page.redemption_refund",
+    "values": {
+      "ru": "Вернуть баллы",
+      "en": "Refund points",
+      "uk": "Повернути бали",
+      "be": "Вярнуць балы"
+    }
+  },
+  {
+    "key": "track_rules_page.redemption_refunded",
+    "values": {
+      "ru": "Возврат баллов подтверждён Twitch",
+      "en": "Refund confirmed by Twitch",
+      "uk": "Повернення балів підтверджено Twitch",
+      "be": "Вяртанне пацверджана Twitch"
+    }
+  },
+  {
+    "key": "track_rules_page.redemption_update_error",
+    "values": {
+      "ru": "Не удалось изменить статус покупки",
+      "en": "Could not update redemption status",
+      "uk": "Не вдалося змінити статус покупки",
+      "be": "Не ўдалося абнавіць стан актывацыі"
+    }
+  },
+  {
+    "key": "track_rules_page.redemptions_empty",
+    "values": {
+      "ru": "Необработанных покупок нет",
+      "en": "No pending redemptions",
+      "uk": "Необроблених покупок немає",
+      "be": "Няма актывацый у чаканні"
+    }
+  },
+  {
+    "key": "track_rules_page.redemptions_exchange",
+    "values": {
+      "ru": "Покупки награды обмена обрабатываются в разделе «Баллы Sharpy».",
+      "en": "Exchange redemptions are processed in Sharpy points settings.",
+      "uk": "Покупки винагороди обміну обробляються в розділі балів Sharpy.",
+      "be": "Актывацыі абмену апрацоўваюцца ў наладах балаў Sharpy."
+    }
+  },
+  {
+    "key": "track_rules_page.redemptions_hint",
+    "values": {
+      "ru": "Статус меняется на Twitch. Выполнение не запускает сценарий повторно.",
+      "en": "Status changes on Twitch. Fulfillment does not run the reward script again.",
+      "uk": "Статус змінюється на Twitch. Виконання не запускає сценарій повторно.",
+      "be": "Стан змяняецца ў Twitch. Выкананне не запускае скрыпт узнагароды зноў."
+    }
+  },
+  {
+    "key": "track_rules_page.redemptions_load_error",
+    "values": {
+      "ru": "Не удалось загрузить покупки",
+      "en": "Could not load redemptions",
+      "uk": "Не вдалося завантажити покупки",
+      "be": "Не ўдалося загрузіць актывацыі"
+    }
+  },
+  {
+    "key": "track_rules_page.redemptions_more",
+    "values": {
+      "ru": "Показать ещё",
+      "en": "Load more",
+      "uk": "Показати ще",
+      "be": "Загрузіць яшчэ"
+    }
+  },
+  {
+    "key": "track_rules_page.redemptions_refresh",
+    "values": {
+      "ru": "Обновить",
+      "en": "Refresh",
+      "uk": "Оновити",
+      "be": "Абнавіць"
+    }
+  },
+  {
+    "key": "track_rules_page.reset_btn",
+    "values": {
+      "ru": "Сброс",
+      "en": "Reset",
+      "uk": "Скинути",
+      "be": "Скінуць"
+    }
+  },
+  {
+    "key": "track_rules_page.reset_default_tooltip",
+    "values": {
+      "ru": "Сбросить на дефолт",
+      "en": "Reset to default",
+      "uk": "Скинути до стандартного",
+      "be": "Скінуць да прадвызначанага"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_action_cards",
+    "values": {
+      "ru": "Пак карточек",
+      "en": "Card pack",
+      "uk": "Набір карток",
+      "be": "Набор картак"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_action_none",
+    "values": {
+      "ru": "Обычная (Без действия)",
+      "en": "Regular (No action)",
+      "uk": "Звичайна (без дії)",
+      "be": "Звычайная (без дзеяння)"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_action_play_sound",
+    "values": {
+      "ru": "Воспроизвести звук",
+      "en": "Play sound",
+      "uk": "Відтворити звук",
+      "be": "Прайграць гук"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_action_queue",
+    "values": {
+      "ru": "Заказ трека",
+      "en": "Order track",
+      "uk": "Замовити трек",
+      "be": "Заказаць трэк"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_action_skip",
+    "values": {
+      "ru": "Пропуск",
+      "en": "Skip track",
+      "uk": "Пропустити трек",
+      "be": "Прапусціць трэк"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_cost_label",
+    "values": {
+      "ru": "Стоимость в баллах",
+      "en": "Cost in points",
+      "uk": "Вартість у балах",
+      "be": "Кошт у балах"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_create_action",
+    "values": {
+      "ru": "Создать на Twitch",
+      "en": "Create on Twitch",
+      "uk": "Створити на Twitch",
+      "be": "Стварыць у Twitch"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_create_error",
+    "values": {
+      "ru": "Не удалось создать награду Twitch",
+      "en": "Could not create the Twitch reward",
+      "uk": "Не вдалося створити винагороду Twitch",
+      "be": "Не ўдалося стварыць узнагароду Twitch"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_created",
+    "values": {
+      "ru": "Награда создана. Теперь выберите её действие ниже.",
+      "en": "Reward created. Choose its action below.",
+      "uk": "Винагороду створено. Виберіть її дію нижче.",
+      "be": "Узнагарода створана. Выберыце яе дзеянне ніжэй."
+    }
+  },
+  {
+    "key": "track_rules_page.reward_creating",
+    "values": {
+      "ru": "Создание…",
+      "en": "Creating…",
+      "uk": "Створення…",
+      "be": "Стварэнне…"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_custom_color",
+    "values": {
+      "ru": "Выбрать свой цвет награды",
+      "en": "Choose a custom reward color",
+      "uk": "Вибрати власний колір винагороди",
+      "be": "Выберыце ўласны колер узнагароды"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_delete_confirm",
+    "values": {
+      "ru": "Награда «{title}» будет удалена с Twitch, а её привязка к действию Sharpy — очищена. Twitch может автоматически отметить необработанные покупки награды как выполненные. Это действие нельзя отменить.",
+      "en": "“{title}” will be deleted from Twitch and its Sharpy action assignment removed. Twitch may mark outstanding redemptions as fulfilled. This cannot be undone.",
+      "uk": "Винагороду «{title}» буде видалено з Twitch, а її прив’язку до дії Sharpy — очищено. Twitch може автоматично позначити необроблені покупки як виконані. Цю дію не можна скасувати.",
+      "be": "«{title}» будзе выдалена з Twitch, а яе прызначанае дзеянне Sharpy – скасавана. Twitch можа пазначыць незавершаныя актывацыі як выкананыя. Дзеянне нельга адмяніць."
+    }
+  },
+  {
+    "key": "track_rules_page.reward_delete_error",
+    "values": {
+      "ru": "Не удалось удалить награду Twitch.",
+      "en": "Could not delete the Twitch reward.",
+      "uk": "Не вдалося видалити винагороду Twitch.",
+      "be": "Не ўдалося выдаліць узнагароду Twitch."
+    }
+  },
+  {
+    "key": "track_rules_page.reward_delete_exchange",
+    "values": {
+      "ru": "Эта награда управляется настройками обмена баллов Sharpy. Отключите обмен в разделе «Баллы Sharpy».",
+      "en": "This reward is managed by the Sharpy points exchange. Disable the exchange in Sharpy points settings.",
+      "uk": "Цією винагородою керують налаштування обміну балів Sharpy. Вимкніть обмін у розділі балів Sharpy.",
+      "be": "Гэтай узнагародай кіруе абмен балаў Sharpy. Выключыце абмен у наладах балаў Sharpy."
+    }
+  },
+  {
+    "key": "track_rules_page.reward_delete_title",
+    "values": {
+      "ru": "Удалить награду Twitch?",
+      "en": "Delete Twitch reward?",
+      "uk": "Видалити винагороду Twitch?",
+      "be": "Выдаліць узнагароду Twitch?"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_deleted",
+    "values": {
+      "ru": "Награда удалена с Twitch.",
+      "en": "Reward deleted from Twitch.",
+      "uk": "Винагороду видалено з Twitch.",
+      "be": "Узнагарода выдалена з Twitch."
+    }
+  },
+  {
+    "key": "track_rules_page.reward_icon_manual_create",
+    "values": {
+      "ru": "Иконку нужно установить вручную в панели управления Twitch после создания награды.",
+      "en": "Set the icon manually in the Twitch Creator Dashboard after creating the reward.",
+      "uk": "Установіть значок вручну на панелі керування Twitch після створення винагороди.",
+      "be": "Задайце значок уручную ў панэлі аўтара Twitch пасля стварэння ўзнагароды."
+    }
+  },
+  {
+    "key": "track_rules_page.reward_icon_manual_edit",
+    "values": {
+      "ru": "Чтобы изменить иконку, откройте список наград Twitch и выберите «{title}».",
+      "en": "To change the icon, open the Twitch reward list and select “{title}”.",
+      "uk": "Щоб змінити значок, відкрийте список винагород Twitch і виберіть «{title}».",
+      "be": "Каб змяніць значок, адкрыйце спіс узнагарод Twitch і выберыце «{title}»."
+    }
+  },
+  {
+    "key": "track_rules_page.reward_name_label",
+    "values": {
+      "ru": "Название награды",
+      "en": "Reward title",
+      "uk": "Назва винагороди",
+      "be": "Назва ўзнагароды"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_open_twitch",
+    "values": {
+      "ru": "Открыть награды на Twitch",
+      "en": "Open Twitch rewards",
+      "uk": "Відкрити винагороди Twitch",
+      "be": "Адкрыць узнагароды Twitch"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_prompt_label",
+    "values": {
+      "ru": "Описание награды",
+      "en": "Reward description",
+      "uk": "Опис винагороди",
+      "be": "Апісанне ўзнагароды"
+    }
+  },
+  {
+    "key": "track_rules_page.reward_require_input",
+    "values": {
+      "ru": "Требовать ввод текста",
+      "en": "Require viewer input",
+      "uk": "Вимагати введення від глядача",
+      "be": "Патрабаваць увод ад гледача"
+    }
+  },
+  {
+    "key": "track_rules_page.select_btn",
+    "values": {
+      "ru": "Выбрать",
+      "en": "Select",
+      "uk": "Вибрати",
+      "be": "Выбраць"
+    }
+  },
+  {
+    "key": "track_rules_page.select_sound_market",
+    "values": {
+      "ru": "Выберите звук из Маркета",
+      "en": "Select sound from Market",
+      "uk": "Вибрати звук із маркетплейсу",
+      "be": "Выбраць гук з каталога"
+    }
+  },
+  {
+    "key": "track_rules_page.session_id_copied",
+    "values": {
+      "ru": "ID сессии скопирован!",
+      "en": "Session ID copied!",
+      "uk": "ID сеансу скопійовано!",
+      "be": "ID сеанса скапіраваны!"
+    }
+  },
+  {
+    "key": "track_rules_page.show_twitch_error",
+    "values": {
+      "ru": "Показать ошибку Twitch",
+      "en": "Show Twitch Error",
+      "uk": "Показати помилку Twitch",
+      "be": "Паказаць памылку Twitch"
+    }
+  },
+  {
+    "key": "track_rules_page.show_vars",
+    "values": {
+      "ru": "Показать переменные шаблона",
+      "en": "Show Template Variables",
+      "uk": "Показати змінні шаблону",
+      "be": "Паказаць зменныя шаблона"
+    }
+  },
+  {
+    "key": "track_rules_page.simulate_companion",
+    "values": {
+      "ru": "Симулировать компаньона",
+      "en": "Simulate Affiliate",
+      "uk": "Імітувати статус компаньйона",
+      "be": "Імітаваць статус Affiliate"
+    }
+  },
+  {
+    "key": "track_rules_page.simulate_placeholder_reward_id",
+    "values": {
+      "ru": "ID_НАГРАДЫ",
+      "en": "REWARD_ID",
+      "uk": "REWARD_ID",
+      "be": "REWARD_ID"
+    }
+  },
+  {
+    "key": "track_rules_page.simulate_placeholder_session_id",
+    "values": {
+      "ru": "ID_СЕССИИ",
+      "en": "SESSION_ID",
+      "uk": "SESSION_ID",
+      "be": "SESSION_ID"
+    }
+  },
+  {
+    "key": "track_rules_page.simulate_placeholder_user_id",
+    "values": {
+      "ru": "ID_ПОЛЬЗОВАТЕЛЯ",
+      "en": "USER_ID",
+      "uk": "USER_ID",
+      "be": "USER_ID"
+    }
+  },
+  {
+    "key": "track_rules_page.simulate_placeholder_viewer_name",
+    "values": {
+      "ru": "ИМЯ_ЗРИТЕЛЯ",
+      "en": "VIEWER_NAME",
+      "uk": "VIEWER_NAME",
+      "be": "VIEWER_NAME"
+    }
+  },
+  {
+    "key": "track_rules_page.simulate_redemption",
+    "values": {
+      "ru": "Симулировать выкуп за баллы: ",
+      "en": "Simulate points redemption: ",
+      "uk": "Імітувати активацію за бали: ",
+      "be": "Імітаваць актывацыю за балы: "
+    }
+  },
+  {
+    "key": "track_rules_page.sound_label",
+    "values": {
+      "ru": "Звук:",
+      "en": "Sound:",
+      "uk": "Звук:",
+      "be": "Гук:"
+    }
+  },
+  {
+    "key": "track_rules_page.sound_not_selected",
+    "values": {
+      "ru": "Не выбран",
+      "en": "Not selected",
+      "uk": "Не вибрано",
+      "be": "Не выбраны"
+    }
+  },
+  {
+    "key": "track_rules_page.subscribing",
+    "values": {
+      "ru": "Подписка...",
+      "en": "Subscribing...",
+      "uk": "Підписування…",
+      "be": "Падпіска..."
+    }
+  },
+  {
+    "key": "track_rules_page.sync_rewards",
+    "values": {
+      "ru": "Синхронизировать награды",
+      "en": "Sync Rewards",
+      "uk": "Синхронізувати винагороди",
+      "be": "Сінхранізаваць узнагароды"
+    }
+  },
+  {
+    "key": "track_rules_page.syncing",
+    "values": {
+      "ru": "Синхронизация...",
+      "en": "Syncing...",
+      "uk": "Синхронізація…",
+      "be": "Сінхранізацыя..."
+    }
+  },
+  {
+    "key": "track_rules_page.terminal_commands",
+    "values": {
+      "ru": "Команды для терминала (Twitch CLI):",
+      "en": "Terminal Commands (Twitch CLI):",
+      "uk": "Команди термінала (Twitch CLI):",
+      "be": "Каманды тэрмінала (Twitch CLI):"
+    }
+  },
+  {
+    "key": "track_rules_page.test",
+    "values": {
+      "ru": "Тестовое событие отправлено",
+      "en": "Test event sent",
+      "uk": "Тестову подію надіслано",
+      "be": "Тэставая падзея адпраўлена"
+    }
+  },
+  {
+    "key": "track_rules_page.test_btn",
+    "values": {
+      "ru": "Тест",
+      "en": "Test",
+      "uk": "Тест",
+      "be": "Тэст"
+    }
+  },
+  {
+    "key": "track_rules_page.twitch_channel_points",
+    "values": {
+      "ru": "Баллы канала и Награды Twitch",
+      "en": "Channel Points & Twitch Rewards",
+      "uk": "Бали каналу та винагороди Twitch",
+      "be": "Балы канала і ўзнагароды Twitch"
+    }
+  },
+  {
+    "key": "track_rules_page.twitch_commands",
+    "values": {
+      "ru": "Чат-команды Twitch",
+      "en": "Twitch Chat Commands",
+      "uk": "Команди чату Twitch",
+      "be": "Каманды чата Twitch"
+    }
+  },
+  {
+    "key": "track_rules_page.twitch_commands_desc",
+    "values": {
+      "ru": "Настройте команды для интерактивного управления музыкой прямо из чата. Префикс (символ в начале команды) определяется глобально. Если поле команды оставить пустым – управление этим действием из чата будет полностью отключено.",
+      "en": "Configure commands for interactive music control directly from chat. The prefix (the symbol at the start of the command) is defined globally. If you leave a command field empty – controlling this action from chat will be completely disabled.",
+      "uk": "Налаштуйте команди для інтерактивного керування музикою безпосередньо з чату. Префікс (символ на початку команди) задається глобально. Якщо залишити поле команди порожнім, керування цією дією з чату буде повністю вимкнено.",
+      "be": "Наладзьце каманды для інтэрактыўнага кіравання музыкай непасрэдна з чата. Прэфікс (сімвал у пачатку каманды) задаецца глабальна. Калі пакінуць поле каманды пустым, кіраванне гэтым дзеяннем з чата будзе цалкам выключана."
+    }
+  },
+  {
+    "key": "track_rules_page.twitch_rewards_loaded",
+    "values": {
+      "ru": "Успешно загружено {{count}} наград с Twitch!",
+      "en": "Successfully loaded {{count}} rewards from Twitch!",
+      "uk": "Успішно завантажено винагород із Twitch: {{count}}!",
+      "be": "Паспяхова загружана {{count}} узнагарод з Twitch!"
+    }
+  },
+  {
+    "key": "track_rules_page.twitch_rewards_not_found",
+    "values": {
+      "ru": "Наград, созданных через Sharpy, пока нет. Создайте новую награду на этой странице.",
+      "en": "There are no rewards created through Sharpy yet. Create a new reward on this page.",
+      "uk": "Винагород, створених через Sharpy, поки немає. Створіть нову винагороду на цій сторінці.",
+      "be": "Узнагарод, створаных праз Sharpy, яшчэ няма. Стварыце новую ўзнагароду на гэтай старонцы."
+    }
+  },
+  {
+    "key": "track_rules_page.twitch_rewards_sync_error",
+    "values": {
+      "ru": "Ошибка синхронизации",
+      "en": "Synchronization error",
+      "uk": "Помилка синхронізації",
+      "be": "Памылка сінхранізацыі"
+    }
+  },
+  {
+    "key": "track_rules_page.twitch_rewards_synced",
+    "values": {
+      "ru": "Синхронизировано {{count}} наград с Twitch CLI!",
+      "en": "Synced {{count}} rewards with Twitch CLI!",
+      "uk": "Синхронізовано винагород із Twitch CLI: {{count}}!",
+      "be": "Сінхранізавана {{count}} узнагарод з Twitch CLI!"
+    }
+  },
+  {
+    "key": "track_rules_page.var_artist",
+    "values": {
+      "ru": "Исполнитель",
+      "en": "Artist",
+      "uk": "Виконавець",
+      "be": "Выканаўца"
+    }
+  },
+  {
+    "key": "track_rules_page.var_duration",
+    "values": {
+      "ru": "Длительность",
+      "en": "Duration",
+      "uk": "Тривалість",
+      "be": "Працягласць"
+    }
+  },
+  {
+    "key": "track_rules_page.var_end_time",
+    "values": {
+      "ru": "Конец",
+      "en": "End",
+      "uk": "Кінець",
+      "be": "Канец"
+    }
+  },
+  {
+    "key": "track_rules_page.var_link",
+    "values": {
+      "ru": "Ссылка",
+      "en": "Link",
+      "uk": "Посилання",
+      "be": "Спасылка"
+    }
+  },
+  {
+    "key": "track_rules_page.var_platform",
+    "values": {
+      "ru": "Платформа",
+      "en": "Platform",
+      "uk": "Платформа",
+      "be": "Платформа"
+    }
+  },
+  {
+    "key": "track_rules_page.var_request_time",
+    "values": {
+      "ru": "Заказано в",
+      "en": "Requested At",
+      "uk": "Час замовлення",
+      "be": "Час заказу"
+    }
+  },
+  {
+    "key": "track_rules_page.var_requester",
+    "values": {
+      "ru": "Кто заказал",
+      "en": "Requester",
+      "uk": "Замовник",
+      "be": "Заказчык"
+    }
+  },
+  {
+    "key": "track_rules_page.var_start_time",
+    "values": {
+      "ru": "Старт",
+      "en": "Start",
+      "uk": "Початок",
+      "be": "Пачатак"
+    }
+  },
+  {
+    "key": "track_rules_page.var_time_left",
+    "values": {
+      "ru": "Осталось",
+      "en": "Time Left",
+      "uk": "Залишок часу",
+      "be": "Засталося часу"
+    }
+  },
+  {
+    "key": "track_rules_page.var_track_name",
+    "values": {
+      "ru": "Название",
+      "en": "Track Name",
+      "uk": "Назва треку",
+      "be": "Назва трэка"
+    }
+  },
+  {
+    "key": "track_rules_page.volume_label",
+    "values": {
+      "ru": "Громкость:",
+      "en": "Volume:",
+      "uk": "Гучність:",
+      "be": "Гучнасць:"
+    }
+  },
+  {
+    "key": "track_rules_page.whitelist_only",
+    "values": {
+      "ru": "Белый список",
+      "en": "Whitelist",
+      "uk": "Білий список",
+      "be": "Белы спіс"
+    }
+  },
+  {
+    "key": "track_rules_page.who_can_request",
+    "values": {
+      "ru": "Кто может заказывать музыку",
+      "en": "Who can request music",
+      "uk": "Хто може замовляти музику",
+      "be": "Хто можа заказваць музыку"
+    }
+  },
+  {
+    "key": "track_rules_page.who_can_request_desc",
+    "values": {
+      "ru": "Ограничьте уровень доступа к заказу треков.",
+      "en": "Restrict access level to requesting tracks.",
+      "uk": "Обмежте рівень доступу до замовлення треків.",
+      "be": "Абмяжуйце ўзровень доступу да заказаў трэкаў."
+    }
+  },
+  {
+    "key": "track.block_author",
+    "values": {
+      "ru": "Запретить автора \"{name}\"",
+      "en": "Block author \"{name}\"",
+      "uk": "Заблокувати виконавця «{name}»",
+      "be": "Заблакіраваць выканаўцу «{name}»"
+    }
+  },
+  {
+    "key": "track.search_authors_example",
+    "values": {
+      "ru": "Например: Rick Astley",
+      "en": "E.g.: Rick Astley",
+      "uk": "Напр.: Rick Astley",
+      "be": "Напрыклад: Rick Astley"
+    }
+  },
+  {
+    "key": "track.search_authors_placeholder",
+    "values": {
+      "ru": "Поиск автора",
+      "en": "Search artist",
+      "uk": "Пошук виконавця",
+      "be": "Пошук выканаўцы"
+    }
+  },
+  {
+    "key": "track.searching_authors",
+    "values": {
+      "ru": "Поиск авторов...",
+      "en": "Searching authors...",
+      "uk": "Пошук виконавців…",
+      "be": "Пошук аўтараў..."
+    }
+  },
+  {
+    "key": "tracks.blacklisted_authors.remove",
+    "values": {
+      "ru": "Удалить из запрещенных",
+      "en": "Remove from blacklist",
+      "uk": "Видалити з чорного списку",
+      "be": "Выдаліць з чорнага спіса"
+    }
+  }
+]

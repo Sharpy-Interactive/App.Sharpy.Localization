@@ -1,0 +1,4565 @@
+[
+  {
+    "key": "context_menu.about_requester",
+    "values": {
+      "ru": "О заказчике",
+      "en": "About requester",
+      "uk": "Про замовника",
+      "be": "Пра заказчыка"
+    }
+  },
+  {
+    "key": "context_menu.copy_cover",
+    "values": {
+      "ru": "Скопировать обложку",
+      "en": "Copy Cover",
+      "uk": "Копіювати обкладинку",
+      "be": "Скапіраваць вокладку"
+    }
+  },
+  {
+    "key": "context_menu.copy_cover_error",
+    "values": {
+      "ru": "Ошибка копирования обложки",
+      "en": "Error copying cover",
+      "uk": "Помилка копіювання обкладинки",
+      "be": "Памылка капіравання вокладкі"
+    }
+  },
+  {
+    "key": "context_menu.copy_frame_error",
+    "values": {
+      "ru": "Ошибка копирования кадра",
+      "en": "Error copying frame",
+      "uk": "Помилка копіювання кадру",
+      "be": "Памылка капіравання кадра"
+    }
+  },
+  {
+    "key": "context_menu.copy_video_frame",
+    "values": {
+      "ru": "Скопировать кадр",
+      "en": "Copy Frame",
+      "uk": "Копіювати кадр",
+      "be": "Скапіраваць кадр"
+    }
+  },
+  {
+    "key": "context_menu.cover_copied",
+    "values": {
+      "ru": "Обложка скопирована в буфер обмена",
+      "en": "Cover copied to clipboard",
+      "uk": "Обкладинку скопійовано до буфера обміну",
+      "be": "Вокладка скапіравана ў буфер абмену"
+    }
+  },
+  {
+    "key": "context_menu.cover_image",
+    "values": {
+      "ru": "Обложка трека",
+      "en": "Track Artwork",
+      "uk": "Обкладинка треку",
+      "be": "Вокладка трэка"
+    }
+  },
+  {
+    "key": "context_menu.cover_url_copied",
+    "values": {
+      "ru": "Ссылка на обложку скопирована",
+      "en": "Cover URL copied to clipboard",
+      "uk": "URL обкладинки скопійовано до буфера обміну",
+      "be": "URL вокладкі скапіраваны ў буфер абмену"
+    }
+  },
+  {
+    "key": "context_menu.fit_contain_applied",
+    "values": {
+      "ru": "Режим заполнения: Вписать",
+      "en": "Fill mode: Fit",
+      "uk": "Режим заповнення: вмістити",
+      "be": "Рэжым запаўнення: упісаць"
+    }
+  },
+  {
+    "key": "context_menu.fit_cover_applied",
+    "values": {
+      "ru": "Режим заполнения: Обрезать",
+      "en": "Fill mode: Crop",
+      "uk": "Режим заповнення: обрізати",
+      "be": "Рэжым запаўнення: абрэзаць"
+    }
+  },
+  {
+    "key": "context_menu.fit_fill_applied",
+    "values": {
+      "ru": "Режим заполнения: Растянуть",
+      "en": "Fill mode: Stretch",
+      "uk": "Режим заповнення: розтягнути",
+      "be": "Рэжым запаўнення: расцягнуць"
+    }
+  },
+  {
+    "key": "context_menu.frame_copied",
+    "values": {
+      "ru": "Кадр видео скопирован в буфер обмена",
+      "en": "Video frame copied to clipboard",
+      "uk": "Кадр відео скопійовано до буфера обміну",
+      "be": "Кадр відэа скапіраваны ў буфер абмену"
+    }
+  },
+  {
+    "key": "context_menu.frame_saved",
+    "values": {
+      "ru": "Кадр видео сохранен",
+      "en": "Video frame saved as image",
+      "uk": "Кадр відео збережено як зображення",
+      "be": "Кадр відэа захаваны як выява"
+    }
+  },
+  {
+    "key": "context_menu.in_favorites",
+    "values": {
+      "ru": "В понравившихся",
+      "en": "In liked tracks",
+      "uk": "В уподобаних треках",
+      "be": "У спісе трэкаў, якія спадабаліся"
+    }
+  },
+  {
+    "key": "context_menu.loop_disabled",
+    "values": {
+      "ru": "Повтор трека выключен",
+      "en": "Repeat track disabled",
+      "uk": "Повтор треку вимкнено",
+      "be": "Паўтор трэка выключаны"
+    }
+  },
+  {
+    "key": "context_menu.loop_enabled",
+    "values": {
+      "ru": "Повтор текущего трека включен",
+      "en": "Repeat current track enabled",
+      "uk": "Повтор поточного треку ввімкнено",
+      "be": "Паўтор бягучага трэка ўключаны"
+    }
+  },
+  {
+    "key": "context_menu.loop_track",
+    "values": {
+      "ru": "Повтор трека",
+      "en": "Loop Track",
+      "uk": "Зациклити трек",
+      "be": "Паўтараць трэк"
+    }
+  },
+  {
+    "key": "context_menu.move_to_queue_end",
+    "values": {
+      "ru": "Переместить в конец",
+      "en": "Move to end",
+      "uk": "Перемістити в кінець",
+      "be": "Перамясціць у канец"
+    }
+  },
+  {
+    "key": "context_menu.open_cover_full",
+    "values": {
+      "ru": "Открыть в полном размере",
+      "en": "Open in Full Size",
+      "uk": "Відкрити в повному розмірі",
+      "be": "Адкрыць у поўным памеры"
+    }
+  },
+  {
+    "key": "context_menu.play_next",
+    "values": {
+      "ru": "Играть следующим: {title}",
+      "en": "Play next: {title}",
+      "uk": "Відтворити наступним: {title}",
+      "be": "Прайграць наступным: {title}"
+    }
+  },
+  {
+    "key": "context_menu.playback_speed",
+    "values": {
+      "ru": "Скорость воспроизведения",
+      "en": "Playback Speed",
+      "uk": "Швидкість відтворення",
+      "be": "Хуткасць прайгравання"
+    }
+  },
+  {
+    "key": "context_menu.save_cover",
+    "values": {
+      "ru": "Сохранить обложку",
+      "en": "Save Cover",
+      "uk": "Зберегти обкладинку",
+      "be": "Захаваць вокладку"
+    }
+  },
+  {
+    "key": "context_menu.save_video_frame",
+    "values": {
+      "ru": "Сохранить кадр",
+      "en": "Save Frame",
+      "uk": "Зберегти кадр",
+      "be": "Захаваць кадр"
+    }
+  },
+  {
+    "key": "context_menu.share",
+    "values": {
+      "ru": "Поделиться",
+      "en": "Share",
+      "uk": "Поділитися",
+      "be": "Падзяліцца"
+    }
+  },
+  {
+    "key": "context_menu.share_via",
+    "values": {
+      "ru": "Отправить через…",
+      "en": "Share via…",
+      "uk": "Поділитися через…",
+      "be": "Падзяліцца праз…"
+    }
+  },
+  {
+    "key": "context_menu.speed_changed",
+    "values": {
+      "ru": "Скорость",
+      "en": "Speed",
+      "uk": "Швидкість",
+      "be": "Хуткасць"
+    }
+  },
+  {
+    "key": "context_menu.speed_normal",
+    "values": {
+      "ru": "Обычная",
+      "en": "Normal",
+      "uk": "Звичайна",
+      "be": "Звычайная"
+    }
+  },
+  {
+    "key": "context_menu.stats_for_nerds",
+    "values": {
+      "ru": "Статистика для нердов",
+      "en": "Stats for nerds",
+      "uk": "Статистика для знавців",
+      "be": "Статыстыка для знаўцаў"
+    }
+  },
+  {
+    "key": "context_menu.video_frame",
+    "values": {
+      "ru": "Кадр видео",
+      "en": "Video Frame",
+      "uk": "Кадр відео",
+      "be": "Кадр відэа"
+    }
+  },
+  {
+    "key": "context_menu.video_frame_unavailable",
+    "values": {
+      "ru": "Кадр видео недоступен",
+      "en": "Video frame unavailable",
+      "uk": "Кадр відео недоступний",
+      "be": "Кадр відэа недаступны"
+    }
+  },
+  {
+    "key": "context_menu.video.flip_frame",
+    "values": {
+      "ru": "Отразить по горизонтали",
+      "en": "Flip horizontally",
+      "uk": "Віддзеркалити горизонтально",
+      "be": "Адлюстраваць па гарызанталі"
+    }
+  },
+  {
+    "key": "context_menu.video.flipped",
+    "values": {
+      "ru": "Отражено по горизонтали",
+      "en": "Flipped horizontally",
+      "uk": "Віддзеркалено горизонтально",
+      "be": "Адлюстравана па гарызанталі"
+    }
+  },
+  {
+    "key": "context_menu.video.frame_rotated",
+    "values": {
+      "ru": "Поворот кадра: {deg}°",
+      "en": "Frame rotation: {deg}°",
+      "uk": "Поворот кадру: {deg}°",
+      "be": "Паварот кадра: {deg}°"
+    }
+  },
+  {
+    "key": "context_menu.video.quality",
+    "values": {
+      "ru": "Качество видео",
+      "en": "Video quality",
+      "uk": "Якість відео",
+      "be": "Якасць відэа"
+    }
+  },
+  {
+    "key": "context_menu.video.quality_applied",
+    "values": {
+      "ru": "Качество видео: {quality}",
+      "en": "Video quality: {quality}",
+      "uk": "Якість відео: {quality}",
+      "be": "Якасць відэа: {quality}"
+    }
+  },
+  {
+    "key": "context_menu.video.quality_auto",
+    "values": {
+      "ru": "Авто",
+      "en": "Auto",
+      "uk": "Авто",
+      "be": "Аўтаматычна"
+    }
+  },
+  {
+    "key": "context_menu.video.reset_transform",
+    "values": {
+      "ru": "Сбросить трансформации",
+      "en": "Reset transforms",
+      "uk": "Скинути перетворення",
+      "be": "Скінуць пераўтварэнні"
+    }
+  },
+  {
+    "key": "context_menu.video.rotate_frame",
+    "values": {
+      "ru": "Повернуть кадр (+90°)",
+      "en": "Rotate frame (+90°)",
+      "uk": "Повернути кадр (+90°)",
+      "be": "Павярнуць кадр (+90°)"
+    }
+  },
+  {
+    "key": "context_menu.video.transform_reset",
+    "values": {
+      "ru": "Трансформации кадра сброшены",
+      "en": "Frame transforms reset",
+      "uk": "Перетворення кадру скинуто",
+      "be": "Пераўтварэнні кадра скінуты"
+    }
+  },
+  {
+    "key": "context_menu.video.unflipped",
+    "values": {
+      "ru": "Обычное отображение",
+      "en": "Normal orientation",
+      "uk": "Звичайна орієнтація",
+      "be": "Звычайная арыентацыя"
+    }
+  },
+  {
+    "key": "cover_modal.download",
+    "values": {
+      "ru": "Скачать",
+      "en": "Download",
+      "uk": "Завантажити",
+      "be": "Спампаваць"
+    }
+  },
+  {
+    "key": "cover_modal.zoom_in",
+    "values": {
+      "ru": "Увеличить",
+      "en": "Zoom in",
+      "uk": "Збільшити",
+      "be": "Павялічыць"
+    }
+  },
+  {
+    "key": "cover_modal.zoom_out",
+    "values": {
+      "ru": "Уменьшить",
+      "en": "Zoom out",
+      "uk": "Зменшити",
+      "be": "Паменшыць"
+    }
+  },
+  {
+    "key": "fields.crossfade_sec",
+    "values": {
+      "ru": "Секунды",
+      "en": "Seconds",
+      "uk": "Секунди",
+      "be": "Секунды"
+    }
+  },
+  {
+    "key": "fields.crossfade_sec_placeholder",
+    "values": {
+      "ru": "Например: 0.5",
+      "en": "E.g.: 0.5",
+      "uk": "Напр.: 0.5",
+      "be": "Напрыклад: 0.5"
+    }
+  },
+  {
+    "key": "fields.speed",
+    "values": {
+      "ru": "Скорость",
+      "en": "Speed",
+      "uk": "Швидкість",
+      "be": "Хуткасць"
+    }
+  },
+  {
+    "key": "fullscreen_player.add_to_fav",
+    "values": {
+      "ru": "Добавить в понравившиеся",
+      "en": "Add to liked tracks",
+      "uk": "Додати до вподобаних треків",
+      "be": "Дадаць у спіс трэкаў, якія спадабаліся"
+    }
+  },
+  {
+    "key": "fullscreen_player.add_to_playlist",
+    "values": {
+      "ru": "Добавить в плейлист",
+      "en": "Add to playlist",
+      "uk": "Додати до списку відтворення",
+      "be": "Дадаць у плэйліст"
+    }
+  },
+  {
+    "key": "fullscreen_player.back_to_queue",
+    "values": {
+      "ru": "Вернуться к очереди (ESC)",
+      "en": "Back to queue (ESC)",
+      "uk": "Назад до черги (ESC)",
+      "be": "Назад да чаргі (ESC)"
+    }
+  },
+  {
+    "key": "fullscreen_player.block_track_confirm",
+    "values": {
+      "ru": "Добавить трек «{title}» в чёрный список? Укажите причину блокировки:",
+      "en": "Add “{title}” to the blacklist? Enter a block reason:",
+      "uk": "Додати «{title}» до чорного списку? Введіть причину блокування:",
+      "be": "Дадаць «{title}» у чорны спіс? Увядзіце прычыну блакіроўкі:"
+    }
+  },
+  {
+    "key": "fullscreen_player.block_track_title",
+    "values": {
+      "ru": "Заблокировать трек?",
+      "en": "Block track?",
+      "uk": "Заблокувати трек?",
+      "be": "Заблакіраваць трэк?"
+    }
+  },
+  {
+    "key": "fullscreen_player.browser_fullscreen",
+    "values": {
+      "ru": "Во весь экран",
+      "en": "Full screen",
+      "uk": "Повноекранний режим",
+      "be": "Поўны экран"
+    }
+  },
+  {
+    "key": "fullscreen_player.cast",
+    "values": {
+      "ru": "Транслировать на устройство",
+      "en": "Cast to a device",
+      "uk": "Транслювати на пристрій",
+      "be": "Трансляваць на прыладу"
+    }
+  },
+  {
+    "key": "fullscreen_player.chip_download",
+    "values": {
+      "ru": "Скачать",
+      "en": "Download",
+      "uk": "Завантажити",
+      "be": "Спампаваць"
+    }
+  },
+  {
+    "key": "fullscreen_player.chip_favorite",
+    "values": {
+      "ru": "В понравившиеся",
+      "en": "Like",
+      "uk": "Уподобати",
+      "be": "Падабаецца"
+    }
+  },
+  {
+    "key": "fullscreen_player.chip_more",
+    "values": {
+      "ru": "Ещё",
+      "en": "More",
+      "uk": "Більше",
+      "be": "Яшчэ"
+    }
+  },
+  {
+    "key": "fullscreen_player.chip_share",
+    "values": {
+      "ru": "Поделиться",
+      "en": "Share",
+      "uk": "Поділитися",
+      "be": "Падзяліцца"
+    }
+  },
+  {
+    "key": "fullscreen_player.exit_browser_fullscreen",
+    "values": {
+      "ru": "Выйти из полноэкранного режима",
+      "en": "Exit full screen",
+      "uk": "Вийти з повноекранного режиму",
+      "be": "Выйсці з поўнаэкраннага рэжыму"
+    }
+  },
+  {
+    "key": "fullscreen_player.fast_forward10",
+    "values": {
+      "ru": "Перемотать на 10 сек вперед",
+      "en": "Fast forward 10 seconds",
+      "uk": "Уперед на 10 секунд",
+      "be": "Наперад на 10 секунд"
+    }
+  },
+  {
+    "key": "fullscreen_player.hide_panel",
+    "values": {
+      "ru": "Вернуться к плееру",
+      "en": "Back to the player",
+      "uk": "Назад до плеєра",
+      "be": "Назад да плэера"
+    }
+  },
+  {
+    "key": "fullscreen_player.hide_side_panel",
+    "values": {
+      "ru": "Скрыть правую панель",
+      "en": "Hide side panel",
+      "uk": "Приховати бічну панель",
+      "be": "Схаваць бакавую панэль"
+    }
+  },
+  {
+    "key": "fullscreen_player.lyrics_tooltip",
+    "values": {
+      "ru": "Показать текст песни",
+      "en": "Show song lyrics",
+      "uk": "Показати текст пісні",
+      "be": "Паказаць тэкст песні"
+    }
+  },
+  {
+    "key": "fullscreen_player.lyrics_unavailable",
+    "values": {
+      "ru": "Текст песни недоступен",
+      "en": "Song lyrics unavailable",
+      "uk": "Текст пісні недоступний",
+      "be": "Тэкст песні недаступны"
+    }
+  },
+  {
+    "key": "fullscreen_player.manager",
+    "values": {
+      "ru": "Управляющий",
+      "en": "Manager",
+      "uk": "Менеджер",
+      "be": "Кіраўнік"
+    }
+  },
+  {
+    "key": "fullscreen_player.minimize",
+    "values": {
+      "ru": "Свернуть в мини-плеер",
+      "en": "Minimize to mini-player",
+      "uk": "Згорнути до мініплеєра",
+      "be": "Згарнуць у міні-плэер"
+    }
+  },
+  {
+    "key": "fullscreen_player.mute",
+    "values": {
+      "ru": "Выключить звук",
+      "en": "Mute",
+      "uk": "Вимкнути звук",
+      "be": "Выключыць гук"
+    }
+  },
+  {
+    "key": "fullscreen_player.next_in_queue",
+    "values": {
+      "ru": "Далее ({{count}})",
+      "en": "Next in queue ({{count}})",
+      "uk": "Далі в черзі ({{count}})",
+      "be": "Наступныя ў чарзе ({{count}})"
+    }
+  },
+  {
+    "key": "fullscreen_player.next_track",
+    "values": {
+      "ru": "Перемотать вперед",
+      "en": "Fast forward",
+      "uk": "Перемотати вперед",
+      "be": "Пераматаць наперад"
+    }
+  },
+  {
+    "key": "fullscreen_player.no_track_loaded",
+    "values": {
+      "ru": "Нет активного трека",
+      "en": "No active track",
+      "uk": "Немає активного треку",
+      "be": "Няма актыўнага трэка"
+    }
+  },
+  {
+    "key": "fullscreen_player.onboarding.desktop_hint",
+    "values": {
+      "ru": "Крутите колёсико мыши на обложке для регулировки громкости",
+      "en": "Scroll mouse wheel over cover to adjust volume",
+      "uk": "Прокручуйте коліщатко миші над обкладинкою, щоб змінити гучність",
+      "be": "Пракручвайце колца мышы над вокладкай, каб рэгуляваць гучнасць"
+    }
+  },
+  {
+    "key": "fullscreen_player.onboarding.dismiss",
+    "values": {
+      "ru": "Понятно",
+      "en": "Got it",
+      "uk": "Зрозуміло",
+      "be": "Зразумела"
+    }
+  },
+  {
+    "key": "fullscreen_player.onboarding.mobile_swipe",
+    "values": {
+      "ru": "Свайп влево / вправо – переключение треков",
+      "en": "Swipe left / right to switch tracks",
+      "uk": "Проведіть ліворуч / праворуч, щоб перемкнути трек",
+      "be": "Правядзіце ўлева / управа для пераключэння трэкаў"
+    }
+  },
+  {
+    "key": "fullscreen_player.onboarding.mobile_volume",
+    "values": {
+      "ru": "Свайп вверх / вниз – громкость",
+      "en": "Swipe up / down for volume",
+      "uk": "Проведіть угору / вниз, щоб змінити гучність",
+      "be": "Правядзіце ўверх / уніз для рэгулявання гучнасці"
+    }
+  },
+  {
+    "key": "fullscreen_player.onboarding.title",
+    "values": {
+      "ru": "Управление жестами",
+      "en": "Gesture Controls",
+      "uk": "Керування жестами",
+      "be": "Кіраванне жэстамі"
+    }
+  },
+  {
+    "key": "fullscreen_player.open_queue_drawer",
+    "values": {
+      "ru": "Очередь и текст",
+      "en": "Queue and lyrics",
+      "uk": "Черга й текст пісні",
+      "be": "Чарга і тэкст песні"
+    }
+  },
+  {
+    "key": "fullscreen_player.owner",
+    "values": {
+      "ru": "Владелец",
+      "en": "Owner",
+      "uk": "Власник",
+      "be": "Уладальнік"
+    }
+  },
+  {
+    "key": "fullscreen_player.pause",
+    "values": {
+      "ru": "Пауза",
+      "en": "Pause",
+      "uk": "Пауза",
+      "be": "Паўза"
+    }
+  },
+  {
+    "key": "fullscreen_player.pip_cover_mode",
+    "values": {
+      "ru": "Показать обложку",
+      "en": "Show cover",
+      "uk": "Показати обкладинку",
+      "be": "Паказаць вокладку"
+    }
+  },
+  {
+    "key": "fullscreen_player.pip_text_mode",
+    "values": {
+      "ru": "Показать текст песни",
+      "en": "Show lyrics",
+      "uk": "Показати текст пісні",
+      "be": "Паказаць тэкст песні"
+    }
+  },
+  {
+    "key": "fullscreen_player.play",
+    "values": {
+      "ru": "Воспроизвести",
+      "en": "Play",
+      "uk": "Відтворити",
+      "be": "Прайграць"
+    }
+  },
+  {
+    "key": "fullscreen_player.playing_from",
+    "values": {
+      "ru": "Воспроизведение из",
+      "en": "Playing from",
+      "uk": "Відтворюється з",
+      "be": "Прайграецца з"
+    }
+  },
+  {
+    "key": "fullscreen_player.playlist_title",
+    "values": {
+      "ru": "Список воспроизведения",
+      "en": "Playlist",
+      "uk": "Список відтворення",
+      "be": "Плэйліст"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_added_at",
+    "values": {
+      "ru": "Заказан в {time}",
+      "en": "Ordered at {time}",
+      "uk": "Замовлено о {time}",
+      "be": "Заказана ў {time}"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_artist",
+    "values": {
+      "ru": "Об исполнителе",
+      "en": "About the artist",
+      "uk": "Про виконавця",
+      "be": "Пра выканаўцу"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_block_track",
+    "values": {
+      "ru": "Заблокировать трек",
+      "en": "Block track",
+      "uk": "Заблокувати трек",
+      "be": "Заблакаваць трэк"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_credits",
+    "values": {
+      "ru": "Авторы",
+      "en": "Credits",
+      "uk": "Автори",
+      "be": "Аўтары"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_hide_controls",
+    "values": {
+      "ru": "Скрыть управление",
+      "en": "Hide controls",
+      "uk": "Приховати керування",
+      "be": "Схаваць кіраванне"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_lyrics_expand",
+    "values": {
+      "ru": "Развернуть текст",
+      "en": "Expand lyrics",
+      "uk": "Розгорнути текст",
+      "be": "Разгарнуць тэкст"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_lyrics_search",
+    "values": {
+      "ru": "Поиск по тексту",
+      "en": "Search lyrics",
+      "uk": "Пошук по тексту",
+      "be": "Пошук па тэксце"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_open_profile",
+    "values": {
+      "ru": "Профиль заказчика",
+      "en": "Requester profile",
+      "uk": "Профіль замовника",
+      "be": "Профіль заказчыка"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_order",
+    "values": {
+      "ru": "О заказе и треке",
+      "en": "About the order and track",
+      "uk": "Про замовлення і трек",
+      "be": "Пра заказ і трэк"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_previous_track",
+    "values": {
+      "ru": "Вернуться к предыдущему треку",
+      "en": "Back to the previous track",
+      "uk": "Повернутися до попереднього треку",
+      "be": "Вярнуцца да папярэдняга трэка"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_queue_ends",
+    "values": {
+      "ru": "Очередь закончится после этого трека",
+      "en": "The queue will end after this track",
+      "uk": "Черга закінчиться після цього треку",
+      "be": "Чарга скончыцца пасля гэтага трэка"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_requester_orders",
+    "values": {
+      "ru": "Заказов за стрим: {count}",
+      "en": "Orders this stream: {count}",
+      "uk": "Замовлень за стрім: {count}",
+      "be": "Заказаў за стрым: {count}"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_resume_lyrics",
+    "values": {
+      "ru": "К текущей строке",
+      "en": "Back to current line",
+      "uk": "До поточного рядка",
+      "be": "Да бягучага радка"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_search_next",
+    "values": {
+      "ru": "Следующее совпадение",
+      "en": "Next match",
+      "uk": "Наступний збіг",
+      "be": "Наступнае супадзенне"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_search_none",
+    "values": {
+      "ru": "Не найдено",
+      "en": "No matches",
+      "uk": "Не знайдено",
+      "be": "Не знойдзена"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_search_prev",
+    "values": {
+      "ru": "Предыдущее совпадение",
+      "en": "Previous match",
+      "uk": "Попередній збіг",
+      "be": "Папярэдняе супадзенне"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_show_controls",
+    "values": {
+      "ru": "Показать управление",
+      "en": "Show controls",
+      "uk": "Показати керування",
+      "be": "Паказаць кіраванне"
+    }
+  },
+  {
+    "key": "fullscreen_player.preview_you",
+    "values": {
+      "ru": "Ты",
+      "en": "You",
+      "uk": "Ти",
+      "be": "Ты"
+    }
+  },
+  {
+    "key": "fullscreen_player.previous_track",
+    "values": {
+      "ru": "Перемотать назад",
+      "en": "Rewind",
+      "uk": "Перемотати назад",
+      "be": "Пераматаць назад"
+    }
+  },
+  {
+    "key": "fullscreen_player.queue_empty_short",
+    "values": {
+      "ru": "Дальше ничего нет",
+      "en": "Nothing up next",
+      "uk": "Далі нічого немає",
+      "be": "Далей нічога няма"
+    }
+  },
+  {
+    "key": "fullscreen_player.related_empty",
+    "values": {
+      "ru": "Других треков этого исполнителя пока нет",
+      "en": "No other tracks by this artist yet",
+      "uk": "Інших треків цього виконавця поки немає",
+      "be": "Іншых трэкаў гэтага выканаўцы пакуль няма"
+    }
+  },
+  {
+    "key": "fullscreen_player.remove_from_fav",
+    "values": {
+      "ru": "Удалить из понравившихся",
+      "en": "Remove from liked tracks",
+      "uk": "Видалити з уподобаних треків",
+      "be": "Выдаліць са спіса трэкаў, якія спадабаліся"
+    }
+  },
+  {
+    "key": "fullscreen_player.repeat_off",
+    "values": {
+      "ru": "Повтор выключен",
+      "en": "Repeat off",
+      "uk": "Повтор вимкнено",
+      "be": "Без паўтору"
+    }
+  },
+  {
+    "key": "fullscreen_player.repeat_one",
+    "values": {
+      "ru": "Повтор трека",
+      "en": "Repeat one",
+      "uk": "Повтор одного треку",
+      "be": "Паўтараць адзін"
+    }
+  },
+  {
+    "key": "fullscreen_player.requested_by_you",
+    "values": {
+      "ru": "Заказано тобой",
+      "en": "Requested by you",
+      "uk": "Замовлено вами",
+      "be": "Заказана вамі"
+    }
+  },
+  {
+    "key": "fullscreen_player.rewind10",
+    "values": {
+      "ru": "Перемотать на 10 сек назад",
+      "en": "Rewind 10 seconds",
+      "uk": "Назад на 10 секунд",
+      "be": "Назад на 10 секунд"
+    }
+  },
+  {
+    "key": "fullscreen_player.section_now_playing",
+    "values": {
+      "ru": "Сейчас играет",
+      "en": "Now playing",
+      "uk": "Зараз грає",
+      "be": "Зараз грае"
+    }
+  },
+  {
+    "key": "fullscreen_player.section_up_next",
+    "values": {
+      "ru": "Далее",
+      "en": "Up next",
+      "uk": "Далі",
+      "be": "Далей"
+    }
+  },
+  {
+    "key": "fullscreen_player.seek_back_by",
+    "values": {
+      "ru": "−{n} с",
+      "en": "−{n} s",
+      "uk": "−{n} с",
+      "be": "−{n} с"
+    }
+  },
+  {
+    "key": "fullscreen_player.seek_forward_by",
+    "values": {
+      "ru": "+{n} с",
+      "en": "+{n} s",
+      "uk": "+{n} с",
+      "be": "+{n} с"
+    }
+  },
+  {
+    "key": "fullscreen_player.sheet_tabs",
+    "values": {
+      "ru": "Далее, текст и похожие",
+      "en": "Up next, lyrics and related",
+      "uk": "Далі, текст пісні та пов’язані треки",
+      "be": "Далей, тэкст песні і падобнае"
+    }
+  },
+  {
+    "key": "fullscreen_player.show_panel",
+    "values": {
+      "ru": "Далее и текст",
+      "en": "Up next and lyrics",
+      "uk": "Далі й текст пісні",
+      "be": "Далей і тэкст песні"
+    }
+  },
+  {
+    "key": "fullscreen_player.stop_casting",
+    "values": {
+      "ru": "Остановить трансляцию",
+      "en": "Stop casting",
+      "uk": "Зупинити трансляцію",
+      "be": "Спыніць трансляцыю"
+    }
+  },
+  {
+    "key": "fullscreen_player.tab_lyrics",
+    "values": {
+      "ru": "Текст песни",
+      "en": "Lyrics",
+      "uk": "Текст пісні",
+      "be": "Тэкст песні"
+    }
+  },
+  {
+    "key": "fullscreen_player.tab_related",
+    "values": {
+      "ru": "Похожие",
+      "en": "Related",
+      "uk": "Пов’язані",
+      "be": "Падобнае"
+    }
+  },
+  {
+    "key": "fullscreen_player.tab_up_next",
+    "values": {
+      "ru": "Далее",
+      "en": "Up next",
+      "uk": "Далі",
+      "be": "Далей"
+    }
+  },
+  {
+    "key": "fullscreen_player.today_history",
+    "values": {
+      "ru": "История за сегодня ({count})",
+      "en": "Today's history ({count})",
+      "uk": "Історія за сьогодні ({count})",
+      "be": "Гісторыя за сёння ({count})"
+    }
+  },
+  {
+    "key": "fullscreen_player.track_actions",
+    "values": {
+      "ru": "Действия с треком",
+      "en": "Track actions",
+      "uk": "Дії з треком",
+      "be": "Дзеянні з трэкам"
+    }
+  },
+  {
+    "key": "fullscreen_player.unmute",
+    "values": {
+      "ru": "Включить звук",
+      "en": "Unmute",
+      "uk": "Увімкнути звук",
+      "be": "Уключыць гук"
+    }
+  },
+  {
+    "key": "fullscreen_player.up_next",
+    "values": {
+      "ru": "Далее ({count})",
+      "en": "Up next ({count})",
+      "uk": "Далі ({count})",
+      "be": "Далей ({count})"
+    }
+  },
+  {
+    "key": "fullscreen_player.user_queue",
+    "values": {
+      "ru": "Очередь {login}",
+      "en": "{login}'s Queue",
+      "uk": "Черга {login}",
+      "be": "Чарга карыстальніка {login}"
+    }
+  },
+  {
+    "key": "fullscreen_player.waiting_queue",
+    "values": {
+      "ru": "Ожидание очереди",
+      "en": "Waiting for queue",
+      "uk": "Очікування черги",
+      "be": "Чаканне чаргі"
+    }
+  },
+  {
+    "key": "lyrics_panel.bold",
+    "values": {
+      "ru": "Полужирный",
+      "en": "Bold",
+      "uk": "Жирний",
+      "be": "Тлусты"
+    }
+  },
+  {
+    "key": "lyrics_panel.font",
+    "values": {
+      "ru": "Шрифт",
+      "en": "Font",
+      "uk": "Шрифт",
+      "be": "Шрыфт"
+    }
+  },
+  {
+    "key": "lyrics_panel.font_mono",
+    "values": {
+      "ru": "Моноширинный",
+      "en": "Monospace",
+      "uk": "Моноширинний",
+      "be": "Монашырынны"
+    }
+  },
+  {
+    "key": "lyrics_panel.font_sans",
+    "values": {
+      "ru": "Основной",
+      "en": "Default",
+      "uk": "За замовчуванням",
+      "be": "Прадвызначаны"
+    }
+  },
+  {
+    "key": "lyrics_panel.font_serif",
+    "values": {
+      "ru": "С засечками",
+      "en": "Serif",
+      "uk": "Із зарубками",
+      "be": "З засечкамі"
+    }
+  },
+  {
+    "key": "lyrics_panel.italic",
+    "values": {
+      "ru": "Курсив",
+      "en": "Italic",
+      "uk": "Курсив",
+      "be": "Курсіў"
+    }
+  },
+  {
+    "key": "lyrics_panel.karaoke",
+    "values": {
+      "ru": "Караоке",
+      "en": "Karaoke",
+      "uk": "Караоке",
+      "be": "Караоке"
+    }
+  },
+  {
+    "key": "lyrics_panel.plain_text",
+    "values": {
+      "ru": "Обычный текст",
+      "en": "Lyrics",
+      "uk": "Текст пісні",
+      "be": "Тэкст песні"
+    }
+  },
+  {
+    "key": "lyrics_panel.search",
+    "values": {
+      "ru": "Найти другой текст",
+      "en": "Find different lyrics",
+      "uk": "Знайти інший текст пісні",
+      "be": "Знайсці іншы тэкст песні"
+    }
+  },
+  {
+    "key": "lyrics_panel.style",
+    "values": {
+      "ru": "Начертание",
+      "en": "Font style",
+      "uk": "Стиль шрифту",
+      "be": "Стыль шрыфту"
+    }
+  },
+  {
+    "key": "lyrics_search.empty",
+    "values": {
+      "ru": "Ничего не найдено. Попробуйте убрать название канала и год.",
+      "en": "Nothing found. Try removing the channel name and year.",
+      "uk": "Нічого не знайдено. Спробуйте прибрати назву каналу та рік.",
+      "be": "Нічога не знойдзена. Паспрабуйце прыбраць назву канала і год."
+    }
+  },
+  {
+    "key": "lyrics_search.hint",
+    "values": {
+      "ru": "Уточните исполнителя и название или выберите подходящий вариант из результатов LRCLIB.",
+      "en": "Refine the artist and title, or choose the right match from LRCLIB results.",
+      "uk": "Уточніть виконавця й назву або виберіть відповідний результат LRCLIB.",
+      "be": "Удакладніце выканаўцу і назву або выберыце правільнае супадзенне з вынікаў LRCLIB."
+    }
+  },
+  {
+    "key": "lyrics_search.query",
+    "values": {
+      "ru": "Исполнитель и название",
+      "en": "Artist and title",
+      "uk": "Виконавець і назва",
+      "be": "Выканаўца і назва"
+    }
+  },
+  {
+    "key": "lyrics_search.search",
+    "values": {
+      "ru": "Найти",
+      "en": "Search",
+      "uk": "Пошук",
+      "be": "Пошук"
+    }
+  },
+  {
+    "key": "lyrics_search.title",
+    "values": {
+      "ru": "Поиск текста песни",
+      "en": "Search for lyrics",
+      "uk": "Пошук тексту пісні",
+      "be": "Пошук тэксту песні"
+    }
+  },
+  {
+    "key": "lyrics_search.use_karaoke",
+    "values": {
+      "ru": "Использовать караоке",
+      "en": "Use karaoke",
+      "uk": "Використати караоке",
+      "be": "Выкарыстаць караоке"
+    }
+  },
+  {
+    "key": "lyrics_search.use_plain",
+    "values": {
+      "ru": "Использовать текст",
+      "en": "Use lyrics",
+      "uk": "Використати текст пісні",
+      "be": "Выкарыстаць тэкст песні"
+    }
+  },
+  {
+    "key": "now_playing_card.media_mode",
+    "values": {
+      "ru": "Песня или видео",
+      "en": "Song or video",
+      "uk": "Пісня або відео",
+      "be": "Песня або відэа"
+    }
+  },
+  {
+    "key": "now_playing_card.more_controls",
+    "values": {
+      "ru": "Ещё элементы управления",
+      "en": "More controls",
+      "uk": "Більше елементів керування",
+      "be": "Дадатковыя элементы кіравання"
+    }
+  },
+  {
+    "key": "now_playing_card.next",
+    "values": {
+      "ru": "Далее: {{title}}",
+      "en": "Next: {{title}}",
+      "uk": "Далі: {{title}}",
+      "be": "Далей: {{title}}"
+    }
+  },
+  {
+    "key": "now_playing_card.queue_left",
+    "values": {
+      "ru": "В очереди ещё {{count}} · ~{{min}} мин",
+      "en": "{{count}} more in queue · ~{{min}} min",
+      "uk": "Ще в черзі: {{count}} · ~{{min}} хв",
+      "be": "Яшчэ ў чарзе: {{count}} · ~{{min}} хв"
+    }
+  },
+  {
+    "key": "now_playing_card.show_remaining",
+    "values": {
+      "ru": "Показать оставшееся время",
+      "en": "Show remaining time",
+      "uk": "Показувати час, що залишився",
+      "be": "Паказваць час, які застаўся"
+    }
+  },
+  {
+    "key": "now_playing_card.show_total",
+    "values": {
+      "ru": "Показать общую длительность",
+      "en": "Show total duration",
+      "uk": "Показувати загальну тривалість",
+      "be": "Паказваць агульную працягласць"
+    }
+  },
+  {
+    "key": "now_playing_card.transport",
+    "values": {
+      "ru": "Управление воспроизведением",
+      "en": "Playback controls",
+      "uk": "Керування відтворенням",
+      "be": "Кіраванне прайграваннем"
+    }
+  },
+  {
+    "key": "player_eq.ab_compare",
+    "values": {
+      "ru": "Сравнение A/B",
+      "en": "A/B compare",
+      "uk": "Порівняння A/B",
+      "be": "Параўнанне A/B"
+    }
+  },
+  {
+    "key": "player_eq.analyzer",
+    "values": {
+      "ru": "Анализатор спектра",
+      "en": "Spectrum analyzer",
+      "uk": "Аналізатор спектра",
+      "be": "Аналізатар спектра"
+    }
+  },
+  {
+    "key": "player_eq.analyzer_on",
+    "values": {
+      "ru": "Показывать спектр",
+      "en": "Show spectrum",
+      "uk": "Показувати спектр",
+      "be": "Паказаць спектр"
+    }
+  },
+  {
+    "key": "player_eq.analyzer_post",
+    "values": {
+      "ru": "После EQ",
+      "en": "After EQ",
+      "uk": "Після EQ",
+      "be": "Пасля эквалайзера"
+    }
+  },
+  {
+    "key": "player_eq.analyzer_pre",
+    "values": {
+      "ru": "До EQ",
+      "en": "Before EQ",
+      "uk": "До EQ",
+      "be": "Перад эквалайзерам"
+    }
+  },
+  {
+    "key": "player_eq.analyzer_source",
+    "values": {
+      "ru": "Вход анализатора",
+      "en": "Analyzer input",
+      "uk": "Вхід аналізатора",
+      "be": "Уваход аналізатара"
+    }
+  },
+  {
+    "key": "player_eq.auto_gain",
+    "values": {
+      "ru": "Автокомпенсация громкости",
+      "en": "Auto gain compensation",
+      "uk": "Автоматична компенсація підсилення",
+      "be": "Аўтаматычная кампенсацыя ўзмацнення"
+    }
+  },
+  {
+    "key": "player_eq.balance",
+    "values": {
+      "ru": "Баланс",
+      "en": "Balance",
+      "uk": "Баланс",
+      "be": "Баланс"
+    }
+  },
+  {
+    "key": "player_eq.band_n",
+    "values": {
+      "ru": "Полоса {n}",
+      "en": "Band {n}",
+      "uk": "Смуга {n}",
+      "be": "Паласа {n}"
+    }
+  },
+  {
+    "key": "player_eq.band_on",
+    "values": {
+      "ru": "Вкл.",
+      "en": "On",
+      "uk": "Увімкнено",
+      "be": "Укл"
+    }
+  },
+  {
+    "key": "player_eq.bands",
+    "values": {
+      "ru": "Полосы",
+      "en": "Bands",
+      "uk": "Смуги",
+      "be": "Палосы"
+    }
+  },
+  {
+    "key": "player_eq.bypassed",
+    "values": {
+      "ru": "в обходе",
+      "en": "bypassed",
+      "uk": "обхід",
+      "be": "абыход"
+    }
+  },
+  {
+    "key": "player_eq.center",
+    "values": {
+      "ru": "Центр",
+      "en": "Center",
+      "uk": "Центр",
+      "be": "Цэнтр"
+    }
+  },
+  {
+    "key": "player_eq.copy_ab",
+    "values": {
+      "ru": "Скопировать в {to}",
+      "en": "Copy to {to}",
+      "uk": "Копіювати до {to}",
+      "be": "Скапіраваць у {to}"
+    }
+  },
+  {
+    "key": "player_eq.custom",
+    "values": {
+      "ru": "Свой",
+      "en": "Custom",
+      "uk": "Власний",
+      "be": "Уласны"
+    }
+  },
+  {
+    "key": "player_eq.delete_preset",
+    "values": {
+      "ru": "Удалить пресет",
+      "en": "Delete preset",
+      "uk": "Видалити шаблон",
+      "be": "Выдаліць перадналаду"
+    }
+  },
+  {
+    "key": "player_eq.export",
+    "values": {
+      "ru": "Экспорт JSON",
+      "en": "Export JSON",
+      "uk": "Експорт JSON",
+      "be": "Экспарт JSON"
+    }
+  },
+  {
+    "key": "player_eq.frequency",
+    "values": {
+      "ru": "Частота",
+      "en": "Frequency",
+      "uk": "Частота",
+      "be": "Частата"
+    }
+  },
+  {
+    "key": "player_eq.gain",
+    "values": {
+      "ru": "Усиление",
+      "en": "Gain",
+      "uk": "Підсилення",
+      "be": "Узмацненне"
+    }
+  },
+  {
+    "key": "player_eq.graph_hint",
+    "values": {
+      "ru": "Перетаскивайте точку: частота и усиление. Колесо или Alt+перетаскивание: Q. Shift: точно. Двойной клик: сброс.",
+      "en": "Drag a node: frequency and gain. Wheel or Alt+drag: Q. Shift: fine. Double-click: reset.",
+      "uk": "Перетягування вузла: частота й підсилення. Коліщатко або Alt+перетягування: Q. Shift: точне налаштування. Подвійне натискання: скидання.",
+      "be": "Перацягніце вузел: частата і ўзмацненне. Колца або Alt+перацягванне: Q. Shift: дакладна. Двайное націсканне: скід."
+    }
+  },
+  {
+    "key": "player_eq.graph_label",
+    "values": {
+      "ru": "АЧХ эквалайзера",
+      "en": "Equalizer response",
+      "uk": "Частотна характеристика еквалайзера",
+      "be": "Частотная характарыстыка эквалайзера"
+    }
+  },
+  {
+    "key": "player_eq.import",
+    "values": {
+      "ru": "Импорт JSON",
+      "en": "Import JSON",
+      "uk": "Імпорт JSON",
+      "be": "Імпарт JSON"
+    }
+  },
+  {
+    "key": "player_eq.import_failed",
+    "values": {
+      "ru": "Этот файл не является пресетом эквалайзера",
+      "en": "This file is not an equalizer preset",
+      "uk": "Цей файл не є шаблоном еквалайзера",
+      "be": "Гэты файл не з'яўляецца перадналадай эквалайзера"
+    }
+  },
+  {
+    "key": "player_eq.imported",
+    "values": {
+      "ru": "Пресет импортирован",
+      "en": "Preset imported",
+      "uk": "Шаблон імпортовано",
+      "be": "Перадналада імпартавана"
+    }
+  },
+  {
+    "key": "player_eq.limiter",
+    "values": {
+      "ru": "Лимитер (без клиппинга)",
+      "en": "Limiter (no clipping)",
+      "uk": "Лімітер (без кліпінгу)",
+      "be": "Лімітар (без кліпінгу)"
+    }
+  },
+  {
+    "key": "player_eq.mono_check",
+    "values": {
+      "ru": "Проверка в моно",
+      "en": "Mono check",
+      "uk": "Перевірка моно",
+      "be": "Праверка мона"
+    }
+  },
+  {
+    "key": "player_eq.output",
+    "values": {
+      "ru": "Выход",
+      "en": "Output",
+      "uk": "Вихід",
+      "be": "Выхад"
+    }
+  },
+  {
+    "key": "player_eq.output_gain",
+    "values": {
+      "ru": "Выходное усиление",
+      "en": "Output gain",
+      "uk": "Вихідне підсилення",
+      "be": "Выхадное ўзмацненне"
+    }
+  },
+  {
+    "key": "player_eq.peak_hold",
+    "values": {
+      "ru": "Удержание пиков",
+      "en": "Peak hold",
+      "uk": "Утримання піків",
+      "be": "Утрыманне пікаў"
+    }
+  },
+  {
+    "key": "player_eq.pre_gain",
+    "values": {
+      "ru": "Предусиление",
+      "en": "Pre-gain",
+      "uk": "Попереднє підсилення",
+      "be": "Папярэдняе ўзмацненне"
+    }
+  },
+  {
+    "key": "player_eq.preset",
+    "values": {
+      "ru": "Пресет",
+      "en": "Preset",
+      "uk": "Шаблон",
+      "be": "Перадналада"
+    }
+  },
+  {
+    "key": "player_eq.preset_name",
+    "values": {
+      "ru": "Название пресета",
+      "en": "Preset name",
+      "uk": "Назва шаблону",
+      "be": "Назва перадналады"
+    }
+  },
+  {
+    "key": "player_eq.preset_save_failed",
+    "values": {
+      "ru": "Не удалось сохранить пресет",
+      "en": "Could not save the preset",
+      "uk": "Не вдалося зберегти шаблон",
+      "be": "Не ўдалося захаваць перадналаду"
+    }
+  },
+  {
+    "key": "player_eq.preset_saved",
+    "values": {
+      "ru": "Пресет сохранён",
+      "en": "Preset saved",
+      "uk": "Шаблон збережено",
+      "be": "Перадналада захавана"
+    }
+  },
+  {
+    "key": "player_eq.presets.acoustic",
+    "values": {
+      "ru": "Акустика",
+      "en": "Acoustic",
+      "uk": "Акустика",
+      "be": "Акустыка"
+    }
+  },
+  {
+    "key": "player_eq.presets.bass_boost",
+    "values": {
+      "ru": "Усиление баса",
+      "en": "Bass boost",
+      "uk": "Підсилення басів",
+      "be": "Узмацненне баса"
+    }
+  },
+  {
+    "key": "player_eq.presets.classical",
+    "values": {
+      "ru": "Классика",
+      "en": "Classical",
+      "uk": "Класика",
+      "be": "Класіка"
+    }
+  },
+  {
+    "key": "player_eq.presets.dialogue",
+    "values": {
+      "ru": "Диалоги",
+      "en": "Dialogue",
+      "uk": "Діалоги",
+      "be": "Дыялогі"
+    }
+  },
+  {
+    "key": "player_eq.presets.electronic",
+    "values": {
+      "ru": "Электроника",
+      "en": "Electronic",
+      "uk": "Електроніка",
+      "be": "Электроніка"
+    }
+  },
+  {
+    "key": "player_eq.presets.flat",
+    "values": {
+      "ru": "Ровный (Flat)",
+      "en": "Flat",
+      "uk": "Рівний",
+      "be": "Роўная характарыстыка"
+    }
+  },
+  {
+    "key": "player_eq.presets.hip_hop",
+    "values": {
+      "ru": "Хип-хоп",
+      "en": "Hip-hop",
+      "uk": "Хіп-хоп",
+      "be": "Хіп-хоп"
+    }
+  },
+  {
+    "key": "player_eq.presets.jazz",
+    "values": {
+      "ru": "Джаз",
+      "en": "Jazz",
+      "uk": "Джаз",
+      "be": "Джаз"
+    }
+  },
+  {
+    "key": "player_eq.presets.lofi",
+    "values": {
+      "ru": "Lo-fi",
+      "en": "Lo-fi",
+      "uk": "Lo-fi",
+      "be": "Lo-fi"
+    }
+  },
+  {
+    "key": "player_eq.presets.loudness",
+    "values": {
+      "ru": "Тонкомпенсация",
+      "en": "Loudness",
+      "uk": "Тонкомпенсація",
+      "be": "Гучнасць"
+    }
+  },
+  {
+    "key": "player_eq.presets.metal",
+    "values": {
+      "ru": "Метал",
+      "en": "Metal",
+      "uk": "Метал",
+      "be": "Метал"
+    }
+  },
+  {
+    "key": "player_eq.presets.night_listening",
+    "values": {
+      "ru": "Ночное прослушивание",
+      "en": "Night listening",
+      "uk": "Нічне прослуховування",
+      "be": "Начное праслухоўванне"
+    }
+  },
+  {
+    "key": "player_eq.presets.podcast",
+    "values": {
+      "ru": "Подкаст",
+      "en": "Podcast",
+      "uk": "Подкаст",
+      "be": "Падкаст"
+    }
+  },
+  {
+    "key": "player_eq.presets.pop",
+    "values": {
+      "ru": "Поп",
+      "en": "Pop",
+      "uk": "Поп",
+      "be": "Поп"
+    }
+  },
+  {
+    "key": "player_eq.presets.rock",
+    "values": {
+      "ru": "Рок",
+      "en": "Rock",
+      "uk": "Рок",
+      "be": "Рок"
+    }
+  },
+  {
+    "key": "player_eq.presets.small_speakers",
+    "values": {
+      "ru": "Компактные колонки",
+      "en": "Small speakers",
+      "uk": "Компактні колонки",
+      "be": "Кампактныя калонкі"
+    }
+  },
+  {
+    "key": "player_eq.presets.soft_treble",
+    "values": {
+      "ru": "Мягкие высокие",
+      "en": "Soft treble",
+      "uk": "М’які високі",
+      "be": "Мяккія высокія"
+    }
+  },
+  {
+    "key": "player_eq.presets.sub_cut",
+    "values": {
+      "ru": "Срез саба",
+      "en": "Sub cut",
+      "uk": "Зріз суббасів",
+      "be": "Зрэз суббаса"
+    }
+  },
+  {
+    "key": "player_eq.presets.treble_air",
+    "values": {
+      "ru": "Воздух в верхах",
+      "en": "Treble air",
+      "uk": "Повітряні високі частоти",
+      "be": "Паветра высокіх частот"
+    }
+  },
+  {
+    "key": "player_eq.presets.vocal_presence",
+    "values": {
+      "ru": "Присутствие вокала",
+      "en": "Vocal presence",
+      "uk": "Виразність вокалу",
+      "be": "Выразнасць вакалу"
+    }
+  },
+  {
+    "key": "player_eq.q",
+    "values": {
+      "ru": "Q (ширина полосы)",
+      "en": "Q (bandwidth)",
+      "uk": "Q (ширина смуги)",
+      "be": "Q (шырыня паласы)"
+    }
+  },
+  {
+    "key": "player_eq.redo",
+    "values": {
+      "ru": "Повторить",
+      "en": "Redo",
+      "uk": "Повторити дію",
+      "be": "Паўтарыць дзеянне"
+    }
+  },
+  {
+    "key": "player_eq.reset_band",
+    "values": {
+      "ru": "Сбросить полосу",
+      "en": "Reset band",
+      "uk": "Скинути смугу",
+      "be": "Скінуць паласу"
+    }
+  },
+  {
+    "key": "player_eq.resonance",
+    "values": {
+      "ru": "Резонанс",
+      "en": "Resonance",
+      "uk": "Резонанс",
+      "be": "Рэзананс"
+    }
+  },
+  {
+    "key": "player_eq.save_preset",
+    "values": {
+      "ru": "Сохранить как пресет",
+      "en": "Save as preset",
+      "uk": "Зберегти як шаблон",
+      "be": "Захаваць як перадналаду"
+    }
+  },
+  {
+    "key": "player_eq.slope",
+    "values": {
+      "ru": "Крутизна",
+      "en": "Slope",
+      "uk": "Крутизна",
+      "be": "Крутасць спаду"
+    }
+  },
+  {
+    "key": "player_eq.slope_value",
+    "values": {
+      "ru": "{n} дБ/окт",
+      "en": "{n} dB/oct",
+      "uk": "{n} дБ/окт",
+      "be": "{n} дБ/акт"
+    }
+  },
+  {
+    "key": "player_eq.solo",
+    "values": {
+      "ru": "Соло полосы",
+      "en": "Solo band",
+      "uk": "Соло смуги",
+      "be": "Сола паласы"
+    }
+  },
+  {
+    "key": "player_eq.solo_hint",
+    "values": {
+      "ru": "Слушать только область этой полосы",
+      "en": "Listen only to this band's region",
+      "uk": "Слухати лише частотний діапазон цієї смуги",
+      "be": "Слухаць толькі дыяпазон гэтай паласы"
+    }
+  },
+  {
+    "key": "player_eq.type",
+    "values": {
+      "ru": "Тип фильтра",
+      "en": "Filter type",
+      "uk": "Тип фільтра",
+      "be": "Тып фільтра"
+    }
+  },
+  {
+    "key": "player_eq.types.bandpass",
+    "values": {
+      "ru": "Полосовой",
+      "en": "Band pass",
+      "uk": "Смуговий",
+      "be": "Паласавы"
+    }
+  },
+  {
+    "key": "player_eq.types.highcut",
+    "values": {
+      "ru": "Срез ВЧ",
+      "en": "High cut",
+      "uk": "Зріз високих частот",
+      "be": "Зрэз высокіх частот"
+    }
+  },
+  {
+    "key": "player_eq.types.highshelf",
+    "values": {
+      "ru": "ВЧ-полка",
+      "en": "High shelf",
+      "uk": "Високочастотна полиця",
+      "be": "Высокачастотная паліца"
+    }
+  },
+  {
+    "key": "player_eq.types.lowcut",
+    "values": {
+      "ru": "Срез НЧ",
+      "en": "Low cut",
+      "uk": "Зріз низьких частот",
+      "be": "Зрэз нізкіх частот"
+    }
+  },
+  {
+    "key": "player_eq.types.lowshelf",
+    "values": {
+      "ru": "НЧ-полка",
+      "en": "Low shelf",
+      "uk": "Низькочастотна полиця",
+      "be": "Нізкачастотная паліца"
+    }
+  },
+  {
+    "key": "player_eq.types.notch",
+    "values": {
+      "ru": "Режекция",
+      "en": "Notch",
+      "uk": "Режекторний",
+      "be": "Рэжэктарны"
+    }
+  },
+  {
+    "key": "player_eq.types.peak",
+    "values": {
+      "ru": "Колокол",
+      "en": "Bell",
+      "uk": "Дзвоноподібний",
+      "be": "Званочкавы"
+    }
+  },
+  {
+    "key": "player_eq.undo",
+    "values": {
+      "ru": "Отменить",
+      "en": "Undo",
+      "uk": "Скасувати дію",
+      "be": "Адмяніць дзеянне"
+    }
+  },
+  {
+    "key": "player_eq.waiting_stream",
+    "values": {
+      "ru": "Изменения применятся, как только трек заиграет через потоковый плеер.",
+      "en": "Changes apply as soon as a track plays through the stream player.",
+      "uk": "Зміни застосовуються, щойно трек відтворюється через потоковий плеєр.",
+      "be": "Змяненні ўжывуцца, як толькі трэк будзе прайгравацца праз патокавы плэер."
+    }
+  },
+  {
+    "key": "player_eq.width",
+    "values": {
+      "ru": "Ширина стерео",
+      "en": "Stereo width",
+      "uk": "Ширина стерео",
+      "be": "Шырыня стэрэа"
+    }
+  },
+  {
+    "key": "player_studio.add_band",
+    "values": {
+      "ru": "Добавить полосу",
+      "en": "Add band",
+      "uk": "Додати смугу",
+      "be": "Дадаць паласу"
+    }
+  },
+  {
+    "key": "player_studio.add_effect",
+    "values": {
+      "ru": "Добавить эффект",
+      "en": "Add effect",
+      "uk": "Додати ефект",
+      "be": "Дадаць эфект"
+    }
+  },
+  {
+    "key": "player_studio.bypassed",
+    "values": {
+      "ru": "Обход",
+      "en": "Bypassed",
+      "uk": "Обхід",
+      "be": "Абыход"
+    }
+  },
+  {
+    "key": "player_studio.chain_name",
+    "values": {
+      "ru": "Название пресета",
+      "en": "Preset name",
+      "uk": "Назва шаблону",
+      "be": "Назва перадналады"
+    }
+  },
+  {
+    "key": "player_studio.chain_preset",
+    "values": {
+      "ru": "Пресет цепочки",
+      "en": "Chain preset",
+      "uk": "Шаблон ланцюга",
+      "be": "Перадналада ланцуга"
+    }
+  },
+  {
+    "key": "player_studio.chain_save_failed",
+    "values": {
+      "ru": "Не удалось сохранить пресет",
+      "en": "Could not save the preset",
+      "uk": "Не вдалося зберегти шаблон",
+      "be": "Не ўдалося захаваць перадналаду"
+    }
+  },
+  {
+    "key": "player_studio.chain_saved",
+    "values": {
+      "ru": "Пресет сохранён",
+      "en": "Preset saved",
+      "uk": "Шаблон збережено",
+      "be": "Перадналада захавана"
+    }
+  },
+  {
+    "key": "player_studio.chains.acoustic_room",
+    "values": {
+      "ru": "Акустическая комната",
+      "en": "Acoustic room",
+      "uk": "Акустична кімната",
+      "be": "Акустычны пакой"
+    }
+  },
+  {
+    "key": "player_studio.chains.cinema_dialogue",
+    "values": {
+      "ru": "Диалоги кино",
+      "en": "Cinema dialogue",
+      "uk": "Діалоги кіно",
+      "be": "Дыялогі кіно"
+    }
+  },
+  {
+    "key": "player_studio.chains.classical_space",
+    "values": {
+      "ru": "Пространство классики",
+      "en": "Classical space",
+      "uk": "Простір класики",
+      "be": "Прастора класікі"
+    }
+  },
+  {
+    "key": "player_studio.chains.clean",
+    "values": {
+      "ru": "Чистый звук",
+      "en": "Clean",
+      "uk": "Чистий",
+      "be": "Чысты"
+    }
+  },
+  {
+    "key": "player_studio.chains.club",
+    "values": {
+      "ru": "Клуб",
+      "en": "Club",
+      "uk": "Клуб",
+      "be": "Клуб"
+    }
+  },
+  {
+    "key": "player_studio.chains.concert_hall",
+    "values": {
+      "ru": "Концертный зал",
+      "en": "Concert hall",
+      "uk": "Концертна зала",
+      "be": "Канцэртная зала"
+    }
+  },
+  {
+    "key": "player_studio.chains.dreamwave",
+    "values": {
+      "ru": "Дримвейв",
+      "en": "Dreamwave",
+      "uk": "Дрімвейв",
+      "be": "Дрымвэйв"
+    }
+  },
+  {
+    "key": "player_studio.chains.edm_festival",
+    "values": {
+      "ru": "EDM-фестиваль",
+      "en": "EDM festival",
+      "uk": "EDM-фестиваль",
+      "be": "EDM-фестываль"
+    }
+  },
+  {
+    "key": "player_studio.chains.hip_hop_low",
+    "values": {
+      "ru": "Хип-хоп: глубокий бас",
+      "en": "Hip-hop low end",
+      "uk": "Хіп-хоп: глибокий бас",
+      "be": "Хіп-хоп: глыбокі бас"
+    }
+  },
+  {
+    "key": "player_studio.chains.jazz_lounge",
+    "values": {
+      "ru": "Джаз-лаунж",
+      "en": "Jazz lounge",
+      "uk": "Джаз-лаунж",
+      "be": "Джаз-лаўнж"
+    }
+  },
+  {
+    "key": "player_studio.chains.late_night",
+    "values": {
+      "ru": "Поздняя ночь",
+      "en": "Late night",
+      "uk": "Пізня ніч",
+      "be": "Позняя ноч"
+    }
+  },
+  {
+    "key": "player_studio.chains.lofi_radio",
+    "values": {
+      "ru": "Lo-fi радио",
+      "en": "Lo-fi radio",
+      "uk": "Lo-fi радіо",
+      "be": "Радыё Lo-fi"
+    }
+  },
+  {
+    "key": "player_studio.chains.metal_punch",
+    "values": {
+      "ru": "Ударный метал",
+      "en": "Metal punch",
+      "uk": "Ударний метал",
+      "be": "Ударны метал"
+    }
+  },
+  {
+    "key": "player_studio.chains.podcast_voice",
+    "values": {
+      "ru": "Голос подкаста",
+      "en": "Podcast voice",
+      "uk": "Голос подкасту",
+      "be": "Голас для падкаста"
+    }
+  },
+  {
+    "key": "player_studio.chains.pop_polish",
+    "values": {
+      "ru": "Поп: студийный звук",
+      "en": "Pop polish",
+      "uk": "Поп: студійний звук",
+      "be": "Поп: студыйны гук"
+    }
+  },
+  {
+    "key": "player_studio.chains.speaker_focus",
+    "values": {
+      "ru": "Фокус для колонок",
+      "en": "Speaker focus",
+      "uk": "Фокус для колонок",
+      "be": "Фокус для калонак"
+    }
+  },
+  {
+    "key": "player_studio.chains.vinyl_night",
+    "values": {
+      "ru": "Винил ночью",
+      "en": "Vinyl night",
+      "uk": "Вінілова ніч",
+      "be": "Вінілавая ноч"
+    }
+  },
+  {
+    "key": "player_studio.chains.warm_master",
+    "values": {
+      "ru": "Тёплый мастер",
+      "en": "Warm master",
+      "uk": "Теплий майстер",
+      "be": "Цёплы майстарынг"
+    }
+  },
+  {
+    "key": "player_studio.chains.wide_air",
+    "values": {
+      "ru": "Широко и воздушно",
+      "en": "Wide and airy",
+      "uk": "Широкий і повітряний",
+      "be": "Шырокі і паветраны"
+    }
+  },
+  {
+    "key": "player_studio.channel_loading",
+    "values": {
+      "ru": "Загрузка пресета…",
+      "en": "Loading preset…",
+      "uk": "Завантаження пресета…",
+      "be": "Загрузка пераднастаўлення…"
+    }
+  },
+  {
+    "key": "player_studio.channel_unavailable",
+    "values": {
+      "ru": "Пресет недоступен",
+      "en": "Preset unavailable",
+      "uk": "Пресет недоступний",
+      "be": "Пераднастаўленне недаступнае"
+    }
+  },
+  {
+    "key": "player_studio.copy_name",
+    "values": {
+      "ru": "{name} (копия)",
+      "en": "{name} (copy)",
+      "uk": "{name} (копія)",
+      "be": "{name} (копія)"
+    }
+  },
+  {
+    "key": "player_studio.copy_value",
+    "values": {
+      "ru": "Скопировать значение",
+      "en": "Copy value",
+      "uk": "Копіювати значення",
+      "be": "Скапіраваць значэнне"
+    }
+  },
+  {
+    "key": "player_studio.cpu",
+    "values": {
+      "ru": "ЦП {used}/{budget}",
+      "en": "CPU {used}/{budget}",
+      "uk": "CPU {used}/{budget}",
+      "be": "CPU {used}/{budget}"
+    }
+  },
+  {
+    "key": "player_studio.cpu_hint",
+    "values": {
+      "ru": "Нагрузка активных эффектов. Сверх лимита эффекты в конце цепочки приостанавливаются.",
+      "en": "Load of the active effects. Over the budget, effects at the end of the chain are paused.",
+      "uk": "Навантаження активних ефектів. У разі перевищення ліміту ефекти в кінці ланцюга призупиняються.",
+      "be": "Нагрузка актыўных эфектаў. Пры перавышэнні ліміту эфекты ў канцы ланцуга прыпыняюцца."
+    }
+  },
+  {
+    "key": "player_studio.curve",
+    "values": {
+      "ru": "кривая",
+      "en": "curve",
+      "uk": "крива",
+      "be": "крывая"
+    }
+  },
+  {
+    "key": "player_studio.custom_chain",
+    "values": {
+      "ru": "Своя цепочка",
+      "en": "Custom chain",
+      "uk": "Власний ланцюг",
+      "be": "Уласны ланцуг"
+    }
+  },
+  {
+    "key": "player_studio.delete_chain",
+    "values": {
+      "ru": "Удалить «{name}»",
+      "en": "Delete “{name}”",
+      "uk": "Видалити «{name}»",
+      "be": "Выдаліць «{name}»"
+    }
+  },
+  {
+    "key": "player_studio.duplicate",
+    "values": {
+      "ru": "Дублировать",
+      "en": "Duplicate",
+      "uk": "Дублювати",
+      "be": "Дубліраваць"
+    }
+  },
+  {
+    "key": "player_studio.duplicate_chain",
+    "values": {
+      "ru": "Дублировать пресет",
+      "en": "Duplicate preset",
+      "uk": "Дублювати шаблон",
+      "be": "Дубліраваць перадналаду"
+    }
+  },
+  {
+    "key": "player_studio.enabled",
+    "values": {
+      "ru": "Звуковая студия включена",
+      "en": "Sound Studio on",
+      "uk": "Звукову студію ввімкнено",
+      "be": "Гукавая студыя ўключана"
+    }
+  },
+  {
+    "key": "player_studio.enabled_desc",
+    "values": {
+      "ru": "Эквалайзер, эффекты и мастер-лимитер. Работает с «Поток видео».",
+      "en": "Equalizer, effects and master limiter. Works with the stream player.",
+      "uk": "Еквалайзер, ефекти й майстер-лімітер. Працює з потоковим плеєром.",
+      "be": "Эквалайзер, эфекты і галоўны лімітар. Працуе з патокавым плэерам."
+    }
+  },
+  {
+    "key": "player_studio.eq_summary",
+    "values": {
+      "ru": "{n} полос · {mode}",
+      "en": "{n} bands · {mode}",
+      "uk": "Смуг: {n} · {mode}",
+      "be": "Палосы: {n} · {mode}"
+    }
+  },
+  {
+    "key": "player_studio.exit_fullscreen",
+    "values": {
+      "ru": "Свернуть",
+      "en": "Exit full screen",
+      "uk": "Вийти з повноекранного режиму",
+      "be": "Выйсці з поўнаэкраннага рэжыму"
+    }
+  },
+  {
+    "key": "player_studio.export",
+    "values": {
+      "ru": "Экспорт цепочки (JSON)",
+      "en": "Export chain (JSON)",
+      "uk": "Експорт ланцюга (JSON)",
+      "be": "Экспарт ланцуга (JSON)"
+    }
+  },
+  {
+    "key": "player_studio.fullscreen",
+    "values": {
+      "ru": "Развернуть на весь экран",
+      "en": "Expand to full screen",
+      "uk": "Розгорнути на весь екран",
+      "be": "Разгарнуць на поўны экран"
+    }
+  },
+  {
+    "key": "player_studio.gain_reduction",
+    "values": {
+      "ru": "Изменение усиления, дБ",
+      "en": "Gain change, dB",
+      "uk": "Зміна підсилення, дБ",
+      "be": "Змена ўзмацнення, дБ"
+    }
+  },
+  {
+    "key": "player_studio.gr_short",
+    "values": {
+      "ru": "GR",
+      "en": "GR",
+      "uk": "GR",
+      "be": "GR"
+    }
+  },
+  {
+    "key": "player_studio.history",
+    "values": {
+      "ru": "История изменений",
+      "en": "History",
+      "uk": "Історія",
+      "be": "Гісторыя"
+    }
+  },
+  {
+    "key": "player_studio.import",
+    "values": {
+      "ru": "Импорт цепочки (JSON)",
+      "en": "Import chain (JSON)",
+      "uk": "Імпорт ланцюга (JSON)",
+      "be": "Імпарт ланцуга (JSON)"
+    }
+  },
+  {
+    "key": "player_studio.import_failed",
+    "values": {
+      "ru": "Это не пресет студии или эквалайзера",
+      "en": "This file is not a studio or equalizer preset",
+      "uk": "Цей файл не є шаблоном студії або еквалайзера",
+      "be": "Гэты файл не з'яўляецца перадналадай студыі або эквалайзера"
+    }
+  },
+  {
+    "key": "player_studio.imported",
+    "values": {
+      "ru": "Цепочка импортирована",
+      "en": "Chain imported",
+      "uk": "Ланцюг імпортовано",
+      "be": "Ланцуг імпартаваны"
+    }
+  },
+  {
+    "key": "player_studio.keys.alt_wheel",
+    "values": {
+      "ru": "Добротность Q на графике",
+      "en": "Q on the graph",
+      "uk": "Q на графіку",
+      "be": "Q на графіку"
+    }
+  },
+  {
+    "key": "player_studio.keys.alt_wheel_gesture",
+    "values": {
+      "ru": "Колесо / Alt + перетаскивание",
+      "en": "Wheel / Alt + drag",
+      "uk": "Коліщатко / Alt + перетягування",
+      "be": "Колца / Alt + перацягванне"
+    }
+  },
+  {
+    "key": "player_studio.keys.bypass",
+    "values": {
+      "ru": "Обход выбранного модуля",
+      "en": "Bypass the selected module",
+      "uk": "Обійти вибраний модуль",
+      "be": "Абыход выбранага модуля"
+    }
+  },
+  {
+    "key": "player_studio.keys.bypass_band",
+    "values": {
+      "ru": "Обход полосы (на точке графика)",
+      "en": "Bypass band (on a graph node)",
+      "uk": "Обхід смуги (на вузлі графіка)",
+      "be": "Абыход паласы (на вузле графіка)"
+    }
+  },
+  {
+    "key": "player_studio.keys.double_click",
+    "values": {
+      "ru": "Сбросить значение",
+      "en": "Reset a value",
+      "uk": "Скинути значення",
+      "be": "Скінуць значэнне"
+    }
+  },
+  {
+    "key": "player_studio.keys.double_click_gesture",
+    "values": {
+      "ru": "Двойной щелчок",
+      "en": "Double-click",
+      "uk": "Подвійне натискання",
+      "be": "Двайное націсканне"
+    }
+  },
+  {
+    "key": "player_studio.keys.exit_fullscreen",
+    "values": {
+      "ru": "Свернуть полноэкранный режим",
+      "en": "Collapse full screen",
+      "uk": "Згорнути повноекранний режим",
+      "be": "Выйсці з поўнаэкраннага рэжыму"
+    }
+  },
+  {
+    "key": "player_studio.keys.move_slot",
+    "values": {
+      "ru": "Переместить модуль (Alt+↑/↓)",
+      "en": "Move module (Alt+↑/↓)",
+      "uk": "Перемістити модуль (Alt+↑/↓)",
+      "be": "Перамясціць модуль (Alt+↑/↓)"
+    }
+  },
+  {
+    "key": "player_studio.keys.nudge_freq",
+    "values": {
+      "ru": "Сдвинуть частоту полосы (←/→)",
+      "en": "Nudge band frequency (←/→)",
+      "uk": "Змінити частоту смуги (←/→)",
+      "be": "Змяніць частату паласы (←/→)"
+    }
+  },
+  {
+    "key": "player_studio.keys.nudge_gain",
+    "values": {
+      "ru": "Изменить усиление полосы (↑/↓)",
+      "en": "Nudge band gain (↑/↓)",
+      "uk": "Змінити підсилення смуги (↑/↓)",
+      "be": "Змяніць узмацненне паласы (↑/↓)"
+    }
+  },
+  {
+    "key": "player_studio.keys.redo",
+    "values": {
+      "ru": "Повторить",
+      "en": "Redo",
+      "uk": "Повторити дію",
+      "be": "Паўтарыць дзеянне"
+    }
+  },
+  {
+    "key": "player_studio.keys.remove",
+    "values": {
+      "ru": "Удалить модуль или полосу",
+      "en": "Remove module or band",
+      "uk": "Видалити модуль або смугу",
+      "be": "Выдаліць модуль або паласу"
+    }
+  },
+  {
+    "key": "player_studio.keys.right_click",
+    "values": {
+      "ru": "Меню: сброс, копирование, вставка",
+      "en": "Menu: reset, copy, paste",
+      "uk": "Меню: скинути, копіювати, вставити",
+      "be": "Меню: скінуць, скапіраваць, уставіць"
+    }
+  },
+  {
+    "key": "player_studio.keys.right_click_gesture",
+    "values": {
+      "ru": "Правый щелчок",
+      "en": "Right-click",
+      "uk": "Права кнопка миші",
+      "be": "Правая кнопка мышы"
+    }
+  },
+  {
+    "key": "player_studio.keys.select_band",
+    "values": {
+      "ru": "Выбрать полосу 1–9",
+      "en": "Select band 1–9",
+      "uk": "Вибрати смугу 1–9",
+      "be": "Выбраць паласу 1–9"
+    }
+  },
+  {
+    "key": "player_studio.keys.solo_band",
+    "values": {
+      "ru": "Соло полосы (на точке графика)",
+      "en": "Solo band (on a graph node)",
+      "uk": "Соло смуги (на вузлі графіка)",
+      "be": "Сола паласы (на вузле графіка)"
+    }
+  },
+  {
+    "key": "player_studio.keys.title",
+    "values": {
+      "ru": "Горячие клавиши",
+      "en": "Keyboard shortcuts",
+      "uk": "Гарячі клавіші",
+      "be": "Гарачыя клавішы"
+    }
+  },
+  {
+    "key": "player_studio.keys.undo",
+    "values": {
+      "ru": "Отменить",
+      "en": "Undo",
+      "uk": "Скасувати дію",
+      "be": "Адмяніць дзеянне"
+    }
+  },
+  {
+    "key": "player_studio.keys.wheel",
+    "values": {
+      "ru": "Изменить значение",
+      "en": "Change a value",
+      "uk": "Змінити значення",
+      "be": "Змяніць значэнне"
+    }
+  },
+  {
+    "key": "player_studio.keys.wheel_fine",
+    "values": {
+      "ru": "Точно / грубо",
+      "en": "Fine / coarse",
+      "uk": "Точна / груба зміна",
+      "be": "Дакладна / груба"
+    }
+  },
+  {
+    "key": "player_studio.keys.wheel_fine_gesture",
+    "values": {
+      "ru": "Shift / Ctrl + колесо",
+      "en": "Shift / Ctrl + wheel",
+      "uk": "Shift / Ctrl + коліщатко",
+      "be": "Shift / Ctrl + колца"
+    }
+  },
+  {
+    "key": "player_studio.keys.wheel_gesture",
+    "values": {
+      "ru": "Колесо",
+      "en": "Wheel",
+      "uk": "Коліщатко",
+      "be": "Колца"
+    }
+  },
+  {
+    "key": "player_studio.master",
+    "values": {
+      "ru": "Мастер",
+      "en": "Master",
+      "uk": "Майстер",
+      "be": "Майстар"
+    }
+  },
+  {
+    "key": "player_studio.master_limiter",
+    "values": {
+      "ru": "Лимитер True Peak (без перегрузки)",
+      "en": "True-peak limiter (no clipping)",
+      "uk": "Лімітер істинних піків (без кліпінгу)",
+      "be": "Лімітар сапраўдных пікаў (без кліпінгу)"
+    }
+  },
+  {
+    "key": "player_studio.meter_momentary",
+    "values": {
+      "ru": "LUFS M",
+      "en": "LUFS M",
+      "uk": "LUFS M",
+      "be": "LUFS M"
+    }
+  },
+  {
+    "key": "player_studio.meter_momentary_hint",
+    "values": {
+      "ru": "Мгновенная громкость, окно 400 мс (приблизительно)",
+      "en": "Momentary loudness, 400 ms window (approximate)",
+      "uk": "Миттєва гучність, вікно 400 мс (приблизно)",
+      "be": "Імгненная гучнасць, акно 400 мс (прыкладна)"
+    }
+  },
+  {
+    "key": "player_studio.meter_peak",
+    "values": {
+      "ru": "Пик",
+      "en": "Peak",
+      "uk": "Пік",
+      "be": "Пік"
+    }
+  },
+  {
+    "key": "player_studio.meter_peak_hint",
+    "values": {
+      "ru": "Пиковый уровень сэмплов",
+      "en": "Sample peak level",
+      "uk": "Піковий рівень відліків",
+      "be": "Пікавы ўзровень адліку"
+    }
+  },
+  {
+    "key": "player_studio.meter_rms",
+    "values": {
+      "ru": "RMS",
+      "en": "RMS",
+      "uk": "RMS",
+      "be": "RMS"
+    }
+  },
+  {
+    "key": "player_studio.meter_rms_hint",
+    "values": {
+      "ru": "Среднеквадратичный уровень",
+      "en": "Root-mean-square level",
+      "uk": "Середньоквадратичний рівень",
+      "be": "Сярэднеквадратычны ўзровень"
+    }
+  },
+  {
+    "key": "player_studio.meter_short_term",
+    "values": {
+      "ru": "LUFS S",
+      "en": "LUFS S",
+      "uk": "LUFS S",
+      "be": "LUFS S"
+    }
+  },
+  {
+    "key": "player_studio.meter_short_term_hint",
+    "values": {
+      "ru": "Кратковременная громкость, окно 3 с (приблизительно)",
+      "en": "Short-term loudness, 3 s window (approximate)",
+      "uk": "Короткочасна гучність, вікно 3 с (приблизно)",
+      "be": "Кароткатэрміновая гучнасць, акно 3 с (прыкладна)"
+    }
+  },
+  {
+    "key": "player_studio.meter_true_peak",
+    "values": {
+      "ru": "True Peak",
+      "en": "True peak",
+      "uk": "Істинний пік",
+      "be": "Сапраўдны пік"
+    }
+  },
+  {
+    "key": "player_studio.meter_true_peak_hint",
+    "values": {
+      "ru": "Межсэмпловый пик (4× интерполяция)",
+      "en": "Inter-sample peak (4× interpolation)",
+      "uk": "Міжвідліковий пік (інтерполяція 4×)",
+      "be": "Міжадлікавы пік (4× інтэрпаляцыя)"
+    }
+  },
+  {
+    "key": "player_studio.meters",
+    "values": {
+      "ru": "Индикаторы уровня",
+      "en": "Level meters",
+      "uk": "Індикатори рівня",
+      "be": "Вымяральнікі ўзроўню"
+    }
+  },
+  {
+    "key": "player_studio.module_presets",
+    "values": {
+      "ru": "Пресеты модуля",
+      "en": "Module presets",
+      "uk": "Шаблони модуля",
+      "be": "Перадналады модуля"
+    }
+  },
+  {
+    "key": "player_studio.modules.bitcrusher",
+    "values": {
+      "ru": "Биткрашер",
+      "en": "Bitcrusher",
+      "uk": "Біткрашер",
+      "be": "Біткрушар"
+    }
+  },
+  {
+    "key": "player_studio.modules.chorus",
+    "values": {
+      "ru": "Хорус",
+      "en": "Chorus",
+      "uk": "Хорус",
+      "be": "Хорус"
+    }
+  },
+  {
+    "key": "player_studio.modules.compressor",
+    "values": {
+      "ru": "Компрессор",
+      "en": "Compressor",
+      "uk": "Компресор",
+      "be": "Кампрэсар"
+    }
+  },
+  {
+    "key": "player_studio.modules.deesser",
+    "values": {
+      "ru": "Де-эссер",
+      "en": "De-esser",
+      "uk": "Деесер",
+      "be": "Дэ-эсэр"
+    }
+  },
+  {
+    "key": "player_studio.modules.delay",
+    "values": {
+      "ru": "Дилей",
+      "en": "Delay",
+      "uk": "Затримка",
+      "be": "Затрымка"
+    }
+  },
+  {
+    "key": "player_studio.modules.dynband",
+    "values": {
+      "ru": "Динамическая полоса",
+      "en": "Dynamic band",
+      "uk": "Динамічна смуга",
+      "be": "Дынамічная паласа"
+    }
+  },
+  {
+    "key": "player_studio.modules.eq",
+    "values": {
+      "ru": "Параметрический EQ Pro",
+      "en": "Parametric EQ Pro",
+      "uk": "Параметричний EQ Pro",
+      "be": "Параметрычны эквалайзер Pro"
+    }
+  },
+  {
+    "key": "player_studio.modules.gate",
+    "values": {
+      "ru": "Гейт",
+      "en": "Gate",
+      "uk": "Гейт",
+      "be": "Гейт"
+    }
+  },
+  {
+    "key": "player_studio.modules.imager",
+    "values": {
+      "ru": "Стереобаза",
+      "en": "Stereo imager",
+      "uk": "Розширювач стерео",
+      "be": "Пашыральнік стэрэа"
+    }
+  },
+  {
+    "key": "player_studio.modules.reverb",
+    "values": {
+      "ru": "Реверберация",
+      "en": "Reverb",
+      "uk": "Реверберація",
+      "be": "Рэверберацыя"
+    }
+  },
+  {
+    "key": "player_studio.modules.saturation",
+    "values": {
+      "ru": "Сатурация / лента",
+      "en": "Saturation / tape",
+      "uk": "Сатурація / стрічка",
+      "be": "Сатурацыя / стужка"
+    }
+  },
+  {
+    "key": "player_studio.modules.vintage",
+    "values": {
+      "ru": "Vintage Lab",
+      "en": "Vintage Lab",
+      "uk": "Vintage Lab",
+      "be": "Vintage Lab"
+    }
+  },
+  {
+    "key": "player_studio.move_down",
+    "values": {
+      "ru": "Переместить ниже",
+      "en": "Move down",
+      "uk": "Перемістити вниз",
+      "be": "Перамясціць уніз"
+    }
+  },
+  {
+    "key": "player_studio.move_up",
+    "values": {
+      "ru": "Переместить выше",
+      "en": "Move up",
+      "uk": "Перемістити вгору",
+      "be": "Перамясціць уверх"
+    }
+  },
+  {
+    "key": "player_studio.options.free",
+    "values": {
+      "ru": "Свободно (мс)",
+      "en": "Free (ms)",
+      "uk": "Вільно (мс)",
+      "be": "Вольна (мс)"
+    }
+  },
+  {
+    "key": "player_studio.options.hall",
+    "values": {
+      "ru": "Зал",
+      "en": "Hall",
+      "uk": "Зала",
+      "be": "Зала"
+    }
+  },
+  {
+    "key": "player_studio.options.hard",
+    "values": {
+      "ru": "Жёсткий клип",
+      "en": "Hard clip",
+      "uk": "Жорсткий кліпінг",
+      "be": "Жорсткі кліпінг"
+    }
+  },
+  {
+    "key": "player_studio.options.note_1_16",
+    "values": {
+      "ru": "1/16",
+      "en": "1/16",
+      "uk": "1/16",
+      "be": "1/16"
+    }
+  },
+  {
+    "key": "player_studio.options.note_1_2",
+    "values": {
+      "ru": "1/2",
+      "en": "1/2",
+      "uk": "1/2",
+      "be": "1/2"
+    }
+  },
+  {
+    "key": "player_studio.options.note_1_4",
+    "values": {
+      "ru": "1/4",
+      "en": "1/4",
+      "uk": "1/4",
+      "be": "1/4"
+    }
+  },
+  {
+    "key": "player_studio.options.note_1_4t",
+    "values": {
+      "ru": "1/4 триоль",
+      "en": "1/4 triplet",
+      "uk": "Тріоль 1/4",
+      "be": "1/4 трыёль"
+    }
+  },
+  {
+    "key": "player_studio.options.note_1_8",
+    "values": {
+      "ru": "1/8",
+      "en": "1/8",
+      "uk": "1/8",
+      "be": "1/8"
+    }
+  },
+  {
+    "key": "player_studio.options.note_1_8d",
+    "values": {
+      "ru": "1/8 с точкой",
+      "en": "Dotted 1/8",
+      "uk": "1/8 із крапкою",
+      "be": "1/8 з кропкай"
+    }
+  },
+  {
+    "key": "player_studio.options.plate",
+    "values": {
+      "ru": "Пластина",
+      "en": "Plate",
+      "uk": "Пластина",
+      "be": "Пласціна"
+    }
+  },
+  {
+    "key": "player_studio.options.radio",
+    "values": {
+      "ru": "Радио",
+      "en": "Radio",
+      "uk": "Радіо",
+      "be": "Радыё"
+    }
+  },
+  {
+    "key": "player_studio.options.room",
+    "values": {
+      "ru": "Комната",
+      "en": "Room",
+      "uk": "Кімната",
+      "be": "Пакой"
+    }
+  },
+  {
+    "key": "player_studio.options.tape",
+    "values": {
+      "ru": "Лента",
+      "en": "Tape",
+      "uk": "Стрічка",
+      "be": "Стужка"
+    }
+  },
+  {
+    "key": "player_studio.options.telephone",
+    "values": {
+      "ru": "Телефон",
+      "en": "Telephone",
+      "uk": "Телефон",
+      "be": "Тэлефон"
+    }
+  },
+  {
+    "key": "player_studio.options.tube",
+    "values": {
+      "ru": "Лампа",
+      "en": "Tube",
+      "uk": "Лампа",
+      "be": "Лямпа"
+    }
+  },
+  {
+    "key": "player_studio.options.vhs",
+    "values": {
+      "ru": "VHS",
+      "en": "VHS",
+      "uk": "VHS",
+      "be": "VHS"
+    }
+  },
+  {
+    "key": "player_studio.options.vinyl",
+    "values": {
+      "ru": "Винил",
+      "en": "Vinyl",
+      "uk": "Вініл",
+      "be": "Вініл"
+    }
+  },
+  {
+    "key": "player_studio.over_budget",
+    "values": {
+      "ru": "Лимит ЦП",
+      "en": "CPU limit",
+      "uk": "Ліміт CPU",
+      "be": "Ліміт CPU"
+    }
+  },
+  {
+    "key": "player_studio.params.attack",
+    "values": {
+      "ru": "Атака",
+      "en": "Attack",
+      "uk": "Атака",
+      "be": "Атака"
+    }
+  },
+  {
+    "key": "player_studio.params.balance",
+    "values": {
+      "ru": "Баланс",
+      "en": "Balance",
+      "uk": "Баланс",
+      "be": "Баланс"
+    }
+  },
+  {
+    "key": "player_studio.params.bandlimit",
+    "values": {
+      "ru": "Ограничение полосы",
+      "en": "Band limit",
+      "uk": "Обмеження смуги",
+      "be": "Абмежаванне паласы"
+    }
+  },
+  {
+    "key": "player_studio.params.bassmono",
+    "values": {
+      "ru": "Моно-бас",
+      "en": "Mono bass",
+      "uk": "Моно баси",
+      "be": "Манафанічны бас"
+    }
+  },
+  {
+    "key": "player_studio.params.bits",
+    "values": {
+      "ru": "Разрядность",
+      "en": "Bit depth",
+      "uk": "Розрядність",
+      "be": "Разраднасць"
+    }
+  },
+  {
+    "key": "player_studio.params.bpm",
+    "values": {
+      "ru": "Темп",
+      "en": "Tempo",
+      "uk": "Темп",
+      "be": "Тэмп"
+    }
+  },
+  {
+    "key": "player_studio.params.ceiling",
+    "values": {
+      "ru": "Потолок",
+      "en": "Ceiling",
+      "uk": "Стеля",
+      "be": "Мяжа"
+    }
+  },
+  {
+    "key": "player_studio.params.crackle",
+    "values": {
+      "ru": "Треск",
+      "en": "Crackle",
+      "uk": "Потріскування",
+      "be": "Патрэскванне"
+    }
+  },
+  {
+    "key": "player_studio.params.damping",
+    "values": {
+      "ru": "Демпфирование",
+      "en": "Damping",
+      "uk": "Демпфування",
+      "be": "Дэмпфаванне"
+    }
+  },
+  {
+    "key": "player_studio.params.decay",
+    "values": {
+      "ru": "Затухание",
+      "en": "Decay",
+      "uk": "Згасання",
+      "be": "Згасанне"
+    }
+  },
+  {
+    "key": "player_studio.params.delay",
+    "values": {
+      "ru": "Задержка",
+      "en": "Delay",
+      "uk": "Затримка",
+      "be": "Затрымка"
+    }
+  },
+  {
+    "key": "player_studio.params.depth",
+    "values": {
+      "ru": "Глубина",
+      "en": "Depth",
+      "uk": "Глибина",
+      "be": "Глыбіня"
+    }
+  },
+  {
+    "key": "player_studio.params.downsample",
+    "values": {
+      "ru": "Понижение частоты",
+      "en": "Downsample",
+      "uk": "Зниження частоти дискретизації",
+      "be": "Паніжэнне частаты дыскрэтызацыі"
+    }
+  },
+  {
+    "key": "player_studio.params.drive",
+    "values": {
+      "ru": "Драйв",
+      "en": "Drive",
+      "uk": "Перевантаження",
+      "be": "Перагрузка"
+    }
+  },
+  {
+    "key": "player_studio.params.feedback",
+    "values": {
+      "ru": "Обратная связь",
+      "en": "Feedback",
+      "uk": "Зворотний зв’язок",
+      "be": "Зваротная сувязь"
+    }
+  },
+  {
+    "key": "player_studio.params.flutter",
+    "values": {
+      "ru": "Плавание",
+      "en": "Flutter",
+      "uk": "Швидке тремтіння",
+      "be": "Хуткая дэтанацыя"
+    }
+  },
+  {
+    "key": "player_studio.params.freq",
+    "values": {
+      "ru": "Частота",
+      "en": "Frequency",
+      "uk": "Частота",
+      "be": "Частата"
+    }
+  },
+  {
+    "key": "player_studio.params.highcut",
+    "values": {
+      "ru": "Срез ВЧ",
+      "en": "High cut",
+      "uk": "Зріз високих частот",
+      "be": "Зрэз высокіх частот"
+    }
+  },
+  {
+    "key": "player_studio.params.hold",
+    "values": {
+      "ru": "Удержание",
+      "en": "Hold",
+      "uk": "Утримання",
+      "be": "Утрыманне"
+    }
+  },
+  {
+    "key": "player_studio.params.kind",
+    "values": {
+      "ru": "Тип",
+      "en": "Type",
+      "uk": "Тип",
+      "be": "Тып"
+    }
+  },
+  {
+    "key": "player_studio.params.knee",
+    "values": {
+      "ru": "Колено",
+      "en": "Knee",
+      "uk": "Коліно",
+      "be": "Калена"
+    }
+  },
+  {
+    "key": "player_studio.params.listen",
+    "values": {
+      "ru": "Слушать полосу",
+      "en": "Listen to band",
+      "uk": "Прослухати смугу",
+      "be": "Праслухаць паласу"
+    }
+  },
+  {
+    "key": "player_studio.params.lowcut",
+    "values": {
+      "ru": "Срез НЧ",
+      "en": "Low cut",
+      "uk": "Зріз низьких частот",
+      "be": "Зрэз нізкіх частот"
+    }
+  },
+  {
+    "key": "player_studio.params.makeup",
+    "values": {
+      "ru": "Компенсация",
+      "en": "Makeup",
+      "uk": "Компенсаційне підсилення",
+      "be": "Кампенсацыя"
+    }
+  },
+  {
+    "key": "player_studio.params.mix",
+    "values": {
+      "ru": "Микс",
+      "en": "Mix",
+      "uk": "Мікс",
+      "be": "Мікс"
+    }
+  },
+  {
+    "key": "player_studio.params.mode",
+    "values": {
+      "ru": "Режим",
+      "en": "Mode",
+      "uk": "Режим",
+      "be": "Рэжым"
+    }
+  },
+  {
+    "key": "player_studio.params.mono",
+    "values": {
+      "ru": "Проверка моно",
+      "en": "Mono check",
+      "uk": "Перевірка моно",
+      "be": "Праверка мона"
+    }
+  },
+  {
+    "key": "player_studio.params.monofreq",
+    "values": {
+      "ru": "Частота моно",
+      "en": "Mono below",
+      "uk": "Моно нижче",
+      "be": "Мона ніжэй"
+    }
+  },
+  {
+    "key": "player_studio.params.noise",
+    "values": {
+      "ru": "Шум",
+      "en": "Noise",
+      "uk": "Шум",
+      "be": "Шум"
+    }
+  },
+  {
+    "key": "player_studio.params.output",
+    "values": {
+      "ru": "Выход",
+      "en": "Output",
+      "uk": "Вихід",
+      "be": "Выхад"
+    }
+  },
+  {
+    "key": "player_studio.params.pingpong",
+    "values": {
+      "ru": "Пинг-понг",
+      "en": "Ping-pong",
+      "uk": "Пінг-понг",
+      "be": "Пінг-понг"
+    }
+  },
+  {
+    "key": "player_studio.params.predelay",
+    "values": {
+      "ru": "Предзадержка",
+      "en": "Pre-delay",
+      "uk": "Попередня затримка",
+      "be": "Папярэдняя затрымка"
+    }
+  },
+  {
+    "key": "player_studio.params.q",
+    "values": {
+      "ru": "Добротность",
+      "en": "Q",
+      "uk": "Q",
+      "be": "Q"
+    }
+  },
+  {
+    "key": "player_studio.params.range",
+    "values": {
+      "ru": "Диапазон",
+      "en": "Range",
+      "uk": "Діапазон",
+      "be": "Дыяпазон"
+    }
+  },
+  {
+    "key": "player_studio.params.rate",
+    "values": {
+      "ru": "Скорость",
+      "en": "Rate",
+      "uk": "Частота модуляції",
+      "be": "Частата"
+    }
+  },
+  {
+    "key": "player_studio.params.ratio",
+    "values": {
+      "ru": "Ratio",
+      "en": "Ratio",
+      "uk": "Співвідношення",
+      "be": "Суадносіны"
+    }
+  },
+  {
+    "key": "player_studio.params.release",
+    "values": {
+      "ru": "Восстановление",
+      "en": "Release",
+      "uk": "Відновлення",
+      "be": "Аднаўленне"
+    }
+  },
+  {
+    "key": "player_studio.params.send",
+    "values": {
+      "ru": "Посыл",
+      "en": "Send",
+      "uk": "Посил",
+      "be": "Пасыл"
+    }
+  },
+  {
+    "key": "player_studio.params.size",
+    "values": {
+      "ru": "Размер",
+      "en": "Size",
+      "uk": "Розмір",
+      "be": "Памер"
+    }
+  },
+  {
+    "key": "player_studio.params.spread",
+    "values": {
+      "ru": "Ширина",
+      "en": "Spread",
+      "uk": "Розширення",
+      "be": "Разнос"
+    }
+  },
+  {
+    "key": "player_studio.params.sync",
+    "values": {
+      "ru": "Синхронизация",
+      "en": "Sync",
+      "uk": "Синхронізація",
+      "be": "Сінхранізацыя"
+    }
+  },
+  {
+    "key": "player_studio.params.threshold",
+    "values": {
+      "ru": "Порог",
+      "en": "Threshold",
+      "uk": "Поріг",
+      "be": "Парог"
+    }
+  },
+  {
+    "key": "player_studio.params.time",
+    "values": {
+      "ru": "Время",
+      "en": "Time",
+      "uk": "Час",
+      "be": "Час"
+    }
+  },
+  {
+    "key": "player_studio.params.tone",
+    "values": {
+      "ru": "Тон",
+      "en": "Tone",
+      "uk": "Тон",
+      "be": "Тон"
+    }
+  },
+  {
+    "key": "player_studio.params.width",
+    "values": {
+      "ru": "Ширина стерео",
+      "en": "Stereo width",
+      "uk": "Ширина стерео",
+      "be": "Шырыня стэрэа"
+    }
+  },
+  {
+    "key": "player_studio.params.wow",
+    "values": {
+      "ru": "Детонация",
+      "en": "Wow",
+      "uk": "Повільне тремтіння",
+      "be": "Павольная дэтанацыя"
+    }
+  },
+  {
+    "key": "player_studio.paste_value",
+    "values": {
+      "ru": "Вставить значение",
+      "en": "Paste value",
+      "uk": "Вставити значення",
+      "be": "Уставіць значэнне"
+    }
+  },
+  {
+    "key": "player_studio.paste_value_n",
+    "values": {
+      "ru": "Вставить {value}",
+      "en": "Paste {value}",
+      "uk": "Вставити {value}",
+      "be": "Уставіць {value}"
+    }
+  },
+  {
+    "key": "player_studio.preset_actions",
+    "values": {
+      "ru": "Действия с пресетом",
+      "en": "Preset actions",
+      "uk": "Дії з шаблоном",
+      "be": "Дзеянні з перадналадай"
+    }
+  },
+  {
+    "key": "player_studio.rack",
+    "values": {
+      "ru": "Рэк эффектов",
+      "en": "Effects rack",
+      "uk": "Стійка ефектів",
+      "be": "Стойка эфектаў"
+    }
+  },
+  {
+    "key": "player_studio.rack_empty",
+    "values": {
+      "ru": "Добавьте эффект: компрессор, реверберацию, Vintage Lab и другие.",
+      "en": "Add an effect: compressor, reverb, Vintage Lab and more.",
+      "uk": "Додайте ефект: компресор, реверберацію, Vintage Lab та інші.",
+      "be": "Дадайце эфект: кампрэсар, рэверберацыю, Vintage Lab і іншыя."
+    }
+  },
+  {
+    "key": "player_studio.read_only",
+    "values": {
+      "ru": "Только просмотр",
+      "en": "Read only",
+      "uk": "Лише перегляд",
+      "be": "Толькі прагляд"
+    }
+  },
+  {
+    "key": "player_studio.read_only_graph",
+    "values": {
+      "ru": "Эквалайзер и звуковая волна канала",
+      "en": "Channel equalizer and waveform",
+      "uk": "Еквалайзер і звукова хвиля каналу",
+      "be": "Эквалайзер і гукавая хваля канала"
+    }
+  },
+  {
+    "key": "player_studio.remove_band",
+    "values": {
+      "ru": "Удалить полосу",
+      "en": "Remove band",
+      "uk": "Видалити смугу",
+      "be": "Выдаліць паласу"
+    }
+  },
+  {
+    "key": "player_studio.remove_module",
+    "values": {
+      "ru": "Удалить эффект",
+      "en": "Remove effect",
+      "uk": "Видалити ефект",
+      "be": "Выдаліць эфект"
+    }
+  },
+  {
+    "key": "player_studio.reset_module",
+    "values": {
+      "ru": "Сбросить настройки",
+      "en": "Reset settings",
+      "uk": "Скинути налаштування",
+      "be": "Скінуць налады"
+    }
+  },
+  {
+    "key": "player_studio.reset_value",
+    "values": {
+      "ru": "Сбросить ({value})",
+      "en": "Reset ({value})",
+      "uk": "Скинути ({value})",
+      "be": "Скінуць ({value})"
+    }
+  },
+  {
+    "key": "player_studio.save_chain",
+    "values": {
+      "ru": "Сохранить цепочку как пресет",
+      "en": "Save chain as preset",
+      "uk": "Зберегти ланцюг як шаблон",
+      "be": "Захаваць ланцуг як перадналаду"
+    }
+  },
+  {
+    "key": "player_studio.save_slot_preset",
+    "values": {
+      "ru": "Сохранить пресет модуля",
+      "en": "Save module preset",
+      "uk": "Зберегти шаблон модуля",
+      "be": "Захаваць перадналаду модуля"
+    }
+  },
+  {
+    "key": "player_studio.slot_limit",
+    "values": {
+      "ru": "Не больше {n} эффектов",
+      "en": "At most {n} effects",
+      "uk": "Щонайбільше {n} ефектів",
+      "be": "Не больш за {n} эфектаў"
+    }
+  },
+  {
+    "key": "player_studio.slot_menu",
+    "values": {
+      "ru": "Действия с эффектом",
+      "en": "Effect actions",
+      "uk": "Дії з ефектом",
+      "be": "Дзеянні з эфектам"
+    }
+  },
+  {
+    "key": "player_studio.slot_on",
+    "values": {
+      "ru": "Включено",
+      "en": "On",
+      "uk": "Увімкнено",
+      "be": "Укл"
+    }
+  },
+  {
+    "key": "player_studio.slot_preset_name",
+    "values": {
+      "ru": "Название пресета модуля",
+      "en": "Module preset name",
+      "uk": "Назва шаблону модуля",
+      "be": "Назва перадналады модуля"
+    }
+  },
+  {
+    "key": "player_studio.slot_preset_saved",
+    "values": {
+      "ru": "Пресет модуля сохранён",
+      "en": "Module preset saved",
+      "uk": "Шаблон модуля збережено",
+      "be": "Перадналада модуля захавана"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.air_lift",
+    "values": {
+      "ru": "Добавить воздух",
+      "en": "Air lift",
+      "uk": "Додати повітря",
+      "be": "Дадаць паветра"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.am_radio",
+    "values": {
+      "ru": "АМ-радио",
+      "en": "AM radio",
+      "uk": "AM-радіо",
+      "be": "Радыё AM"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.bright_plate",
+    "values": {
+      "ru": "Яркая пластина",
+      "en": "Bright plate",
+      "uk": "Яскрава пластина",
+      "be": "Яркая пласціна"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.bright_vocal",
+    "values": {
+      "ru": "Яркий вокал",
+      "en": "Bright vocal",
+      "uk": "Яскравий вокал",
+      "be": "Яркі вакал"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.cassette",
+    "values": {
+      "ru": "Кассета",
+      "en": "Cassette",
+      "uk": "Касета",
+      "be": "Касета"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.cathedral",
+    "values": {
+      "ru": "Собор",
+      "en": "Cathedral",
+      "uk": "Собор",
+      "be": "Сабор"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.clean_cassette",
+    "values": {
+      "ru": "Чистая кассета",
+      "en": "Clean cassette",
+      "uk": "Чиста касета",
+      "be": "Чыстая касета"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.concert_hall",
+    "values": {
+      "ru": "Концертный зал",
+      "en": "Concert hall",
+      "uk": "Концертна зала",
+      "be": "Канцэртная зала"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.crunchy",
+    "values": {
+      "ru": "Хруст",
+      "en": "Crunchy",
+      "uk": "Хрусткий",
+      "be": "Хрусткі"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.dotted_eighth",
+    "values": {
+      "ru": "1/8 с точкой",
+      "en": "Dotted eighth",
+      "uk": "Восьма з крапкою",
+      "be": "Восьмая з кропкай"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.dream_chorus",
+    "values": {
+      "ru": "Мечтательный хорус",
+      "en": "Dream chorus",
+      "uk": "Мрійливий хорус",
+      "be": "Летуценны хорус"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.dub",
+    "values": {
+      "ru": "Даб",
+      "en": "Dub",
+      "uk": "Даб",
+      "be": "Даб"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.dusty_vinyl",
+    "values": {
+      "ru": "Пыльный винил",
+      "en": "Dusty vinyl",
+      "uk": "Запилений вініл",
+      "be": "Пыльны вініл"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.eight_bit_arcade",
+    "values": {
+      "ru": "8-битная аркада",
+      "en": "8-bit arcade",
+      "uk": "8-бітна аркада",
+      "be": "8-бітная аркада"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.flanger",
+    "values": {
+      "ru": "Флэнжер",
+      "en": "Flanger",
+      "uk": "Фленджер",
+      "be": "Флэнджар"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.fuzz",
+    "values": {
+      "ru": "Фузз",
+      "en": "Fuzz",
+      "uk": "Фуз",
+      "be": "Фаз"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.gentle",
+    "values": {
+      "ru": "Мягко",
+      "en": "Gentle",
+      "uk": "М’який",
+      "be": "Мяккі"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.gentle_expander",
+    "values": {
+      "ru": "Мягкий экспандер",
+      "en": "Gentle expander",
+      "uk": "М’який експандер",
+      "be": "Мяккі экспандар"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.gentle_width",
+    "values": {
+      "ru": "Мягкое расширение",
+      "en": "Gentle width",
+      "uk": "М’яке розширення",
+      "be": "Мяккае пашырэнне"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.glue",
+    "values": {
+      "ru": "Склейка",
+      "en": "Glue",
+      "uk": "Склеювання",
+      "be": "Склейванне"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.harsh_cut",
+    "values": {
+      "ru": "Убрать резкость",
+      "en": "Cut harshness",
+      "uk": "Прибрати різкість",
+      "be": "Прыбраць рэзкасць"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.lofi_12",
+    "values": {
+      "ru": "12 бит",
+      "en": "12-bit",
+      "uk": "12-бітний",
+      "be": "12-бітны"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.mono_compat",
+    "values": {
+      "ru": "Моносовместимость",
+      "en": "Mono compatibility",
+      "uk": "Моносумісність",
+      "be": "Монасумяшчальнасць"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.mono_reference",
+    "values": {
+      "ru": "Моноэталон",
+      "en": "Mono reference",
+      "uk": "Моноеталон",
+      "be": "Монаэталон"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.mud_control",
+    "values": {
+      "ru": "Устранение мути",
+      "en": "Mud control",
+      "uk": "Усунення каламутності",
+      "be": "Памяншэнне мутнасці"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.narrow",
+    "values": {
+      "ru": "Уже",
+      "en": "Narrow",
+      "uk": "Вузький",
+      "be": "Вузкі"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.night_dynamics",
+    "values": {
+      "ru": "Ночная динамика",
+      "en": "Night dynamics",
+      "uk": "Нічна динаміка",
+      "be": "Начная дынаміка"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.noise_floor",
+    "values": {
+      "ru": "Шумовой фон",
+      "en": "Noise floor",
+      "uk": "Рівень шуму",
+      "be": "Шумавы фон"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.old_tv",
+    "values": {
+      "ru": "Старый телевизор",
+      "en": "Old TV",
+      "uk": "Старий телевізор",
+      "be": "Стары тэлевізар"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.phone_call",
+    "values": {
+      "ru": "Телефонный звонок",
+      "en": "Phone call",
+      "uk": "Телефонний дзвінок",
+      "be": "Тэлефонны званок"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.presence_control",
+    "values": {
+      "ru": "Контроль присутствия",
+      "en": "Presence control",
+      "uk": "Контроль присутності",
+      "be": "Кантроль прысутнасці"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.punch",
+    "values": {
+      "ru": "Панч",
+      "en": "Punch",
+      "uk": "Панч",
+      "be": "Ударнасць"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.sibilant_speech",
+    "values": {
+      "ru": "Шипящие в речи",
+      "en": "Sibilant speech",
+      "uk": "Шиплячі в мовленні",
+      "be": "Шыпячыя ў маўленні"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.sixteen_bit",
+    "values": {
+      "ru": "16 бит",
+      "en": "16-bit",
+      "uk": "16 біт",
+      "be": "16 біт"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.slapback",
+    "values": {
+      "ru": "Слэпбэк",
+      "en": "Slapback",
+      "uk": "Коротке ехо",
+      "be": "Кароткае рэха"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.small_room",
+    "values": {
+      "ru": "Маленькая комната",
+      "en": "Small room",
+      "uk": "Мала кімната",
+      "be": "Малы пакой"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.soft",
+    "values": {
+      "ru": "Мягкий",
+      "en": "Soft",
+      "uk": "М’який",
+      "be": "Мяккі"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.soft_tube",
+    "values": {
+      "ru": "Мягкая лампа",
+      "en": "Soft tube",
+      "uk": "М’яка лампа",
+      "be": "Мяккая лямпа"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.speech_gate",
+    "values": {
+      "ru": "Гейт речи",
+      "en": "Speech gate",
+      "uk": "Гейт мовлення",
+      "be": "Гейт маўлення"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.stereo_echo",
+    "values": {
+      "ru": "Стереоэхо",
+      "en": "Stereo echo",
+      "uk": "Стереолуна",
+      "be": "Стэрэарэха"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.strong",
+    "values": {
+      "ru": "Сильный",
+      "en": "Strong",
+      "uk": "Сильний",
+      "be": "Моцны"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.studio_room",
+    "values": {
+      "ru": "Студийная комната",
+      "en": "Studio room",
+      "uk": "Студійна кімната",
+      "be": "Студыйны пакой"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.subtle",
+    "values": {
+      "ru": "Деликатно",
+      "en": "Subtle",
+      "uk": "Ледь помітний",
+      "be": "Лёгкі"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.subtle_tape",
+    "values": {
+      "ru": "Лёгкая лента",
+      "en": "Subtle tape",
+      "uk": "Легка стрічка",
+      "be": "Лёгкая стужка"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.tame_boom",
+    "values": {
+      "ru": "Убрать гул",
+      "en": "Tame boom",
+      "uk": "Прибрати гул",
+      "be": "Стрыманы гул"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.tape_echo",
+    "values": {
+      "ru": "Ленточное эхо",
+      "en": "Tape echo",
+      "uk": "Стрічкова луна",
+      "be": "Стужкавае рэха"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.tight",
+    "values": {
+      "ru": "Плотно",
+      "en": "Tight",
+      "uk": "Щільний",
+      "be": "Шчыльны"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.transparent",
+    "values": {
+      "ru": "Прозрачная компрессия",
+      "en": "Transparent",
+      "uk": "Прозора компресія",
+      "be": "Празрыстая кампрэсія"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.tube_glow",
+    "values": {
+      "ru": "Ламповое свечение",
+      "en": "Tube glow",
+      "uk": "Лампове тепло",
+      "be": "Лямпавае ззянне"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.vhs_tape",
+    "values": {
+      "ru": "Кассета VHS",
+      "en": "VHS tape",
+      "uk": "VHS-касета",
+      "be": "Стужка VHS"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.warm_tape",
+    "values": {
+      "ru": "Тёплая лента",
+      "en": "Warm tape",
+      "uk": "Тепла стрічка",
+      "be": "Цёплая стужка"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.wide",
+    "values": {
+      "ru": "Шире",
+      "en": "Wide",
+      "uk": "Широкий",
+      "be": "Шырокі"
+    }
+  },
+  {
+    "key": "player_studio.slot_presets.wide_80s",
+    "values": {
+      "ru": "Широкие 80-е",
+      "en": "Wide 80s",
+      "uk": "Широкі 80-ті",
+      "be": "Шырокі гук 80-х"
+    }
+  },
+  {
+    "key": "player_studio.solo_slot",
+    "values": {
+      "ru": "Соло-сравнение",
+      "en": "Solo compare",
+      "uk": "Соло для порівняння",
+      "be": "Параўнанне сола"
+    }
+  },
+  {
+    "key": "player_studio.solo_slot_hint",
+    "values": {
+      "ru": "Слушать только этот эффект, остальные временно обойти",
+      "en": "Hear only this effect, temporarily bypassing the others",
+      "uk": "Слухайте лише цей ефект, тимчасово обходячи інші",
+      "be": "Слухайце толькі гэты эфект, часова абыходзячы астатнія"
+    }
+  },
+  {
+    "key": "player_studio.status_failed",
+    "values": {
+      "ru": "Ошибка обработки: эффект обойдён",
+      "en": "Processing error: effect bypassed",
+      "uk": "Помилка обробки: ефект обійдено",
+      "be": "Памылка апрацоўкі: эфект абыдзены"
+    }
+  },
+  {
+    "key": "player_studio.status_fallback",
+    "values": {
+      "ru": "Упрощённый режим (AudioWorklet недоступен)",
+      "en": "Simplified mode (AudioWorklet unavailable)",
+      "uk": "Спрощений режим (AudioWorklet недоступний)",
+      "be": "Спрошчаны рэжым (AudioWorklet недаступны)"
+    }
+  },
+  {
+    "key": "player_studio.status_parked",
+    "values": {
+      "ru": "Приостановлен: лимит ЦП",
+      "en": "Paused: CPU limit",
+      "uk": "Призупинено: ліміт CPU",
+      "be": "Прыпынена: ліміт CPU"
+    }
+  },
+  {
+    "key": "player_studio.stereo_mode",
+    "values": {
+      "ru": "Обработка стерео",
+      "en": "Stereo processing",
+      "uk": "Обробка стерео",
+      "be": "Апрацоўка стэрэа"
+    }
+  },
+  {
+    "key": "player_studio.stereo_mode_hints.mid",
+    "values": {
+      "ru": "Только центр (L+R): вокал, бас, бочка",
+      "en": "Center only (L+R): vocals, bass, kick",
+      "uk": "Лише центр (L+R): вокал, бас, бочка",
+      "be": "Толькі цэнтр (L+R): вакал, бас, бас-барабан"
+    }
+  },
+  {
+    "key": "player_studio.stereo_mode_hints.side",
+    "values": {
+      "ru": "Только края (L−R): пространство и ширина",
+      "en": "Sides only (L−R): space and width",
+      "uk": "Лише боки (L−R): простір і ширина",
+      "be": "Толькі бакі (L−R): прастора і шырыня"
+    }
+  },
+  {
+    "key": "player_studio.stereo_mode_hints.stereo",
+    "values": {
+      "ru": "Полосы обрабатывают весь сигнал",
+      "en": "Bands process the whole signal",
+      "uk": "Смуги обробляють увесь сигнал",
+      "be": "Палосы апрацоўваюць увесь сігнал"
+    }
+  },
+  {
+    "key": "player_studio.stereo_modes.mid",
+    "values": {
+      "ru": "Mid (центр)",
+      "en": "Mid",
+      "uk": "Середина (Mid)",
+      "be": "Цэнтр"
+    }
+  },
+  {
+    "key": "player_studio.stereo_modes.side",
+    "values": {
+      "ru": "Side (края)",
+      "en": "Side",
+      "uk": "Боки (Side)",
+      "be": "Бакі"
+    }
+  },
+  {
+    "key": "player_studio.stereo_modes.stereo",
+    "values": {
+      "ru": "Стерео",
+      "en": "Stereo",
+      "uk": "Стерео",
+      "be": "Стэрэа"
+    }
+  },
+  {
+    "key": "player_studio.title",
+    "values": {
+      "ru": "Звуковая студия",
+      "en": "Sound Studio",
+      "uk": "Звукова студія",
+      "be": "Гукавая студыя"
+    }
+  },
+  {
+    "key": "player_studio.toolbar",
+    "values": {
+      "ru": "Панель студии",
+      "en": "Studio toolbar",
+      "uk": "Панель інструментів студії",
+      "be": "Панэль інструментаў студыі"
+    }
+  },
+  {
+    "key": "player_studio.waveform_waiting",
+    "values": {
+      "ru": "Звуковая волна появится, когда заиграет трек канала.",
+      "en": "The waveform appears when a channel track starts playing.",
+      "uk": "Звукова хвиля з’явиться, коли почне відтворюватися трек каналу.",
+      "be": "Гукавая хваля з’явіцца, калі зайграе трэк канала."
+    }
+  },
+  {
+    "key": "player.audible_tab.active_elsewhere",
+    "values": {
+      "ru": "Плеером управляет другая вкладка",
+      "en": "Another tab controls playback",
+      "uk": "Відтворенням керує інша вкладка",
+      "be": "Прайграваннем кіруе іншая ўкладка"
+    }
+  },
+  {
+    "key": "player.audible_tab.click_cover_for_sound",
+    "values": {
+      "ru": "Нажмите на обложку, чтобы включить звук",
+      "en": "Click the cover to enable sound",
+      "uk": "Натисніть обкладинку, щоб увімкнути звук",
+      "be": "Націсніце на вокладку, каб уключыць гук"
+    }
+  },
+  {
+    "key": "player.audible_tab.play_here",
+    "values": {
+      "ru": "Воспроизводить здесь",
+      "en": "Play here",
+      "uk": "Відтворити тут",
+      "be": "Прайграць тут"
+    }
+  },
+  {
+    "key": "player.media_mode",
+    "values": {
+      "ru": "Режим воспроизведения",
+      "en": "Playback Mode",
+      "uk": "Режим відтворення",
+      "be": "Рэжым прайгравання"
+    }
+  },
+  {
+    "key": "player.more_actions",
+    "values": {
+      "ru": "Больше действий",
+      "en": "More actions",
+      "uk": "Більше дій",
+      "be": "Іншыя дзеянні"
+    }
+  },
+  {
+    "key": "player.more_tracks",
+    "values": {
+      "ru": "Ещё {count} треков...",
+      "en": "{count} more tracks...",
+      "uk": "Ще треків: {count}…",
+      "be": "Яшчэ трэкаў: {count}..."
+    }
+  },
+  {
+    "key": "player.next",
+    "values": {
+      "ru": "Перемотать вперед",
+      "en": "Fast forward",
+      "uk": "Перемотати вперед",
+      "be": "Пераматаць наперад"
+    }
+  },
+  {
+    "key": "player.next_highlight",
+    "values": {
+      "ru": "Следующий хайлайт",
+      "en": "Next highlight",
+      "uk": "Наступна підсвітка",
+      "be": "Наступны папулярны момант"
+    }
+  },
+  {
+    "key": "player.no_track_playing",
+    "values": {
+      "ru": "Нет воспроизводимого трека",
+      "en": "No track playing",
+      "uk": "Жоден трек не грає",
+      "be": "Нічога не грае"
+    }
+  },
+  {
+    "key": "player.nothing_playing",
+    "values": {
+      "ru": "Нет активного трека",
+      "en": "No active track",
+      "uk": "Немає активного треку",
+      "be": "Няма актыўнага трэка"
+    }
+  },
+  {
+    "key": "player.open_own_queue",
+    "values": {
+      "ru": "Открыть мою очередь",
+      "en": "Open my queue",
+      "uk": "Відкрити мою чергу",
+      "be": "Адкрыць маю чаргу"
+    }
+  },
+  {
+    "key": "player.open_player",
+    "values": {
+      "ru": "Открыть плеер",
+      "en": "Open Player",
+      "uk": "Відкрити плеєр",
+      "be": "Адкрыць плэер"
+    }
+  },
+  {
+    "key": "player.prev",
+    "values": {
+      "ru": "Перемотать назад",
+      "en": "Rewind",
+      "uk": "Перемотати назад",
+      "be": "Пераматаць назад"
+    }
+  },
+  {
+    "key": "player.queue_empty",
+    "values": {
+      "ru": "Очередь пуста",
+      "en": "Queue is empty",
+      "uk": "Черга порожня",
+      "be": "Чарга пустая"
+    }
+  },
+  {
+    "key": "player.queue_empty_hint",
+    "values": {
+      "ru": "Добавьте треки в очередь или закажите музыку через чат, чтобы начать прослушивание.",
+      "en": "Add tracks to the queue or order music via chat to start listening.",
+      "uk": "Додайте треки до черги або замовте музику через чат, щоб почати слухати.",
+      "be": "Дадайце трэкі ў чаргу або заказвайце музыку праз чат, каб пачаць слухаць."
+    }
+  },
+  {
+    "key": "player.replay",
+    "values": {
+      "ru": "Воспроизвести снова",
+      "en": "Play again",
+      "uk": "Відтворити знову",
+      "be": "Прайграць зноў"
+    }
+  },
+  {
+    "key": "player.resume_offer.close",
+    "values": {
+      "ru": "Закрыть",
+      "en": "Close",
+      "uk": "Закрити",
+      "be": "Закрыць"
+    }
+  },
+  {
+    "key": "player.resume_offer.resume",
+    "values": {
+      "ru": "Вернуться",
+      "en": "Resume",
+      "uk": "Продовжити",
+      "be": "Працягнуць"
+    }
+  },
+  {
+    "key": "player.resume_offer.stopped_at",
+    "values": {
+      "ru": "Остановились на {time}",
+      "en": "Stopped at {time}",
+      "uk": "Зупинено на {time}",
+      "be": "Спынена на {time}"
+    }
+  },
+  {
+    "key": "player.skip_track",
+    "values": {
+      "ru": "Пропустить трек",
+      "en": "Skip track",
+      "uk": "Пропустити трек",
+      "be": "Прапусціць трэк"
+    }
+  },
+  {
+    "key": "player.song",
+    "values": {
+      "ru": "Песня",
+      "en": "Song",
+      "uk": "Пісня",
+      "be": "Песня"
+    }
+  },
+  {
+    "key": "player.song_mode_hint",
+    "values": {
+      "ru": "Аудио и обложка",
+      "en": "Audio & Artwork",
+      "uk": "Аудіо й обкладинка",
+      "be": "Аўдыя і вокладка"
+    }
+  },
+  {
+    "key": "player.speed_tooltip",
+    "values": {
+      "ru": "Скорость воспроизведения",
+      "en": "Playback speed",
+      "uk": "Швидкість відтворення",
+      "be": "Хуткасць прайгравання"
+    }
+  },
+  {
+    "key": "player.speed_tooltip_owner_only",
+    "values": {
+      "ru": "Изменение скорости доступно только владельцу или доверенным лицам",
+      "en": "Speed adjustment is only available to the owner or trusted users",
+      "uk": "Зміна швидкості доступна лише власнику або довіреним користувачам",
+      "be": "Рэгуляванне хуткасці даступна толькі ўладальніку або давераным карыстальнікам"
+    }
+  },
+  {
+    "key": "player.start_playback_hint",
+    "values": {
+      "ru": "Запустите воспроизведение или закажите трек",
+      "en": "Start playback or request a track",
+      "uk": "Почніть відтворення або замовте трек",
+      "be": "Пачніце прайграванне або заказвайце трэк"
+    }
+  },
+  {
+    "key": "player.sync.enable_sound",
+    "values": {
+      "ru": "Включить звук",
+      "en": "Enable sound",
+      "uk": "Увімкнути звук",
+      "be": "Уключыць гук"
+    }
+  },
+  {
+    "key": "player.sync.unlock_hint",
+    "values": {
+      "ru": "Браузер заблокировал автовоспроизведение. Нажмите, чтобы слушать синхронно со стримером.",
+      "en": "Your browser blocked autoplay. Tap to listen in sync with the streamer.",
+      "uk": "Браузер заблокував автовідтворення. Торкніться, щоб слухати синхронно зі стримером.",
+      "be": "Браўзер заблакіраваў аўтапрайграванне. Націсніце, каб слухаць сінхронна са стрымерам."
+    }
+  },
+  {
+    "key": "player.sync.unlock_title",
+    "values": {
+      "ru": "Звук заблокирован",
+      "en": "Sound is blocked",
+      "uk": "Звук заблоковано",
+      "be": "Гук заблакіраваны"
+    }
+  },
+  {
+    "key": "player.title",
+    "values": {
+      "ru": "Мини-плеер",
+      "en": "Mini player",
+      "uk": "Мініплеєр",
+      "be": "Міні-плэер"
+    }
+  },
+  {
+    "key": "player.video",
+    "values": {
+      "ru": "Видео",
+      "en": "Video",
+      "uk": "Відео",
+      "be": "Відэа"
+    }
+  },
+  {
+    "key": "player.video_mode_hint",
+    "values": {
+      "ru": "Видеоклип YouTube",
+      "en": "YouTube Video Clip",
+      "uk": "Відеокліп YouTube",
+      "be": "Відэакліп YouTube"
+    }
+  },
+  {
+    "key": "player.video_unavailable",
+    "values": {
+      "ru": "Видео недоступно для этого трека",
+      "en": "Video unavailable for this track",
+      "uk": "Відео недоступне для цього треку",
+      "be": "Відэа для гэтага трэка недаступнае"
+    }
+  },
+  {
+    "key": "player.volume",
+    "values": {
+      "ru": "Громкость",
+      "en": "Volume",
+      "uk": "Гучність",
+      "be": "Гучнасць"
+    }
+  },
+  {
+    "key": "player.widget_up_next",
+    "values": {
+      "ru": "Далее: {{title}}",
+      "en": "Up next: {{title}}",
+      "uk": "Далі: {{title}}",
+      "be": "Далей: {{title}}"
+    }
+  },
+  {
+    "key": "queue.shuffled",
+    "values": {
+      "ru": "Очередь перемешана",
+      "en": "Queue shuffled",
+      "uk": "Чергу перемішано",
+      "be": "Чарга перамяшана"
+    }
+  },
+  {
+    "key": "track.open_fullscreen_player",
+    "values": {
+      "ru": "Открыть полноэкранный плеер",
+      "en": "Open fullscreen player",
+      "uk": "Відкрити повноекранний плеєр",
+      "be": "Адкрыць поўнаэкранны плэер"
+    }
+  }
+]

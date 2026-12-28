@@ -1,0 +1,452 @@
+[
+  {
+    "key": "track_info.album",
+    "values": {
+      "ru": "Альбом",
+      "en": "Album",
+      "uk": "Альбом",
+      "be": "Альбом"
+    }
+  },
+  {
+    "key": "track_info.artists",
+    "values": {
+      "ru": "Исполнители",
+      "en": "Artists",
+      "uk": "Виконавці",
+      "be": "Выканаўцы"
+    }
+  },
+  {
+    "key": "track_info.comments",
+    "values": {
+      "ru": "Комментарии YouTube",
+      "en": "YouTube comments",
+      "uk": "Коментарі YouTube",
+      "be": "Каментары YouTube"
+    }
+  },
+  {
+    "key": "track_info.community_rating",
+    "values": {
+      "ru": "Оценка сообщества",
+      "en": "Community rating",
+      "uk": "Оцінка спільноти",
+      "be": "Ацэнка супольнасці"
+    }
+  },
+  {
+    "key": "track_info.direct",
+    "values": {
+      "ru": "Ссылка",
+      "en": "Link",
+      "uk": "Посилання",
+      "be": "Спасылка"
+    }
+  },
+  {
+    "key": "track_info.dislikes",
+    "values": {
+      "ru": "Дизлайки YouTube",
+      "en": "YouTube dislikes",
+      "uk": "Невподобання YouTube",
+      "be": "Неўпадабанні YouTube"
+    }
+  },
+  {
+    "key": "track_info.duration",
+    "values": {
+      "ru": "Длительность",
+      "en": "Duration",
+      "uk": "Тривалість",
+      "be": "Працягласць"
+    }
+  },
+  {
+    "key": "track_info.error",
+    "values": {
+      "ru": "Не удалось загрузить дополнительные сведения.",
+      "en": "Could not load additional details.",
+      "uk": "Не вдалося завантажити додаткові відомості.",
+      "be": "Не ўдалося загрузіць дадатковыя звесткі."
+    }
+  },
+  {
+    "key": "track_info.genre_sources",
+    "values": {
+      "ru": "Источники жанров и тегов",
+      "en": "Genre and tag sources",
+      "uk": "Джерела жанрів і тегів",
+      "be": "Крыніцы жанраў і тэгаў"
+    }
+  },
+  {
+    "key": "track_info.genres",
+    "values": {
+      "ru": "Жанры записи",
+      "en": "Recording genres",
+      "uk": "Жанри запису",
+      "be": "Жанры запісу"
+    }
+  },
+  {
+    "key": "track_info.inferred_genres",
+    "values": {
+      "ru": "Возможные жанры исполнителя",
+      "en": "Possible artist genres",
+      "uk": "Можливі жанри виконавця",
+      "be": "Магчымыя жанры выканаўцы"
+    }
+  },
+  {
+    "key": "track_info.likes",
+    "values": {
+      "ru": "Лайки YouTube",
+      "en": "YouTube likes",
+      "uk": "Вподобання YouTube",
+      "be": "Упадабанні YouTube"
+    }
+  },
+  {
+    "key": "track_info.links_hint",
+    "values": {
+      "ru": "«Ссылка» — найденная запись или профиль. «Поиск» — поиск по имени или названию, а не подтверждение наличия трека.",
+      "en": "Link = a found recording or profile. Search = search by name or title, not confirmation of availability.",
+      "uk": "Посилання — знайдений запис або профіль. Пошук — пошук за іменем чи назвою, а не підтвердження наявності.",
+      "be": "Спасылка — знойдзены запіс або профіль. Пошук — пошук па імені ці назве, а не пацвярджэнне наяўнасці."
+    }
+  },
+  {
+    "key": "track_info.loading",
+    "values": {
+      "ru": "Ищем сведения о треке…",
+      "en": "Looking up track details…",
+      "uk": "Шукаємо відомості про трек…",
+      "be": "Шукаем звесткі пра трэк…"
+    }
+  },
+  {
+    "key": "track_info.no_genres",
+    "values": {
+      "ru": "Не удалось определить жанры или теги",
+      "en": "No genres or tags could be identified",
+      "uk": "Не вдалося визначити жанри або теги",
+      "be": "Не ўдалося вызначыць жанры або тэгі"
+    }
+  },
+  {
+    "key": "track_info.platforms",
+    "values": {
+      "ru": "Музыкальные площадки",
+      "en": "Music platforms",
+      "uk": "Музичні платформи",
+      "be": "Музычныя пляцоўкі"
+    }
+  },
+  {
+    "key": "track_info.preview_error",
+    "values": {
+      "ru": "Превью недоступно. Откройте видео на YouTube.",
+      "en": "Preview unavailable. Open the video on YouTube.",
+      "uk": "Прев’ю недоступне. Відкрийте відео на YouTube.",
+      "be": "Прэв’ю недаступнае. Адкрыйце відэа на YouTube."
+    }
+  },
+  {
+    "key": "track_info.preview_loading",
+    "values": {
+      "ru": "Загрузка видеопревью…",
+      "en": "Loading video preview…",
+      "uk": "Завантаження відеопрев’ю…",
+      "be": "Загрузка відэапрэв’ю…"
+    }
+  },
+  {
+    "key": "track_info.rate",
+    "values": {
+      "ru": "Оценить",
+      "en": "Rate",
+      "uk": "Оцінити",
+      "be": "Ацаніць"
+    }
+  },
+  {
+    "key": "track_info.rating_count",
+    "values": {
+      "ru": "{count} оценок",
+      "en": "{count} ratings",
+      "uk": "{count} оцінок",
+      "be": "{count} ацэнак"
+    }
+  },
+  {
+    "key": "track_info.release_date",
+    "values": {
+      "ru": "Дата релиза",
+      "en": "Release date",
+      "uk": "Дата релізу",
+      "be": "Дата рэлізу"
+    }
+  },
+  {
+    "key": "track_info.retry",
+    "values": {
+      "ru": "Повторить",
+      "en": "Retry",
+      "uk": "Повторити",
+      "be": "Паўтарыць"
+    }
+  },
+  {
+    "key": "track_info.role_credit",
+    "values": {
+      "ru": "Участник записи",
+      "en": "Recording credit",
+      "uk": "Учасник запису",
+      "be": "Удзельнік запісу"
+    }
+  },
+  {
+    "key": "track_info.role_featured",
+    "values": {
+      "ru": "Приглашённый исполнитель",
+      "en": "Featured artist",
+      "uk": "Запрошений виконавець",
+      "be": "Запрошаны выканаўца"
+    }
+  },
+  {
+    "key": "track_info.role_primary",
+    "values": {
+      "ru": "Основной исполнитель",
+      "en": "Primary artist",
+      "uk": "Основний виконавець",
+      "be": "Асноўны выканаўца"
+    }
+  },
+  {
+    "key": "track_info.search",
+    "values": {
+      "ru": "Поиск",
+      "en": "Search",
+      "uk": "Пошук",
+      "be": "Пошук"
+    }
+  },
+  {
+    "key": "track_info.sources",
+    "values": {
+      "ru": "Источники",
+      "en": "Sources",
+      "uk": "Джерела",
+      "be": "Крыніцы"
+    }
+  },
+  {
+    "key": "track_info.stats",
+    "values": {
+      "ru": "Статистика",
+      "en": "Statistics",
+      "uk": "Статистика",
+      "be": "Статыстыка"
+    }
+  },
+  {
+    "key": "track_info.stats_hint",
+    "values": {
+      "ru": "Указаны только доступные счётчики. Просмотры видео не равны числу музыкальных прослушиваний.",
+      "en": "Only available counts are shown. Video views are not music streams.",
+      "uk": "Показано лише доступні лічильники. Перегляди відео не дорівнюють кількості музичних прослуховувань.",
+      "be": "Паказаны толькі даступныя лічыльнікі. Прагляды відэа не роўныя колькасці музычных праслухоўванняў."
+    }
+  },
+  {
+    "key": "track_info.streams",
+    "values": {
+      "ru": "Прослушивания на площадках",
+      "en": "Music service streams",
+      "uk": "Прослуховування на платформах",
+      "be": "Праслухоўванні на пляцоўках"
+    }
+  },
+  {
+    "key": "track_info.subscribers",
+    "values": {
+      "ru": "Подписчики канала",
+      "en": "Channel subscribers",
+      "uk": "Підписники каналу",
+      "be": "Падпісчыкі канала"
+    }
+  },
+  {
+    "key": "track_info.tags",
+    "values": {
+      "ru": "Теги записи",
+      "en": "Recording tags",
+      "uk": "Теги запису",
+      "be": "Тэгі запісу"
+    }
+  },
+  {
+    "key": "track_info.title",
+    "values": {
+      "ru": "Информация о треке",
+      "en": "Track information",
+      "uk": "Інформація про трек",
+      "be": "Інфармацыя пра трэк"
+    }
+  },
+  {
+    "key": "track_info.unknown",
+    "values": {
+      "ru": "Нет данных",
+      "en": "Not available",
+      "uk": "Немає даних",
+      "be": "Няма даных"
+    }
+  },
+  {
+    "key": "track_info.upload_date",
+    "values": {
+      "ru": "Дата загрузки",
+      "en": "Upload date",
+      "uk": "Дата завантаження",
+      "be": "Дата загрузкі"
+    }
+  },
+  {
+    "key": "track_info.uploader",
+    "values": {
+      "ru": "Кто загрузил видео",
+      "en": "Video uploader",
+      "uk": "Хто завантажив відео",
+      "be": "Хто загрузіў відэа"
+    }
+  },
+  {
+    "key": "track_info.views",
+    "values": {
+      "ru": "Просмотры YouTube",
+      "en": "YouTube views",
+      "uk": "Перегляди YouTube",
+      "be": "Прагляды YouTube"
+    }
+  },
+  {
+    "key": "track_info.your_rating",
+    "values": {
+      "ru": "Ваша оценка",
+      "en": "Your rating",
+      "uk": "Ваша оцінка",
+      "be": "Ваша ацэнка"
+    }
+  },
+  {
+    "key": "track_rating.average",
+    "values": {
+      "ru": "Средняя оценка {value} на основе {count} голосов",
+      "en": "Average rating {value} from {count} votes",
+      "uk": "Середня оцінка {value}, голосів: {count}",
+      "be": "Сярэдняя ацэнка {value}, галасоў: {count}"
+    }
+  },
+  {
+    "key": "track_rating.comment",
+    "values": {
+      "ru": "Комментарий (необязательно)",
+      "en": "Comment (optional)",
+      "uk": "Коментар (необов’язково)",
+      "be": "Каментарый (неабавязкова)"
+    }
+  },
+  {
+    "key": "track_rating.comments",
+    "values": {
+      "ru": "Отзывы зрителей",
+      "en": "Viewer reviews",
+      "uk": "Відгуки глядачів",
+      "be": "Водгукі гледачоў"
+    }
+  },
+  {
+    "key": "track_rating.remove",
+    "values": {
+      "ru": "Удалить оценку",
+      "en": "Remove rating",
+      "uk": "Видалити оцінку",
+      "be": "Выдаліць ацэнку"
+    }
+  },
+  {
+    "key": "track_rating.sign_in",
+    "values": {
+      "ru": "Войдите в аккаунт, чтобы поставить оценку и оставить комментарий.",
+      "en": "Sign in to rate this track and leave a comment.",
+      "uk": "Увійдіть, щоб оцінити цей трек і залишити коментар.",
+      "be": "Увайдзіце, каб ацаніць гэты трэк і пакінуць каментарый."
+    }
+  },
+  {
+    "key": "track_rating.stars",
+    "values": {
+      "ru": "{count} из 5 звёзд",
+      "en": "{count} out of 5 stars",
+      "uk": "{count} із 5 зірок",
+      "be": "Зорак: {count} з 5"
+    }
+  },
+  {
+    "key": "track_rating.submit",
+    "values": {
+      "ru": "Оценить",
+      "en": "Rate",
+      "uk": "Оцінити",
+      "be": "Ацаніць"
+    }
+  },
+  {
+    "key": "track_rating.title",
+    "values": {
+      "ru": "Оценка трека",
+      "en": "Track rating",
+      "uk": "Оцінка треку",
+      "be": "Ацэнка трэка"
+    }
+  },
+  {
+    "key": "track_rating.update",
+    "values": {
+      "ru": "Обновить оценку",
+      "en": "Update rating",
+      "uk": "Оновити оцінку",
+      "be": "Абнавіць ацэнку"
+    }
+  },
+  {
+    "key": "track_rating.votes",
+    "values": {
+      "ru": "{count} оценок",
+      "en": "{count} ratings",
+      "uk": "Оцінок: {count}",
+      "be": "Ацэнкі: {count}"
+    }
+  },
+  {
+    "key": "track_rating.your_rating",
+    "values": {
+      "ru": "Ваша оценка",
+      "en": "Your rating",
+      "uk": "Ваша оцінка",
+      "be": "Ваша ацэнка"
+    }
+  },
+  {
+    "key": "track.drag_to_reorder",
+    "values": {
+      "ru": "Перетащите, чтобы изменить порядок",
+      "en": "Drag to reorder",
+      "uk": "Перетягніть, щоб змінити порядок",
+      "be": "Перацягніце, каб змяніць парадак"
+    }
+  }
+]

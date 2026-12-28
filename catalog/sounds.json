@@ -1,0 +1,956 @@
+[
+  {
+    "key": "embed.default_module_title",
+    "values": {
+      "ru": "Встраиваемый модуль",
+      "en": "Embedded Module",
+      "uk": "Вбудований модуль",
+      "be": "Убудаваны модуль"
+    }
+  },
+  {
+    "key": "embed.load_error",
+    "values": {
+      "ru": "Ошибка загрузки модуля",
+      "en": "Module Loading Error",
+      "uk": "Помилка завантаження модуля",
+      "be": "Памылка загрузкі модуля"
+    }
+  },
+  {
+    "key": "embed.load_error_desc",
+    "values": {
+      "ru": "Не удалось корректно отобразить {module}. Возможно, произошел сбой сети или компонент выбросил исключение.",
+      "en": "Failed to display {module} properly. A network failure might have occurred or the component threw an exception.",
+      "uk": "Не вдалося правильно відобразити {module}. Можливо, стався збій мережі або виняток у компоненті.",
+      "be": "Не ўдалося правільна паказаць {module}. Магчыма, адбыўся збой сеткі або памылка кампанента."
+    }
+  },
+  {
+    "key": "embed.module",
+    "values": {
+      "ru": "Модуль",
+      "en": "Module",
+      "uk": "Модуль",
+      "be": "Модуль"
+    }
+  },
+  {
+    "key": "embed.reload_module",
+    "values": {
+      "ru": "Обновить модуль",
+      "en": "Reload Module",
+      "uk": "Перезавантажити модуль",
+      "be": "Перазагрузіць модуль"
+    }
+  },
+  {
+    "key": "embed.sounds.add_and_apply",
+    "values": {
+      "ru": "Добавить и применить",
+      "en": "Add and apply",
+      "uk": "Додати й застосувати",
+      "be": "Дадаць і ўжыць"
+    }
+  },
+  {
+    "key": "embed.sounds.audio_required",
+    "values": {
+      "ru": "Пожалуйста, выберите аудио в медиатеке",
+      "en": "Please choose audio from the media library",
+      "uk": "Виберіть аудіо з медіатеки",
+      "be": "Выберыце аўдыя з медыятэкі"
+    }
+  },
+  {
+    "key": "embed.sounds.create_error",
+    "values": {
+      "ru": "Ошибка при создании: {error}",
+      "en": "Failed to create: {error}",
+      "uk": "Не вдалося створити: {error}",
+      "be": "Не ўдалося стварыць: {error}"
+    }
+  },
+  {
+    "key": "embed.sounds.dropzone",
+    "values": {
+      "ru": "Выбрать аудио в медиатеке",
+      "en": "Choose audio from media library",
+      "uk": "Вибрати аудіо з медіатеки",
+      "be": "Выбраць аўдыя з медыятэкі"
+    }
+  },
+  {
+    "key": "embed.sounds.duration_sec",
+    "values": {
+      "ru": "{sec} с",
+      "en": "{sec}s",
+      "uk": "{sec} с",
+      "be": "{sec} с"
+    }
+  },
+  {
+    "key": "embed.sounds.file_replace_hint",
+    "values": {
+      "ru": "{size} KB • Нажмите, чтобы заменить",
+      "en": "{size} KB • Click to replace",
+      "uk": "{size} КБ • Натисніть, щоб замінити",
+      "be": "{size} КБ • Націсніце для замены"
+    }
+  },
+  {
+    "key": "embed.sounds.formats",
+    "values": {
+      "ru": "Поддерживаются форматы MP3, WAV и OGG",
+      "en": "MP3, WAV and OGG formats are supported",
+      "uk": "Підтримуються формати MP3, WAV та OGG",
+      "be": "Падтрымліваюцца фарматы MP3, WAV і OGG"
+    }
+  },
+  {
+    "key": "embed.sounds.invalid_audio",
+    "values": {
+      "ru": "Пожалуйста, выберите корректный аудиофайл (.mp3, .wav)",
+      "en": "Please choose a valid audio file (.mp3, .wav)",
+      "uk": "Виберіть дійсний аудіофайл (.mp3, .wav)",
+      "be": "Выберыце сапраўдны аўдыяфайл (.mp3, .wav)"
+    }
+  },
+  {
+    "key": "embed.sounds.module_title",
+    "values": {
+      "ru": "Модуль Звуков SOUNDS",
+      "en": "SOUNDS module",
+      "uk": "Модуль SOUNDS",
+      "be": "Модуль SOUNDS"
+    }
+  },
+  {
+    "key": "embed.sounds.my_sounds_hint",
+    "values": {
+      "ru": "Добавляйте аудио через кнопку «Выбрать аудио» выше.",
+      "en": "Add audio using the “Choose audio” button above.",
+      "uk": "Додайте аудіо за допомогою кнопки «Вибрати аудіо» вище.",
+      "be": "Дадайце аўдыя з дапамогай кнопкі «Выбраць аўдыя» вышэй."
+    }
+  },
+  {
+    "key": "embed.sounds.no_saved_sounds",
+    "values": {
+      "ru": "Нет сохраненных звуков",
+      "en": "No saved sounds",
+      "uk": "Немає збережених звуків",
+      "be": "Няма захаваных гукаў"
+    }
+  },
+  {
+    "key": "embed.sounds.nothing_found",
+    "values": {
+      "ru": "Ничего не найдено",
+      "en": "Nothing found",
+      "uk": "Нічого не знайдено",
+      "be": "Нічога не знойдзена"
+    }
+  },
+  {
+    "key": "embed.sounds.nothing_found_hint",
+    "values": {
+      "ru": "Попробуйте ввести другой поисковый запрос или выбрать категорию",
+      "en": "Try another search query or choose a category",
+      "uk": "Спробуйте інший запит або виберіть категорію",
+      "be": "Паспрабуйце іншы пошукавы запыт або выберыце катэгорыю"
+    }
+  },
+  {
+    "key": "embed.sounds.nothing_found_my",
+    "values": {
+      "ru": "Ничего не найдено в моих звуках",
+      "en": "Nothing found in my sounds",
+      "uk": "У моїх звуках нічого не знайдено",
+      "be": "У маіх гуках нічога не знойдзена"
+    }
+  },
+  {
+    "key": "embed.sounds.search_catalog_placeholder",
+    "values": {
+      "ru": "Например: аниме, гейминг, EDM",
+      "en": "E.g.: anime, gaming, EDM",
+      "uk": "Напр.: аніме, ігри, EDM",
+      "be": "Напрыклад: анімэ, гульні, EDM"
+    }
+  },
+  {
+    "key": "embed.sounds.search_label",
+    "values": {
+      "ru": "Поиск звуков",
+      "en": "Search sounds",
+      "uk": "Пошук звуків",
+      "be": "Пошук гукаў"
+    }
+  },
+  {
+    "key": "embed.sounds.search_my_placeholder",
+    "values": {
+      "ru": "Например: бабах",
+      "en": "E.g.: boom",
+      "uk": "Напр.: boom",
+      "be": "Напрыклад: бум"
+    }
+  },
+  {
+    "key": "embed.sounds.select",
+    "values": {
+      "ru": "Выбрать",
+      "en": "Select",
+      "uk": "Вибрати",
+      "be": "Выбраць"
+    }
+  },
+  {
+    "key": "embed.sounds.selected",
+    "values": {
+      "ru": "Выбран",
+      "en": "Selected",
+      "uk": "Вибрано",
+      "be": "Выбрана"
+    }
+  },
+  {
+    "key": "embed.sounds.sound_added",
+    "values": {
+      "ru": "Звук «{title}» успешно добавлен!",
+      "en": "Sound “{title}” added successfully!",
+      "uk": "Звук «{title}» успішно додано!",
+      "be": "Гук «{title}» паспяхова дададзены!"
+    }
+  },
+  {
+    "key": "embed.sounds.sound_created",
+    "values": {
+      "ru": "Звук «{title}» успешно создан!",
+      "en": "Sound “{title}” created successfully!",
+      "uk": "Звук «{title}» успішно створено!",
+      "be": "Гук «{title}» паспяхова створаны!"
+    }
+  },
+  {
+    "key": "embed.sounds.sound_selected",
+    "values": {
+      "ru": "Выбран звук: «{title}»",
+      "en": "Sound selected: “{title}”",
+      "uk": "Вибрано звук: «{title}»",
+      "be": "Выбраны гук: «{title}»"
+    }
+  },
+  {
+    "key": "embed.sounds.sound_title_label",
+    "values": {
+      "ru": "Название звука",
+      "en": "Sound name",
+      "uk": "Назва звуку",
+      "be": "Назва гуку"
+    }
+  },
+  {
+    "key": "embed.sounds.sound_title_placeholder",
+    "values": {
+      "ru": "Например: Бабах",
+      "en": "E.g.: Boom",
+      "uk": "Напр.: Boom",
+      "be": "Напрыклад: Бум"
+    }
+  },
+  {
+    "key": "embed.sounds.title_required",
+    "values": {
+      "ru": "Пожалуйста, введите название звука",
+      "en": "Please enter a sound name",
+      "uk": "Введіть назву звуку",
+      "be": "Увядзіце назву гуку"
+    }
+  },
+  {
+    "key": "embed.sounds.upload_badge",
+    "values": {
+      "ru": "Медиатека",
+      "en": "Media library",
+      "uk": "Медіатека",
+      "be": "Медыятэка"
+    }
+  },
+  {
+    "key": "embed.sounds.upload_mp3",
+    "values": {
+      "ru": "Выбрать аудио",
+      "en": "Choose audio",
+      "uk": "Вибрати аудіо",
+      "be": "Выбраць аўдыя"
+    }
+  },
+  {
+    "key": "embed.sounds.upload_subtitle",
+    "values": {
+      "ru": "Создайте новый звуковой эффект для вашей коллекции",
+      "en": "Create a new sound effect for your collection",
+      "uk": "Створіть новий звуковий ефект для своєї колекції",
+      "be": "Стварыце новы гукавы эфект для сваёй калекцыі"
+    }
+  },
+  {
+    "key": "embed.sounds.upload_title",
+    "values": {
+      "ru": "Добавить звук в маркет",
+      "en": "Add a sound to the market",
+      "uk": "Додати звук до маркетплейсу",
+      "be": "Дадаць гук у каталог"
+    }
+  },
+  {
+    "key": "fields.catalog_search",
+    "values": {
+      "ru": "Поиск в каталоге",
+      "en": "Search catalog",
+      "uk": "Пошук у каталозі",
+      "be": "Пошук у каталогу"
+    }
+  },
+  {
+    "key": "fields.catalog_search_placeholder",
+    "values": {
+      "ru": "Например: аплодисменты",
+      "en": "E.g.: applause",
+      "uk": "Напр.: оплески",
+      "be": "Напрыклад: апладысменты"
+    }
+  },
+  {
+    "key": "modals.sound_market.tabs.add_sound",
+    "values": {
+      "ru": "Добавить звук",
+      "en": "Add sound",
+      "uk": "Додати звук",
+      "be": "Дадаць гук"
+    }
+  },
+  {
+    "key": "modals.sound_market.tabs.sounds",
+    "values": {
+      "ru": "Звуки",
+      "en": "Sounds",
+      "uk": "Звуки",
+      "be": "Гукі"
+    }
+  },
+  {
+    "key": "page_titles.sounds_studio",
+    "values": {
+      "ru": "Студия звуков",
+      "en": "Sounds Studio",
+      "uk": "Студія звуків",
+      "be": "Гукавая студыя"
+    }
+  },
+  {
+    "key": "sounds.access_denied",
+    "values": {
+      "ru": "Доступ запрещен",
+      "en": "Access Denied",
+      "uk": "Доступ заборонено",
+      "be": "Доступ забаронены"
+    }
+  },
+  {
+    "key": "sounds.access_denied_desc",
+    "values": {
+      "ru": "Студия звуков @{channel} доступна только владельцу канала и коллаборационистам (белый список).",
+      "en": "Sound studio @{channel} is only accessible to channel owner and collaborators (whitelist).",
+      "uk": "Студія звуків @{channel} доступна лише власнику каналу та співавторам (білий список).",
+      "be": "Гукавая студыя @{channel} даступная толькі ўладальніку канала і сааўтарам (белы спіс)."
+    }
+  },
+  {
+    "key": "sounds.button.download_mp3",
+    "values": {
+      "ru": "Скачать MP3",
+      "en": "Download MP3",
+      "uk": "Завантажити MP3",
+      "be": "Спампаваць MP3"
+    }
+  },
+  {
+    "key": "sounds.button.in_favorites",
+    "values": {
+      "ru": "В избранном",
+      "en": "In favorites",
+      "uk": "В обраному",
+      "be": "У абраным"
+    }
+  },
+  {
+    "key": "sounds.button.listen",
+    "values": {
+      "ru": "Слушать",
+      "en": "Listen",
+      "uk": "Прослухати",
+      "be": "Праслухаць"
+    }
+  },
+  {
+    "key": "sounds.button.stop",
+    "values": {
+      "ru": "Остановить",
+      "en": "Stop",
+      "uk": "Зупинити",
+      "be": "Спыніць"
+    }
+  },
+  {
+    "key": "sounds.drawer.catalog",
+    "values": {
+      "ru": "Каталог звуков",
+      "en": "Sounds catalog",
+      "uk": "Каталог звуків",
+      "be": "Каталог гукаў"
+    }
+  },
+  {
+    "key": "sounds.drawer.create",
+    "values": {
+      "ru": "Создание",
+      "en": "Create",
+      "uk": "Створити",
+      "be": "Стварыць"
+    }
+  },
+  {
+    "key": "sounds.drawer.embed_widget",
+    "values": {
+      "ru": "Виджет звуков",
+      "en": "Sounds widget",
+      "uk": "Віджет звуків",
+      "be": "Віджэт гукаў"
+    }
+  },
+  {
+    "key": "sounds.drawer.favorites",
+    "values": {
+      "ru": "Избранное",
+      "en": "Favorites",
+      "uk": "Обране",
+      "be": "Абранае"
+    }
+  },
+  {
+    "key": "sounds.drawer.my_sounds",
+    "values": {
+      "ru": "Мои звуки",
+      "en": "My sounds",
+      "uk": "Мої звуки",
+      "be": "Мае гукі"
+    }
+  },
+  {
+    "key": "sounds.drawer.title",
+    "values": {
+      "ru": "Звуки",
+      "en": "Sounds",
+      "uk": "Звуки",
+      "be": "Гукі"
+    }
+  },
+  {
+    "key": "sounds.drawer.upload",
+    "values": {
+      "ru": "Загрузить звук",
+      "en": "Upload sound",
+      "uk": "Завантажити звук",
+      "be": "Загрузіць гук"
+    }
+  },
+  {
+    "key": "sounds.header.mute",
+    "values": {
+      "ru": "Выключить звук",
+      "en": "Mute",
+      "uk": "Вимкнути звук",
+      "be": "Выключыць гук"
+    }
+  },
+  {
+    "key": "sounds.header.unmute",
+    "values": {
+      "ru": "Включить звук",
+      "en": "Unmute",
+      "uk": "Увімкнути звук",
+      "be": "Уключыць гук"
+    }
+  },
+  {
+    "key": "sounds.library.clear_search",
+    "values": {
+      "ru": "Очистить поиск",
+      "en": "Clear search",
+      "uk": "Очистити пошук",
+      "be": "Ачысціць пошук"
+    }
+  },
+  {
+    "key": "sounds.library.copy_link",
+    "values": {
+      "ru": "Скопировать ссылку",
+      "en": "Copy link",
+      "uk": "Копіювати посилання",
+      "be": "Скапіраваць спасылку"
+    }
+  },
+  {
+    "key": "sounds.library.deleted",
+    "values": {
+      "ru": "Звук «{title}» удалён",
+      "en": "Deleted “{title}”",
+      "uk": "Видалено «{title}»",
+      "be": "Выдалена «{title}»"
+    }
+  },
+  {
+    "key": "sounds.library.edit_title",
+    "values": {
+      "ru": "Редактировать звук",
+      "en": "Edit sound",
+      "uk": "Редагувати звук",
+      "be": "Рэдагаваць гук"
+    }
+  },
+  {
+    "key": "sounds.library.empty_recent_title",
+    "values": {
+      "ru": "Вы ещё ничего не слушали",
+      "en": "Nothing played yet",
+      "uk": "Ще нічого не відтворено",
+      "be": "Пакуль нічога не прайгравалася"
+    }
+  },
+  {
+    "key": "sounds.library.empty_search_desc",
+    "values": {
+      "ru": "Попробуйте другое название",
+      "en": "Try a different title",
+      "uk": "Спробуйте іншу назву",
+      "be": "Паспрабуйце іншую назву"
+    }
+  },
+  {
+    "key": "sounds.library.empty_search_title",
+    "values": {
+      "ru": "Ничего не найдено",
+      "en": "No matches",
+      "uk": "Немає збігів",
+      "be": "Няма супадзенняў"
+    }
+  },
+  {
+    "key": "sounds.library.facet_all",
+    "values": {
+      "ru": "Все",
+      "en": "All",
+      "uk": "Усі",
+      "be": "Усе"
+    }
+  },
+  {
+    "key": "sounds.library.facet_favorites",
+    "values": {
+      "ru": "Избранное",
+      "en": "Favorites",
+      "uk": "Обране",
+      "be": "Абранае"
+    }
+  },
+  {
+    "key": "sounds.library.facet_mine",
+    "values": {
+      "ru": "Мои",
+      "en": "Mine",
+      "uk": "Мої",
+      "be": "Мае"
+    }
+  },
+  {
+    "key": "sounds.library.facet_recent",
+    "values": {
+      "ru": "Недавние",
+      "en": "Recent",
+      "uk": "Нещодавні",
+      "be": "Нядаўнія"
+    }
+  },
+  {
+    "key": "sounds.library.field_title",
+    "values": {
+      "ru": "Название",
+      "en": "Title",
+      "uk": "Назва",
+      "be": "Назва"
+    }
+  },
+  {
+    "key": "sounds.library.field_volume",
+    "values": {
+      "ru": "Громкость",
+      "en": "Volume",
+      "uk": "Гучність",
+      "be": "Гучнасць"
+    }
+  },
+  {
+    "key": "sounds.library.link_copied",
+    "values": {
+      "ru": "Ссылка на звук скопирована",
+      "en": "Sound link copied",
+      "uk": "Посилання на звук скопійовано",
+      "be": "Спасылка на гук скапіравана"
+    }
+  },
+  {
+    "key": "sounds.library.more_actions",
+    "values": {
+      "ru": "Ещё действия",
+      "en": "More actions",
+      "uk": "Більше дій",
+      "be": "Іншыя дзеянні"
+    }
+  },
+  {
+    "key": "sounds.library.own_sound",
+    "values": {
+      "ru": "Мой звук",
+      "en": "My sound",
+      "uk": "Мій звук",
+      "be": "Мой гук"
+    }
+  },
+  {
+    "key": "sounds.library.removed_from_favorites",
+    "values": {
+      "ru": "«{title}» удалён из избранного",
+      "en": "Removed “{title}” from favorites",
+      "uk": "«{title}» видалено з обраного",
+      "be": "«{title}» выдалены з абранага"
+    }
+  },
+  {
+    "key": "sounds.library.saved",
+    "values": {
+      "ru": "Изменения сохранены",
+      "en": "Changes saved",
+      "uk": "Зміни збережено",
+      "be": "Змяненні захаваны"
+    }
+  },
+  {
+    "key": "sounds.library.search_my_placeholder",
+    "values": {
+      "ru": "Поиск по названию",
+      "en": "Search by title",
+      "uk": "Пошук за назвою",
+      "be": "Пошук па назве"
+    }
+  },
+  {
+    "key": "sounds.library.sort_duration",
+    "values": {
+      "ru": "По длительности",
+      "en": "By duration",
+      "uk": "За тривалістю",
+      "be": "Па працягласці"
+    }
+  },
+  {
+    "key": "sounds.library.sort_label",
+    "values": {
+      "ru": "Сортировка",
+      "en": "Sort",
+      "uk": "Сортування",
+      "be": "Сартаванне"
+    }
+  },
+  {
+    "key": "sounds.library.sort_newest",
+    "values": {
+      "ru": "Сначала новые",
+      "en": "Newest first",
+      "uk": "Спочатку нові",
+      "be": "Спачатку новыя"
+    }
+  },
+  {
+    "key": "sounds.library.sort_title",
+    "values": {
+      "ru": "По названию",
+      "en": "By title",
+      "uk": "За назвою",
+      "be": "Па назве"
+    }
+  },
+  {
+    "key": "sounds.library.view_grid",
+    "values": {
+      "ru": "Показать сеткой",
+      "en": "Grid view",
+      "uk": "Плитка",
+      "be": "Сетка"
+    }
+  },
+  {
+    "key": "sounds.library.view_list",
+    "values": {
+      "ru": "Показать списком",
+      "en": "List view",
+      "uk": "Список",
+      "be": "Спіс"
+    }
+  },
+  {
+    "key": "sounds.library.volume_meta",
+    "values": {
+      "ru": "Громкость {value}%",
+      "en": "Volume {value}%",
+      "uk": "Гучність {value}%",
+      "be": "Гучнасць {value}%"
+    }
+  },
+  {
+    "key": "sounds.login_required",
+    "values": {
+      "ru": "Для доступа к студии звуков требуется авторизация через Twitch.",
+      "en": "Twitch authorization is required to access the sound studio.",
+      "uk": "Для доступу до студії звуків потрібна авторизація через Twitch.",
+      "be": "Для доступу да гукавой студыі патрэбна аўтарызацыя праз Twitch."
+    }
+  },
+  {
+    "key": "sounds.studio.add_to_favorites",
+    "values": {
+      "ru": "В избранное",
+      "en": "Add to Favorites",
+      "uk": "Додати до обраного",
+      "be": "Дадаць у абранае"
+    }
+  },
+  {
+    "key": "sounds.studio.delete_confirm",
+    "values": {
+      "ru": "Вы уверены, что хотите удалить этот звук?",
+      "en": "Are you sure you want to remove this sound?",
+      "uk": "Ви впевнені, що хочете видалити цей звук?",
+      "be": "Сапраўды выдаліць гэты гук?"
+    }
+  },
+  {
+    "key": "sounds.studio.delete_title",
+    "values": {
+      "ru": "Удалить звук",
+      "en": "Delete Sound",
+      "uk": "Видалити звук",
+      "be": "Выдаліць гук"
+    }
+  },
+  {
+    "key": "sounds.studio.empty_catalog",
+    "values": {
+      "ru": "Ничего не найдено по вашему запросу",
+      "en": "No sounds matched your query",
+      "uk": "За вашим запитом звуків не знайдено",
+      "be": "Па вашым запыце гукі не знойдзены"
+    }
+  },
+  {
+    "key": "sounds.studio.empty_soundboard",
+    "values": {
+      "ru": "В этой категории пока нет звуков. Добавьте свои или выберите из каталога!",
+      "en": "No sounds found in this view. Upload your own or add from catalog!",
+      "uk": "У цьому розділі звуків не знайдено. Завантажте власні або додайте з каталогу!",
+      "be": "Тут няма гукаў. Загрузіце свае або дадайце з каталога!"
+    }
+  },
+  {
+    "key": "sounds.studio.empty_soundboard_desc",
+    "values": {
+      "ru": "Добавьте свой собственный звук или выберите из каталога Sounds",
+      "en": "Upload a custom sound or pick from Sounds catalog",
+      "uk": "Завантажте власний звук або виберіть із каталогу звуків",
+      "be": "Загрузіце ўласны гук або выберыце яго ў каталогу гукаў"
+    }
+  },
+  {
+    "key": "sounds.studio.remove_from_favorites",
+    "values": {
+      "ru": "Удалить из избранного",
+      "en": "Remove from Favorites",
+      "uk": "Видалити з обраного",
+      "be": "Выдаліць з абранага"
+    }
+  },
+  {
+    "key": "sounds.studio.results_title",
+    "values": {
+      "ru": "Результаты",
+      "en": "Results",
+      "uk": "Результати",
+      "be": "Вынікі"
+    }
+  },
+  {
+    "key": "sounds.studio.search_hint",
+    "values": {
+      "ru": "Попробуйте другое ключевое слово",
+      "en": "Try another keyword",
+      "uk": "Спробуйте інше ключове слово",
+      "be": "Паспрабуйце іншае ключавое слова"
+    }
+  },
+  {
+    "key": "sounds.studio.test_play",
+    "values": {
+      "ru": "Прослушать звук",
+      "en": "Preview Sound",
+      "uk": "Прослухати звук",
+      "be": "Праслухаць гук"
+    }
+  },
+  {
+    "key": "sounds.studio.test_stop",
+    "values": {
+      "ru": "Остановить тест",
+      "en": "Stop Preview",
+      "uk": "Зупинити прослуховування",
+      "be": "Спыніць праслухоўванне"
+    }
+  },
+  {
+    "key": "sounds.studio.trending_title",
+    "values": {
+      "ru": "В тренде",
+      "en": "Trending",
+      "uk": "Популярне",
+      "be": "Папулярнае"
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.audio_required",
+    "values": {
+      "ru": "Пожалуйста, выберите аудио в медиатеке",
+      "en": "Please choose audio from the media library",
+      "uk": "Виберіть аудіо з медіатеки",
+      "be": "Выберыце аўдыя з медыятэкі"
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.cancel",
+    "values": {
+      "ru": "Отмена",
+      "en": "Cancel",
+      "uk": "Скасувати",
+      "be": "Скасаваць"
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.dropzone_hint",
+    "values": {
+      "ru": "MP3, WAV или OGG до 5 МБ и длительностью до 10 секунд",
+      "en": "MP3, WAV or OGG up to 5 MB and 10 seconds long",
+      "uk": "MP3, WAV або OGG до 5 МБ і тривалістю до 10 секунд",
+      "be": "MP3, WAV або OGG да 5 МБ і працягласцю да 10 секунд"
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.dropzone_title",
+    "values": {
+      "ru": "Выбрать аудио в медиатеке",
+      "en": "Choose audio from media library",
+      "uk": "Вибрати аудіо з медіатеки",
+      "be": "Выбраць аўдыя з медыятэкі"
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.duration_exceeded",
+    "values": {
+      "ru": "Максимальная длительность звука – 10 секунд",
+      "en": "Maximum sound duration is 10 seconds",
+      "uk": "Максимальна тривалість звуку – 10 секунд",
+      "be": "Максімальная працягласць гуку – 10 секунд"
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.or_direct_url",
+    "values": {
+      "ru": "Или прямая ссылка на аудио:",
+      "en": "Or direct audio stream link:",
+      "uk": "Або пряме посилання на аудіопотік:",
+      "be": "Або прамая спасылка на аўдыяпаток:"
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.save",
+    "values": {
+      "ru": "Сохранить в Soundboard",
+      "en": "Save to Soundboard",
+      "uk": "Зберегти на звуковій панелі",
+      "be": "Захаваць на гукавой панэлі"
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.size_exceeded",
+    "values": {
+      "ru": "Размер файла не должен превышать 5 МБ",
+      "en": "File size must not exceed 5 MB",
+      "uk": "Розмір файлу не має перевищувати 5 МБ",
+      "be": "Памер файла не павінен перавышаць 5 МБ"
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.sound_title",
+    "values": {
+      "ru": "Название звука:",
+      "en": "Sound Title:",
+      "uk": "Назва звуку:",
+      "be": "Назва гуку:"
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.subtitle",
+    "values": {
+      "ru": "Выберите аудио в медиатеке или добавьте туда новый файл",
+      "en": "Choose audio from the media library or add a new file there",
+      "uk": "Виберіть аудіо з медіатеки або додайте туди новий файл",
+      "be": "Выберыце аўдыя з медыятэкі або дадайце туды новы файл"
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.title",
+    "values": {
+      "ru": "Добавить собственный звук",
+      "en": "Add Custom Sound",
+      "uk": "Додати власний звук",
+      "be": "Дадаць уласны гук"
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.title_placeholder",
+    "values": {
+      "ru": "Например: Звуковой сигнал, Бабах...",
+      "en": "e.g. Golden Experience, Boom...",
+      "uk": "Напр.: Golden Experience, Boom…",
+      "be": "Напрыклад: Golden Experience, Бум..."
+    }
+  },
+  {
+    "key": "sounds.studio.upload_modal.title_required",
+    "values": {
+      "ru": "Пожалуйста, укажите название звука",
+      "en": "Please enter a sound title",
+      "uk": "Введіть назву звуку",
+      "be": "Увядзіце назву гуку"
+    }
+  }
+]

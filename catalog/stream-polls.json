@@ -1,0 +1,947 @@
+[
+  {
+    "key": "stream_polls.add_choice",
+    "values": {
+      "ru": "Добавить вариант",
+      "en": "Add option",
+      "uk": "Додати варіант",
+      "be": "Дадаць варыянт"
+    }
+  },
+  {
+    "key": "stream_polls.already_open",
+    "values": {
+      "ru": "Сначала заверши текущее голосование.",
+      "en": "End the current poll first.",
+      "uk": "Спочатку завершіть поточне опитування.",
+      "be": "Спачатку скончыце бягучае апытанне."
+    }
+  },
+  {
+    "key": "stream_polls.bot_unavailable",
+    "values": {
+      "ru": "Бот Sharpy не может подключиться к вашему Twitch-чату. Включите подключение бота в настройках канала.",
+      "en": "The Sharpy bot cannot join your Twitch chat. Enable bot joining in channel settings.",
+      "uk": "Бот Sharpy не може приєднатися до вашого чату Twitch. Дозвольте підключення бота в налаштуваннях каналу.",
+      "be": "Бот Sharpy не можа далучыцца да вашага чата Twitch. Дазвольце далучэнне бота ў наладах канала."
+    }
+  },
+  {
+    "key": "stream_polls.chat_vote_hint",
+    "values": {
+      "ru": "Голосуй: {command} 1, {command} 2 и т. д.",
+      "en": "Vote with {command} 1, {command} 2, etc.",
+      "uk": "Голосуйте за допомогою {command} 1, {command} 2 тощо.",
+      "be": "Галасуйце камандамі {command} 1, {command} 2 і г. д."
+    }
+  },
+  {
+    "key": "stream_polls.choices",
+    "values": {
+      "ru": "Варианты ответа",
+      "en": "Answers",
+      "uk": "Відповіді",
+      "be": "Адказы"
+    }
+  },
+  {
+    "key": "stream_polls.close_editor",
+    "values": {
+      "ru": "Закрыть редактор",
+      "en": "Close editor",
+      "uk": "Закрити редактор",
+      "be": "Закрыць рэдактар"
+    }
+  },
+  {
+    "key": "stream_polls.closed_recent",
+    "values": {
+      "ru": "Последнее голосование",
+      "en": "Previous poll",
+      "uk": "Попереднє опитування",
+      "be": "Папярэдняе апытанне"
+    }
+  },
+  {
+    "key": "stream_polls.command",
+    "values": {
+      "ru": "Команда чата",
+      "en": "Chat command",
+      "uk": "Команда чату",
+      "be": "Каманда чата"
+    }
+  },
+  {
+    "key": "stream_polls.command_conflict",
+    "values": {
+      "ru": "Эта команда уже используется музыкальным ботом. Выберите другую команду голосования.",
+      "en": "This command is already used by the music bot. Choose another poll command.",
+      "uk": "Цю команду вже використовує музичний бот. Виберіть іншу команду опитування.",
+      "be": "Гэтая каманда ўжо выкарыстоўваецца музычным ботам. Выберыце іншую каманду апытання."
+    }
+  },
+  {
+    "key": "stream_polls.command_hint",
+    "values": {
+      "ru": "Например: !vote 1 или !голос 2. Один голос на Twitch-аккаунт.",
+      "en": "For example: !vote 1 or !голос 2. One vote per Twitch account.",
+      "uk": "Наприклад: !vote 1 або !голос 2. Один голос на обліковий запис Twitch.",
+      "be": "Напрыклад: !vote 1 або !голос 2. Адзін голас на ўліковы запіс Twitch."
+    }
+  },
+  {
+    "key": "stream_polls.content_kind",
+    "values": {
+      "ru": "Тип голосования",
+      "en": "Poll type",
+      "uk": "Тип опитування",
+      "be": "Тып апытання"
+    }
+  },
+  {
+    "key": "stream_polls.copied",
+    "values": {
+      "ru": "Скопировано в буфер обмена",
+      "en": "Copied to clipboard",
+      "uk": "Скопійовано до буфера обміну",
+      "be": "Скапіравана ў буфер абмену"
+    }
+  },
+  {
+    "key": "stream_polls.copy",
+    "values": {
+      "ru": "Скопировать ссылку",
+      "en": "Copy link",
+      "uk": "Копіювати посилання",
+      "be": "Скапіраваць спасылку"
+    }
+  },
+  {
+    "key": "stream_polls.copy_chat_announcement",
+    "values": {
+      "ru": "Скопировать сообщение для чата",
+      "en": "Copy chat announcement",
+      "uk": "Копіювати оголошення для чату",
+      "be": "Скапіраваць аб'яву для чата"
+    }
+  },
+  {
+    "key": "stream_polls.copy_failed",
+    "values": {
+      "ru": "Не удалось скопировать текст.",
+      "en": "Could not copy to clipboard.",
+      "uk": "Не вдалося скопіювати до буфера обміну.",
+      "be": "Не ўдалося скапіраваць у буфер абмену."
+    }
+  },
+  {
+    "key": "stream_polls.copy_winner",
+    "values": {
+      "ru": "Скопировать победителя",
+      "en": "Copy winner",
+      "uk": "Копіювати переможця",
+      "be": "Скапіраваць пераможцу"
+    }
+  },
+  {
+    "key": "stream_polls.countdown",
+    "values": {
+      "ru": "До окончания",
+      "en": "Time remaining",
+      "uk": "Залишок часу",
+      "be": "Час, які застаўся"
+    }
+  },
+  {
+    "key": "stream_polls.daily_limit",
+    "values": {
+      "ru": "Слишком много голосований за сутки.",
+      "en": "Too many polls in one day.",
+      "uk": "Забагато опитувань за один день.",
+      "be": "Занадта шмат апытанняў за адзін дзень."
+    }
+  },
+  {
+    "key": "stream_polls.dashboard_sections",
+    "values": {
+      "ru": "Разделы голосований",
+      "en": "Poll sections",
+      "uk": "Розділи опитування",
+      "be": "Раздзелы апытанняў"
+    }
+  },
+  {
+    "key": "stream_polls.draft_preview",
+    "values": {
+      "ru": "Предпросмотр голосования",
+      "en": "Poll preview",
+      "uk": "Попередній перегляд опитування",
+      "be": "Папярэдні прагляд апытання"
+    }
+  },
+  {
+    "key": "stream_polls.duration",
+    "values": {
+      "ru": "Продолжительность",
+      "en": "Duration",
+      "uk": "Тривалість",
+      "be": "Працягласць"
+    }
+  },
+  {
+    "key": "stream_polls.empty_hint",
+    "values": {
+      "ru": "Создай голосование, чтобы зрители могли выбрать вариант в чате.",
+      "en": "Create a poll so viewers can choose an option in chat.",
+      "uk": "Створіть опитування, щоб глядачі могли вибрати варіант у чаті.",
+      "be": "Стварыце апытанне, каб гледачы маглі выбраць варыянт у чаце."
+    }
+  },
+  {
+    "key": "stream_polls.error",
+    "values": {
+      "ru": "Не удалось выполнить действие. Попробуйте ещё раз.",
+      "en": "Couldn't perform this action. Please try again.",
+      "uk": "Не вдалося виконати дію. Спробуйте ще раз.",
+      "be": "Не ўдалося выканаць дзеянне. Паўтарыце спробу."
+    }
+  },
+  {
+    "key": "stream_polls.export_csv",
+    "values": {
+      "ru": "Экспорт CSV",
+      "en": "Export CSV",
+      "uk": "Експорт CSV",
+      "be": "Экспарт CSV"
+    }
+  },
+  {
+    "key": "stream_polls.extend_one",
+    "values": {
+      "ru": "+1 мин.",
+      "en": "+1 min",
+      "uk": "+1 хв",
+      "be": "+1 хв"
+    }
+  },
+  {
+    "key": "stream_polls.extend_three",
+    "values": {
+      "ru": "+3 мин.",
+      "en": "+3 min",
+      "uk": "+3 хв",
+      "be": "+3 хв"
+    }
+  },
+  {
+    "key": "stream_polls.finished",
+    "values": {
+      "ru": "Завершено",
+      "en": "Finished",
+      "uk": "Завершено",
+      "be": "Скончана"
+    }
+  },
+  {
+    "key": "stream_polls.game_details",
+    "values": {
+      "ru": "Об игре",
+      "en": "Game details",
+      "uk": "Відомості про гру",
+      "be": "Звесткі пра гульню"
+    }
+  },
+  {
+    "key": "stream_polls.hide_preview",
+    "values": {
+      "ru": "Закрыть предпросмотр",
+      "en": "Close preview",
+      "uk": "Закрити попередній перегляд",
+      "be": "Закрыць папярэдні прагляд"
+    }
+  },
+  {
+    "key": "stream_polls.history",
+    "values": {
+      "ru": "История",
+      "en": "History",
+      "uk": "Історія",
+      "be": "Гісторыя"
+    }
+  },
+  {
+    "key": "stream_polls.invalid",
+    "values": {
+      "ru": "Укажи вопрос и 2–6 разных вариантов ответа.",
+      "en": "Enter a question and 2–6 distinct answers.",
+      "uk": "Введіть запитання та 2–6 різних відповідей.",
+      "be": "Увядзіце пытанне і 2–6 розных адказаў."
+    }
+  },
+  {
+    "key": "stream_polls.kind_game",
+    "values": {
+      "ru": "Выбор игры",
+      "en": "Choose a game",
+      "uk": "Вибір гри",
+      "be": "Выбар гульні"
+    }
+  },
+  {
+    "key": "stream_polls.kind_general",
+    "values": {
+      "ru": "Общее",
+      "en": "General",
+      "uk": "Загальне",
+      "be": "Агульнае"
+    }
+  },
+  {
+    "key": "stream_polls.load_more",
+    "values": {
+      "ru": "Показать ещё",
+      "en": "Load more",
+      "uk": "Завантажити ще",
+      "be": "Загрузіць яшчэ"
+    }
+  },
+  {
+    "key": "stream_polls.loading",
+    "values": {
+      "ru": "Загружаем голосования…",
+      "en": "Loading polls…",
+      "uk": "Завантаження опитувань…",
+      "be": "Загрузка апытанняў…"
+    }
+  },
+  {
+    "key": "stream_polls.max_duration",
+    "values": {
+      "ru": "Опрос уже достиг максимальной длительности",
+      "en": "This poll has reached the maximum duration",
+      "uk": "Досягнуто максимальної тривалості опитування",
+      "be": "Апытанне дасягнула максімальнай працягласці"
+    }
+  },
+  {
+    "key": "stream_polls.max_history",
+    "values": {
+      "ru": "Экспорт ограничен 2000 последними голосованиями.",
+      "en": "Exports are limited to the latest 2,000 polls.",
+      "uk": "Експорт обмежено останніми 2000 опитуваннями.",
+      "be": "Экспарт абмежаваны апошнімі 2000 апытаннямі."
+    }
+  },
+  {
+    "key": "stream_polls.minutes",
+    "values": {
+      "ru": "{count} мин.",
+      "en": "{count} min",
+      "uk": "{count} хв",
+      "be": "{count} хв"
+    }
+  },
+  {
+    "key": "stream_polls.mode_both",
+    "values": {
+      "ru": "Сайт и Twitch-чат",
+      "en": "Website and Twitch chat",
+      "uk": "Сайт і чат Twitch",
+      "be": "Сайт і чат Twitch"
+    }
+  },
+  {
+    "key": "stream_polls.mode_chat",
+    "values": {
+      "ru": "Только Twitch-чат",
+      "en": "Twitch chat only",
+      "uk": "Лише чат Twitch",
+      "be": "Толькі чат Twitch"
+    }
+  },
+  {
+    "key": "stream_polls.mode_web",
+    "values": {
+      "ru": "Только сайт",
+      "en": "Website only",
+      "uk": "Лише сайт",
+      "be": "Толькі сайт"
+    }
+  },
+  {
+    "key": "stream_polls.nav",
+    "values": {
+      "ru": "Голосования чата",
+      "en": "Chat polls",
+      "uk": "Опитування в чаті",
+      "be": "Апытанні"
+    }
+  },
+  {
+    "key": "stream_polls.new_poll",
+    "values": {
+      "ru": "Новое голосование",
+      "en": "New poll",
+      "uk": "Нове опитування",
+      "be": "Новае апытанне"
+    }
+  },
+  {
+    "key": "stream_polls.no_history",
+    "values": {
+      "ru": "История голосований пока пуста.",
+      "en": "No past polls yet.",
+      "uk": "Попередніх опитувань поки немає.",
+      "be": "Мінулых апытанняў пакуль няма."
+    }
+  },
+  {
+    "key": "stream_polls.obs_hint",
+    "values": {
+      "ru": "Добавь ссылку в OBS как браузер-источник. Ссылка показывает публичные результаты, без входа в аккаунт.",
+      "en": "Add the link as an OBS Browser Source. It shows public results without requiring sign-in.",
+      "uk": "Додайте посилання в OBS як джерело браузера. Воно показує публічні результати без входу.",
+      "be": "Дадайце спасылку як крыніцу браўзера OBS. Яна паказвае публічныя вынікі без неабходнасці ўваходу."
+    }
+  },
+  {
+    "key": "stream_polls.obs_link",
+    "values": {
+      "ru": "Ссылка для OBS",
+      "en": "OBS link",
+      "uk": "Посилання OBS",
+      "be": "Спасылка OBS"
+    }
+  },
+  {
+    "key": "stream_polls.obs_settings",
+    "values": {
+      "ru": "Настройки OBS",
+      "en": "OBS settings",
+      "uk": "Налаштування OBS",
+      "be": "Налады OBS"
+    }
+  },
+  {
+    "key": "stream_polls.option",
+    "values": {
+      "ru": "Вариант {count}",
+      "en": "Option {count}",
+      "uk": "Варіант {count}",
+      "be": "Варыянт {count}"
+    }
+  },
+  {
+    "key": "stream_polls.overlay_background",
+    "values": {
+      "ru": "Фон",
+      "en": "Background",
+      "uk": "Фон",
+      "be": "Фон"
+    }
+  },
+  {
+    "key": "stream_polls.overlay_bars",
+    "values": {
+      "ru": "Полосы",
+      "en": "Bars",
+      "uk": "Смуги",
+      "be": "Палоскі"
+    }
+  },
+  {
+    "key": "stream_polls.overlay_compact",
+    "values": {
+      "ru": "Компактный",
+      "en": "Compact",
+      "uk": "Компактний",
+      "be": "Кампактная"
+    }
+  },
+  {
+    "key": "stream_polls.overlay_idle",
+    "values": {
+      "ru": "Без опроса",
+      "en": "No active poll",
+      "uk": "Немає активного опитування",
+      "be": "Няма актыўнага апытання"
+    }
+  },
+  {
+    "key": "stream_polls.overlay_idle_hide",
+    "values": {
+      "ru": "Скрыть виджет",
+      "en": "Hide widget",
+      "uk": "Приховати віджет",
+      "be": "Схаваць віджэт"
+    }
+  },
+  {
+    "key": "stream_polls.overlay_idle_show",
+    "values": {
+      "ru": "Показывать ожидание",
+      "en": "Show waiting state",
+      "uk": "Показувати стан очікування",
+      "be": "Паказваць стан чакання"
+    }
+  },
+  {
+    "key": "stream_polls.overlay_layout",
+    "values": {
+      "ru": "Вид",
+      "en": "Layout",
+      "uk": "Макет",
+      "be": "Кампаноўка"
+    }
+  },
+  {
+    "key": "stream_polls.overlay_minimal",
+    "values": {
+      "ru": "Минимальный",
+      "en": "Minimal",
+      "uk": "Мінімальний",
+      "be": "Мінімальная"
+    }
+  },
+  {
+    "key": "stream_polls.overlay_solid",
+    "values": {
+      "ru": "Карточка",
+      "en": "Card",
+      "uk": "Картка",
+      "be": "Картка"
+    }
+  },
+  {
+    "key": "stream_polls.overlay_transparent",
+    "values": {
+      "ru": "Прозрачный",
+      "en": "Transparent",
+      "uk": "Прозорий",
+      "be": "Празрысты"
+    }
+  },
+  {
+    "key": "stream_polls.overview",
+    "values": {
+      "ru": "Текущее",
+      "en": "Current poll",
+      "uk": "Поточне опитування",
+      "be": "Бягучае апытанне"
+    }
+  },
+  {
+    "key": "stream_polls.poll_cover",
+    "values": {
+      "ru": "Обложка голосования",
+      "en": "Poll cover",
+      "uk": "Обкладинка опитування",
+      "be": "Вокладка апытання"
+    }
+  },
+  {
+    "key": "stream_polls.preset_games",
+    "values": {
+      "ru": "Выбор игры",
+      "en": "Choose a game",
+      "uk": "Вибір гри",
+      "be": "Выбар гульні"
+    }
+  },
+  {
+    "key": "stream_polls.preset_movies",
+    "values": {
+      "ru": "Что посмотреть",
+      "en": "What to watch",
+      "uk": "Що дивитися",
+      "be": "Што паглядзець"
+    }
+  },
+  {
+    "key": "stream_polls.preset_no",
+    "values": {
+      "ru": "Нет",
+      "en": "No",
+      "uk": "Ні",
+      "be": "Не"
+    }
+  },
+  {
+    "key": "stream_polls.preset_question_games",
+    "values": {
+      "ru": "Во что сыграть дальше?",
+      "en": "What should we play next?",
+      "uk": "У що зіграємо далі?",
+      "be": "У што пагуляем далей?"
+    }
+  },
+  {
+    "key": "stream_polls.preset_question_movies",
+    "values": {
+      "ru": "Что посмотрим дальше?",
+      "en": "What should we watch next?",
+      "uk": "Що подивимося далі?",
+      "be": "Што паглядзім далей?"
+    }
+  },
+  {
+    "key": "stream_polls.preset_question_yes_no",
+    "values": {
+      "ru": "Поддерживаете идею?",
+      "en": "Do you support this idea?",
+      "uk": "Ви підтримуєте цю ідею?",
+      "be": "Вы падтрымліваеце гэтую ідэю?"
+    }
+  },
+  {
+    "key": "stream_polls.preset_yes",
+    "values": {
+      "ru": "Да",
+      "en": "Yes",
+      "uk": "Так",
+      "be": "Так"
+    }
+  },
+  {
+    "key": "stream_polls.preset_yes_no",
+    "values": {
+      "ru": "Да / Нет",
+      "en": "Yes / No",
+      "uk": "Так / Ні",
+      "be": "Так / Не"
+    }
+  },
+  {
+    "key": "stream_polls.question",
+    "values": {
+      "ru": "Вопрос",
+      "en": "Question",
+      "uk": "Запитання",
+      "be": "Пытанне"
+    }
+  },
+  {
+    "key": "stream_polls.question_placeholder",
+    "values": {
+      "ru": "Во что сыграть дальше?",
+      "en": "What should we play next?",
+      "uk": "У що зіграємо далі?",
+      "be": "У што пагуляем далей?"
+    }
+  },
+  {
+    "key": "stream_polls.quick_actions",
+    "values": {
+      "ru": "Быстрые действия",
+      "en": "Quick actions",
+      "uk": "Швидкі дії",
+      "be": "Хуткія дзеянні"
+    }
+  },
+  {
+    "key": "stream_polls.quick_templates",
+    "values": {
+      "ru": "Быстрые шаблоны",
+      "en": "Quick templates",
+      "uk": "Швидкі шаблони",
+      "be": "Хуткія шаблоны"
+    }
+  },
+  {
+    "key": "stream_polls.remaining",
+    "values": {
+      "ru": "Окончание: {time}",
+      "en": "Ends: {time}",
+      "uk": "Завершення: {time}",
+      "be": "Скончыцца: {time}"
+    }
+  },
+  {
+    "key": "stream_polls.remove_choice",
+    "values": {
+      "ru": "Убрать",
+      "en": "Remove",
+      "uk": "Видалити",
+      "be": "Выдаліць"
+    }
+  },
+  {
+    "key": "stream_polls.results",
+    "values": {
+      "ru": "Результаты",
+      "en": "Results",
+      "uk": "Результати",
+      "be": "Вынікі"
+    }
+  },
+  {
+    "key": "stream_polls.reuse_poll",
+    "values": {
+      "ru": "Повторить с этими вариантами",
+      "en": "Reuse these choices",
+      "uk": "Повторно використати ці варіанти",
+      "be": "Выкарыстаць гэтыя варыянты зноў"
+    }
+  },
+  {
+    "key": "stream_polls.show_preview",
+    "values": {
+      "ru": "Предпросмотр OBS",
+      "en": "Preview OBS",
+      "uk": "Попередній перегляд OBS",
+      "be": "Папярэдні прагляд OBS"
+    }
+  },
+  {
+    "key": "stream_polls.start",
+    "values": {
+      "ru": "Начать голосование",
+      "en": "Start poll",
+      "uk": "Почати опитування",
+      "be": "Пачаць апытанне"
+    }
+  },
+  {
+    "key": "stream_polls.stop",
+    "values": {
+      "ru": "Завершить",
+      "en": "End poll",
+      "uk": "Завершити опитування",
+      "be": "Скончыць апытанне"
+    }
+  },
+  {
+    "key": "stream_polls.subtitle",
+    "values": {
+      "ru": "Зрители голосуют прямо в Twitch — результат сохраняется и появляется в OBS.",
+      "en": "Viewers vote directly in Twitch; results persist and appear in OBS.",
+      "uk": "Глядачі голосують безпосередньо в Twitch; результати зберігаються та відображаються в OBS.",
+      "be": "Гледачы галасуюць непасрэдна ў Twitch; вынікі захоўваюцца і паказваюцца ў OBS."
+    }
+  },
+  {
+    "key": "stream_polls.tied_winner",
+    "values": {
+      "ru": "Ничья",
+      "en": "Tied winner",
+      "uk": "Нічия",
+      "be": "Нічыя"
+    }
+  },
+  {
+    "key": "stream_polls.title",
+    "values": {
+      "ru": "Голосования чата",
+      "en": "Chat polls",
+      "uk": "Опитування в чаті",
+      "be": "Апытанні ў чаце"
+    }
+  },
+  {
+    "key": "stream_polls.total",
+    "values": {
+      "ru": "Всего голосов: {count}",
+      "en": "Total votes: {count}",
+      "uk": "Усього голосів: {count}",
+      "be": "Усяго галасоў: {count}"
+    }
+  },
+  {
+    "key": "stream_polls.visibility",
+    "values": {
+      "ru": "Когда показывать результаты зрителям",
+      "en": "When viewers see results",
+      "uk": "Коли глядачі бачать результати",
+      "be": "Калі гледачы ўбачаць вынікі"
+    }
+  },
+  {
+    "key": "stream_polls.visibility_after_close",
+    "values": {
+      "ru": "Интрига — после завершения",
+      "en": "Suspense — after the poll",
+      "uk": "Інтрига – після опитування",
+      "be": "Інтрыга – пасля апытання"
+    }
+  },
+  {
+    "key": "stream_polls.votes",
+    "values": {
+      "ru": "голосов",
+      "en": "votes",
+      "uk": "голосів",
+      "be": "галасы"
+    }
+  },
+  {
+    "key": "stream_polls.voting_mode",
+    "values": {
+      "ru": "Где принимаются голоса",
+      "en": "Voting channels",
+      "uk": "Канали голосування",
+      "be": "Каналы галасавання"
+    }
+  },
+  {
+    "key": "stream_polls.voting_settings",
+    "values": {
+      "ru": "Правила голосования",
+      "en": "Voting rules",
+      "uk": "Правила голосування",
+      "be": "Правілы галасавання"
+    }
+  },
+  {
+    "key": "stream_polls.web_auth_hint",
+    "values": {
+      "ru": "Войди в аккаунт, чтобы проголосовать.",
+      "en": "Sign in to vote.",
+      "uk": "Увійдіть, щоб проголосувати.",
+      "be": "Увайдзіце, каб прагаласаваць."
+    }
+  },
+  {
+    "key": "stream_polls.web_choose",
+    "values": {
+      "ru": "Выбери один вариант",
+      "en": "Choose one option",
+      "uk": "Виберіть один варіант",
+      "be": "Выберыце адзін варыянт"
+    }
+  },
+  {
+    "key": "stream_polls.web_closed",
+    "values": {
+      "ru": "Голосование завершено",
+      "en": "Poll has ended",
+      "uk": "Опитування завершено",
+      "be": "Апытанне скончана"
+    }
+  },
+  {
+    "key": "stream_polls.web_link",
+    "values": {
+      "ru": "Ссылка для голосования на сайте",
+      "en": "Website voting link",
+      "uk": "Посилання на голосування на сайті",
+      "be": "Спасылка для галасавання на сайце"
+    }
+  },
+  {
+    "key": "stream_polls.web_not_found",
+    "values": {
+      "ru": "Голосование не найдено или не принимает голоса на сайте.",
+      "en": "Poll not found or website voting is unavailable.",
+      "uk": "Опитування не знайдено або голосування на сайті недоступне.",
+      "be": "Апытанне не знойдзена або галасаванне на сайце недаступнае."
+    }
+  },
+  {
+    "key": "stream_polls.web_once",
+    "values": {
+      "ru": "Один голос на Twitch-аккаунт, включая чат. Изменить голос нельзя.",
+      "en": "One vote per Twitch account, including chat. Votes cannot be changed.",
+      "uk": "Один голос на обліковий запис Twitch, зокрема в чаті. Голос не можна змінити.",
+      "be": "Адзін голас на ўліковы запіс Twitch, уключаючы чат. Змяніць голас нельга."
+    }
+  },
+  {
+    "key": "stream_polls.web_only_hint",
+    "values": {
+      "ru": "Бот не нужен. Зрители голосуют со своего аккаунта Sharpy.",
+      "en": "No bot required. Viewers vote using their Sharpy account.",
+      "uk": "Бот не потрібен. Глядачі голосують через обліковий запис Sharpy.",
+      "be": "Бот не патрэбны. Гледачы галасуюць праз свой уліковы запіс Sharpy."
+    }
+  },
+  {
+    "key": "stream_polls.web_retry",
+    "values": {
+      "ru": "Обновить",
+      "en": "Refresh",
+      "uk": "Оновити",
+      "be": "Абнавіць"
+    }
+  },
+  {
+    "key": "stream_polls.web_selected",
+    "values": {
+      "ru": "Твой голос: {option}",
+      "en": "Your vote: {option}",
+      "uk": "Ваш голос: {option}",
+      "be": "Ваш голас: {option}"
+    }
+  },
+  {
+    "key": "stream_polls.web_signin",
+    "values": {
+      "ru": "Войти через Twitch",
+      "en": "Sign in with Twitch",
+      "uk": "Увійти через Twitch",
+      "be": "Увайсці праз Twitch"
+    }
+  },
+  {
+    "key": "stream_polls.web_submit",
+    "values": {
+      "ru": "Проголосовать",
+      "en": "Cast vote",
+      "uk": "Проголосувати",
+      "be": "Прагаласаваць"
+    }
+  },
+  {
+    "key": "stream_polls.web_title",
+    "values": {
+      "ru": "Голосование",
+      "en": "Poll",
+      "uk": "Опитування",
+      "be": "Апытанне"
+    }
+  },
+  {
+    "key": "stream_polls.web_vote_error",
+    "values": {
+      "ru": "Не удалось принять голос. Проверь состояние голосования.",
+      "en": "Could not accept vote. Check the poll status.",
+      "uk": "Не вдалося прийняти голос. Перевірте стан опитування.",
+      "be": "Не ўдалося прыняць голас. Праверце стан апытання."
+    }
+  },
+  {
+    "key": "stream_polls.web_vote_hint",
+    "values": {
+      "ru": "Голосуй на сайте Sharpy.",
+      "en": "Vote on the Sharpy website.",
+      "uk": "Голосуйте на сайті Sharpy.",
+      "be": "Галасуйце на сайце Sharpy."
+    }
+  },
+  {
+    "key": "stream_polls.widget_empty",
+    "values": {
+      "ru": "Ожидаем голосование",
+      "en": "Waiting for a poll",
+      "uk": "Очікування опитування",
+      "be": "Чаканне апытання"
+    }
+  },
+  {
+    "key": "stream_polls.widget_hint",
+    "values": {
+      "ru": "Голосуйте в Twitch-чате",
+      "en": "Vote in Twitch chat",
+      "uk": "Голосуйте в чаті Twitch",
+      "be": "Галасуйце ў чаце Twitch"
+    }
+  },
+  {
+    "key": "stream_polls.winner",
+    "values": {
+      "ru": "Победитель",
+      "en": "Winner",
+      "uk": "Переможець",
+      "be": "Пераможца"
+    }
+  }
+]

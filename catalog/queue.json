@@ -1,0 +1,821 @@
+[
+  {
+    "key": "fields.track_query",
+    "values": {
+      "ru": "Ссылка или название трека",
+      "en": "Track link or name",
+      "uk": "Посилання або назва треку",
+      "be": "Спасылка або назва трэка"
+    }
+  },
+  {
+    "key": "fields.track_search",
+    "values": {
+      "ru": "Поиск треков",
+      "en": "Search tracks",
+      "uk": "Пошук треків",
+      "be": "Пошук трэкаў"
+    }
+  },
+  {
+    "key": "history_page.last_played_track",
+    "values": {
+      "ru": "Последний игравший трек",
+      "en": "Last played track",
+      "uk": "Останній відтворений трек",
+      "be": "Апошні прайграны трэк"
+    }
+  },
+  {
+    "key": "music_recommendations.error",
+    "values": {
+      "ru": "Не удалось получить подборку или добавить трек.",
+      "en": "Couldn't load recommendations or add the track.",
+      "uk": "Не вдалося отримати добірку або додати трек.",
+      "be": "Не ўдалося атрымаць падборку ці дадаць трэк."
+    }
+  },
+  {
+    "key": "queue_insights.leader",
+    "values": {
+      "ru": "Лидер",
+      "en": "Leader",
+      "uk": "Лідер",
+      "be": "Лідар"
+    }
+  },
+  {
+    "key": "queue_insights.no_own_requests",
+    "values": {
+      "ru": "В очереди нет ваших заказов",
+      "en": "You have no requests in the queue",
+      "uk": "У черзі немає ваших замовлень",
+      "be": "У чарзе няма вашых заказаў"
+    }
+  },
+  {
+    "key": "queue_insights.no_requesters",
+    "values": {
+      "ru": "Пока заказов нет",
+      "en": "No requests yet",
+      "uk": "Замовлень поки немає",
+      "be": "Заказаў пакуль няма"
+    }
+  },
+  {
+    "key": "queue_insights.only_own_requests",
+    "values": {
+      "ru": "Только мои заказы",
+      "en": "Only my requests",
+      "uk": "Лише мої замовлення",
+      "be": "Толькі мае заказы"
+    }
+  },
+  {
+    "key": "queue_insights.open_history",
+    "values": {
+      "ru": "Вся история",
+      "en": "All history",
+      "uk": "Уся історія",
+      "be": "Уся гісторыя"
+    }
+  },
+  {
+    "key": "queue_insights.play_track",
+    "values": {
+      "ru": "Трек {title}: действие по клику",
+      "en": "Track {title}: click action",
+      "uk": "Трек {title}: дія за натисканням",
+      "be": "Трэк {title}: дзеянне пры націсканні"
+    }
+  },
+  {
+    "key": "queue_insights.range_label",
+    "values": {
+      "ru": "Период",
+      "en": "Period",
+      "uk": "Період",
+      "be": "Перыяд"
+    }
+  },
+  {
+    "key": "queue_insights.range_month",
+    "values": {
+      "ru": "Месяц",
+      "en": "Month",
+      "uk": "Місяць",
+      "be": "Месяц"
+    }
+  },
+  {
+    "key": "queue_insights.range_now",
+    "values": {
+      "ru": "Сейчас",
+      "en": "Now",
+      "uk": "Зараз",
+      "be": "Зараз"
+    }
+  },
+  {
+    "key": "queue_insights.range_today",
+    "values": {
+      "ru": "Сегодня",
+      "en": "Today",
+      "uk": "Сьогодні",
+      "be": "Сёння"
+    }
+  },
+  {
+    "key": "queue_insights.range_week",
+    "values": {
+      "ru": "Неделя",
+      "en": "Week",
+      "uk": "Тиждень",
+      "be": "Тыдзень"
+    }
+  },
+  {
+    "key": "queue_insights.recently_played",
+    "values": {
+      "ru": "Недавно играли",
+      "en": "Recently played",
+      "uk": "Нещодавно відтворені",
+      "be": "Нядаўна прайграныя"
+    }
+  },
+  {
+    "key": "queue_insights.request_count",
+    "values": {
+      "ru": "Заказов: {count}",
+      "en": "Requests: {count}",
+      "uk": "Замовлень: {count}",
+      "be": "Заказы: {count}"
+    }
+  },
+  {
+    "key": "queue_insights.requester_link",
+    "values": {
+      "ru": "Заказчик {name}",
+      "en": "Requester {name}",
+      "uk": "Замовник {name}",
+      "be": "Заказчык {name}"
+    }
+  },
+  {
+    "key": "queue_insights.show_all",
+    "values": {
+      "ru": "Показать всех ({count})",
+      "en": "Show all ({count})",
+      "uk": "Показати всі ({count})",
+      "be": "Паказаць усе ({count})"
+    }
+  },
+  {
+    "key": "queue_insights.show_all_requests",
+    "values": {
+      "ru": "Показать все заказы",
+      "en": "Show all requests",
+      "uk": "Показати всі замовлення",
+      "be": "Паказаць усе заказы"
+    }
+  },
+  {
+    "key": "queue_insights.show_less",
+    "values": {
+      "ru": "Свернуть",
+      "en": "Show less",
+      "uk": "Показати менше",
+      "be": "Паказаць менш"
+    }
+  },
+  {
+    "key": "queue_insights.show_own_requests",
+    "values": {
+      "ru": "Показать только свои заказы",
+      "en": "Show only your requests",
+      "uk": "Показати лише свої замовлення",
+      "be": "Паказаць толькі свае заказы"
+    }
+  },
+  {
+    "key": "queue_insights.stat_duration",
+    "values": {
+      "ru": "Общее время",
+      "en": "Total time",
+      "uk": "Загальний час",
+      "be": "Агульны час"
+    }
+  },
+  {
+    "key": "queue_insights.stat_finish",
+    "values": {
+      "ru": "Оценка конца очереди",
+      "en": "Estimated queue end",
+      "uk": "Оцінка кінця черги",
+      "be": "Ацэнка канца чаргі"
+    }
+  },
+  {
+    "key": "queue_insights.stat_mine",
+    "values": {
+      "ru": "Ваших заказов",
+      "en": "Your requests",
+      "uk": "Ваші замовлення",
+      "be": "Вашы заказы"
+    }
+  },
+  {
+    "key": "queue_insights.stat_played",
+    "values": {
+      "ru": "Сыграно",
+      "en": "Played",
+      "uk": "Відтворено",
+      "be": "Прайграна"
+    }
+  },
+  {
+    "key": "queue_insights.stat_played_time",
+    "values": {
+      "ru": "Время звучания",
+      "en": "Play time",
+      "uk": "Час відтворення",
+      "be": "Час прайгравання"
+    }
+  },
+  {
+    "key": "queue_insights.stat_requesters",
+    "values": {
+      "ru": "Заказчиков",
+      "en": "Requesters",
+      "uk": "Замовники",
+      "be": "Заказчыкі"
+    }
+  },
+  {
+    "key": "queue_insights.stat_tracks",
+    "values": {
+      "ru": "Треков",
+      "en": "Tracks",
+      "uk": "Треки",
+      "be": "Трэкі"
+    }
+  },
+  {
+    "key": "queue_insights.subtitle",
+    "values": {
+      "ru": "Основные показатели за выбранный период",
+      "en": "Key metrics for the selected period",
+      "uk": "Ключові показники за вибраний період",
+      "be": "Асноўныя паказчыкі за выбраны перыяд"
+    }
+  },
+  {
+    "key": "queue_insights.title",
+    "values": {
+      "ru": "Очередь в цифрах",
+      "en": "Queue at a glance",
+      "uk": "Огляд черги",
+      "be": "Агляд чаргі"
+    }
+  },
+  {
+    "key": "queue_insights.top_requesters",
+    "values": {
+      "ru": "Больше всех заказали",
+      "en": "Top requesters",
+      "uk": "Топ замовників",
+      "be": "Топ заказчыкаў"
+    }
+  },
+  {
+    "key": "queue_insights.top_subtitle",
+    "values": {
+      "ru": "Самые активные заказчики",
+      "en": "Most active requesters",
+      "uk": "Найактивніші замовники",
+      "be": "Найбольш актыўныя заказчыкі"
+    }
+  },
+  {
+    "key": "queue_page.add_queue_to_playlist",
+    "values": {
+      "ru": "Добавить очередь в плейлист",
+      "en": "Add queue to playlist",
+      "uk": "Додати чергу до плейлиста",
+      "be": "Дадаць чаргу ў плэйліст"
+    }
+  },
+  {
+    "key": "queue_page.clear_queue",
+    "values": {
+      "ru": "Очистить очередь",
+      "en": "Clear Queue",
+      "uk": "Очистити чергу",
+      "be": "Ачысціць чаргу"
+    }
+  },
+  {
+    "key": "queue_page.clear_queue_tooltip",
+    "values": {
+      "ru": "Очистить всю текущую очередь",
+      "en": "Clear the entire queue",
+      "uk": "Очистити всю чергу",
+      "be": "Ачысціць усю чаргу"
+    }
+  },
+  {
+    "key": "queue_page.copy_queue_link",
+    "values": {
+      "ru": "Скопировать ссылку на очередь",
+      "en": "Copy queue link",
+      "uk": "Копіювати посилання на чергу",
+      "be": "Скапіраваць спасылку на чаргу"
+    }
+  },
+  {
+    "key": "queue_page.dialog_clear_message",
+    "values": {
+      "ru": "Очистить всю очередь?",
+      "en": "Clear the entire queue?",
+      "uk": "Очистити всю чергу?",
+      "be": "Ачысціць усю чаргу?"
+    }
+  },
+  {
+    "key": "queue_page.dialog_clear_title",
+    "values": {
+      "ru": "Очистка",
+      "en": "Clear Queue",
+      "uk": "Очистити чергу",
+      "be": "Ачысціць чаргу"
+    }
+  },
+  {
+    "key": "queue_page.duration_hours_mins",
+    "values": {
+      "ru": "{hours} ч {mins} мин",
+      "en": "{hours} hr {mins} min",
+      "uk": "{hours} год {mins} хв",
+      "be": "{hours} г {mins} хв"
+    }
+  },
+  {
+    "key": "queue_page.duration_mins",
+    "values": {
+      "ru": "{mins} мин",
+      "en": "{mins} min",
+      "uk": "{mins} хв",
+      "be": "{mins} хв"
+    }
+  },
+  {
+    "key": "queue_page.duration_time",
+    "values": {
+      "ru": "Время: {time} (закончится в {endTime})",
+      "en": "Duration: {time} (ends at {endTime})",
+      "uk": "Тривалість: {time} (до {endTime})",
+      "be": "Працягласць: {time} (заканчэнне а {endTime})"
+    }
+  },
+  {
+    "key": "queue_page.empty_title",
+    "values": {
+      "ru": "Очередь пуста",
+      "en": "The queue is empty",
+      "uk": "Черга порожня",
+      "be": "Чарга пустая"
+    }
+  },
+  {
+    "key": "queue_page.empty_with_history",
+    "values": {
+      "ru": "Очередь пуста, но за сегодня есть история воспроизведения. Вы можете вернуться к предыдущему треку.",
+      "en": "Queue is empty, but there is playback history for today. You can jump back to the previous track.",
+      "uk": "Черга порожня, але є історія відтворення за сьогодні. Ви можете повернутися до попереднього треку.",
+      "be": "Чарга пустая, але ёсць гісторыя прайгравання за сёння. Можна вярнуцца да папярэдняга трэка."
+    }
+  },
+  {
+    "key": "queue_page.eta_autoplay",
+    "values": {
+      "ru": "Автовоспроизведение",
+      "en": "Autoplay",
+      "uk": "Автовідтворення",
+      "be": "Аўтапрайграванне"
+    }
+  },
+  {
+    "key": "queue_page.eta_buffering",
+    "values": {
+      "ru": "Буферизация",
+      "en": "Buffering",
+      "uk": "Буферизація",
+      "be": "Буферызацыя"
+    }
+  },
+  {
+    "key": "queue_page.eta_idle",
+    "values": {
+      "ru": "Ожидает запуска",
+      "en": "Waiting for playback",
+      "uk": "Очікує запуску",
+      "be": "Чакае запуску"
+    }
+  },
+  {
+    "key": "queue_page.eta_looping",
+    "values": {
+      "ru": "Трек на повторе",
+      "en": "Track on repeat",
+      "uk": "Трек на повторі",
+      "be": "Трэк на паўторы"
+    }
+  },
+  {
+    "key": "queue_page.eta_paused",
+    "values": {
+      "ru": "Плеер на паузе",
+      "en": "Player paused",
+      "uk": "Плеєр на паузі",
+      "be": "Плэер на паўзе"
+    }
+  },
+  {
+    "key": "queue_page.eta_unknown",
+    "values": {
+      "ru": "Время неизвестно",
+      "en": "Time unknown",
+      "uk": "Час невідомий",
+      "be": "Час невядомы"
+    }
+  },
+  {
+    "key": "queue_page.in_hours_mins",
+    "values": {
+      "ru": "через ~{hours} ч {mins} мин",
+      "en": "in ~{hours} hr {mins} min",
+      "uk": "приблизно через {hours} год {mins} хв",
+      "be": "праз ~{hours} г {mins} хв"
+    }
+  },
+  {
+    "key": "queue_page.in_mins",
+    "values": {
+      "ru": "через ~{mins} мин",
+      "en": "in ~{mins} min",
+      "uk": "приблизно через {mins} хв",
+      "be": "праз ~{mins} хв"
+    }
+  },
+  {
+    "key": "queue_page.in_secs",
+    "values": {
+      "ru": "через ~{secs} сек",
+      "en": "in ~{secs} sec",
+      "uk": "приблизно через {secs} с",
+      "be": "праз ~{secs} с"
+    }
+  },
+  {
+    "key": "queue_page.jump_to_previous",
+    "values": {
+      "ru": "Вернуться к предыдущему треку",
+      "en": "Jump to Previous Track",
+      "uk": "Перейти до попереднього треку",
+      "be": "Перайсці да папярэдняга трэка"
+    }
+  },
+  {
+    "key": "queue_page.next_in_queue_title",
+    "values": {
+      "ru": "Далее в очереди",
+      "en": "Next in Queue",
+      "uk": "Наступні в черзі",
+      "be": "Наступныя ў чарзе"
+    }
+  },
+  {
+    "key": "queue_page.open_history",
+    "values": {
+      "ru": "Открыть историю",
+      "en": "Open history",
+      "uk": "Відкрити історію",
+      "be": "Адкрыць гісторыю"
+    }
+  },
+  {
+    "key": "queue_page.open_liked",
+    "values": {
+      "ru": "Открыть понравившиеся",
+      "en": "Open liked tracks",
+      "uk": "Відкрити уподобані треки",
+      "be": "Адкрыць упадабаныя трэкі"
+    }
+  },
+  {
+    "key": "queue_page.open_profile",
+    "values": {
+      "ru": "Открыть профиль",
+      "en": "Open profile",
+      "uk": "Відкрити профіль",
+      "be": "Адкрыць профіль"
+    }
+  },
+  {
+    "key": "queue_page.pause",
+    "values": {
+      "ru": "Пауза",
+      "en": "Pause",
+      "uk": "Пауза",
+      "be": "Паўза"
+    }
+  },
+  {
+    "key": "queue_page.play",
+    "values": {
+      "ru": "Воспроизвести",
+      "en": "Play",
+      "uk": "Відтворити",
+      "be": "Прайграць"
+    }
+  },
+  {
+    "key": "queue_page.queue_link_copied",
+    "values": {
+      "ru": "Ссылка на очередь скопирована",
+      "en": "Queue link copied",
+      "uk": "Посилання на чергу скопійовано",
+      "be": "Спасылка на чаргу скапіравана"
+    }
+  },
+  {
+    "key": "queue_page.queue_list",
+    "values": {
+      "ru": "Очередь",
+      "en": "Queue",
+      "uk": "Черга",
+      "be": "Чарга"
+    }
+  },
+  {
+    "key": "queue_page.request_in_player",
+    "values": {
+      "ru": "Трек уже в плеере.",
+      "en": "The track is already in the player.",
+      "uk": "Трек уже в плеєрі.",
+      "be": "Трэк ужо ў плэеры."
+    }
+  },
+  {
+    "key": "queue_page.request_position",
+    "values": {
+      "ru": "Трек принят · №{position} · {wait}",
+      "en": "Track accepted · #{position} · {wait}",
+      "uk": "Трек прийнято · №{position} · {wait}",
+      "be": "Трэк прыняты · №{position} · {wait}"
+    }
+  },
+  {
+    "key": "queue_page.request_position_pending",
+    "values": {
+      "ru": "Заказ принят. Позиция появится после обновления очереди.",
+      "en": "Request accepted. Position will appear when the queue refreshes.",
+      "uk": "Замовлення прийнято. Позиція з’явиться після оновлення черги.",
+      "be": "Заказ прыняты. Пазіцыя з’явіцца пасля абнаўлення чаргі."
+    }
+  },
+  {
+    "key": "queue_page.save_as_playlist",
+    "values": {
+      "ru": "Сохранить как плейлист",
+      "en": "Save as playlist",
+      "uk": "Зберегти як список відтворення",
+      "be": "Захаваць як плэйліст"
+    }
+  },
+  {
+    "key": "queue_page.save_as_playlist_default",
+    "values": {
+      "ru": "Очередь {channel} от {date}",
+      "en": "{channel} queue, {date}",
+      "uk": "Черга {channel}, {date}",
+      "be": "Чарга {channel}, {date}"
+    }
+  },
+  {
+    "key": "queue_page.save_as_playlist_label",
+    "values": {
+      "ru": "Название плейлиста",
+      "en": "Playlist name",
+      "uk": "Назва списку відтворення",
+      "be": "Назва плэйліста"
+    }
+  },
+  {
+    "key": "queue_page.save_as_playlist_message",
+    "values": {
+      "ru": "В плейлист попадут текущий трек и очередь, всего треков: {count}.",
+      "en": "The playlist gets the current track and the queue, {count} tracks in total.",
+      "uk": "До списку потраплять поточний трек і черга, усього треків: {count}.",
+      "be": "У плэйліст трапіць бягучы трэк і чарга, усяго трэкаў: {count}."
+    }
+  },
+  {
+    "key": "queue_page.save_as_playlist_title",
+    "values": {
+      "ru": "Сохранить очередь как плейлист",
+      "en": "Save the queue as a playlist",
+      "uk": "Зберегти чергу як список відтворення",
+      "be": "Захаваць чаргу як плэйліст"
+    }
+  },
+  {
+    "key": "queue_page.saved_as_playlist",
+    "values": {
+      "ru": "Плейлист «{name}» сохранён",
+      "en": "Playlist “{name}” saved",
+      "uk": "Список відтворення «{name}» збережено",
+      "be": "Плэйліст «{name}» захаваны"
+    }
+  },
+  {
+    "key": "queue_page.search_no_results",
+    "values": {
+      "ru": "По вашему запросу ничего не найдено.",
+      "en": "No tracks found matching your query.",
+      "uk": "За вашим запитом треків не знайдено.",
+      "be": "Па вашым запыце трэкі не знойдзены."
+    }
+  },
+  {
+    "key": "queue_page.shuffled",
+    "values": {
+      "ru": "Очередь перемешана",
+      "en": "Queue shuffled",
+      "uk": "Чергу перемішано",
+      "be": "Чарга перамяшана"
+    }
+  },
+  {
+    "key": "queue_page.title",
+    "values": {
+      "ru": "Очередь канала {channel}",
+      "en": "Channel Queue {channel}",
+      "uk": "Черга каналу {channel}",
+      "be": "Чарга канала {channel}"
+    }
+  },
+  {
+    "key": "queue_page.tooltip_block",
+    "values": {
+      "ru": "Заблокировать трек",
+      "en": "Block track",
+      "uk": "Заблокувати трек",
+      "be": "Заблакіраваць трэк"
+    }
+  },
+  {
+    "key": "queue_page.tooltip_download",
+    "values": {
+      "ru": "Скачать трек",
+      "en": "Download Track",
+      "uk": "Завантажити трек",
+      "be": "Спампаваць трэк"
+    }
+  },
+  {
+    "key": "queue_page.tooltip_unblock",
+    "values": {
+      "ru": "Разблокировать трек",
+      "en": "Unblock track",
+      "uk": "Розблокувати трек",
+      "be": "Разблакіраваць трэк"
+    }
+  },
+  {
+    "key": "queue_page.tracks_count",
+    "values": {
+      "ru": "Треков: {count}",
+      "en": "Tracks: {count}",
+      "uk": "Треків: {count}",
+      "be": "Трэкі: {count}"
+    }
+  },
+  {
+    "key": "queue_page.up_next",
+    "values": {
+      "ru": "Далее",
+      "en": "Up next",
+      "uk": "Далі",
+      "be": "Далей"
+    }
+  },
+  {
+    "key": "track.adding_track_to_queue",
+    "values": {
+      "ru": "Добавление трека в очередь...",
+      "en": "Adding track to the queue...",
+      "uk": "Додавання треку до черги…",
+      "be": "Даданне трэка ў чаргу..."
+    }
+  },
+  {
+    "key": "track.auth_required_error",
+    "values": {
+      "ru": "Для заказа музыки необходимо авторизоваться через Twitch!",
+      "en": "Twitch authorization is required to order music!",
+      "uk": "Для замовлення музики потрібна авторизація Twitch!",
+      "be": "Для заказу музыкі неабходна аўтарызацыя праз Twitch!"
+    }
+  },
+  {
+    "key": "track.loading_tracks",
+    "values": {
+      "ru": "Загрузка треков...",
+      "en": "Loading tracks...",
+      "uk": "Завантаження треків…",
+      "be": "Загрузка трэкаў..."
+    }
+  },
+  {
+    "key": "track.music_order_desc",
+    "values": {
+      "ru": "Начните вводить название трека, исполнителя или вставьте ссылку на YouTube/Spotify",
+      "en": "Start typing a track title, artist name, or paste a YouTube/Spotify link",
+      "uk": "Почніть вводити назву треку, ім’я виконавця або вставте посилання YouTube/Spotify",
+      "be": "Пачніце ўводзіць назву трэка, імя выканаўцы або ўстаўце спасылку YouTube/Spotify"
+    }
+  },
+  {
+    "key": "track.music_order_title",
+    "values": {
+      "ru": "Заказ музыки",
+      "en": "Order Music",
+      "uk": "Замовити музику",
+      "be": "Заказ музыкі"
+    }
+  },
+  {
+    "key": "track.order_music_title",
+    "values": {
+      "ru": "Заказ музыки на стрим",
+      "en": "Stream music order",
+      "uk": "Замовлення музики на стримі",
+      "be": "Заказ музыкі на стрым"
+    }
+  },
+  {
+    "key": "track.order_track_btn",
+    "values": {
+      "ru": "Заказать трек",
+      "en": "Order track",
+      "uk": "Замовити трек",
+      "be": "Заказаць трэк"
+    }
+  },
+  {
+    "key": "track.search_music_results",
+    "values": {
+      "ru": "Результаты поиска музыки:",
+      "en": "Music search results:",
+      "uk": "Результати пошуку музики:",
+      "be": "Вынікі пошуку музыкі:"
+    }
+  },
+  {
+    "key": "track.search_no_results",
+    "values": {
+      "ru": "Ничего не найдено",
+      "en": "No results found",
+      "uk": "Нічого не знайдено",
+      "be": "Нічога не знойдзена"
+    }
+  },
+  {
+    "key": "track.search_no_results_desc",
+    "values": {
+      "ru": "Попробуйте изменить запрос или вставить прямую ссылку на трек",
+      "en": "Try changing your search query or paste a direct track link",
+      "uk": "Спробуйте змінити пошуковий запит або вставте пряме посилання на трек",
+      "be": "Паспрабуйце змяніць пошукавы запыт або ўстаўце прамую спасылку на трэк"
+    }
+  },
+  {
+    "key": "track.searching_track",
+    "values": {
+      "ru": "Поиск и загрузка трека...",
+      "en": "Searching and loading track...",
+      "uk": "Пошук і завантаження треку…",
+      "be": "Пошук і загрузка трэка..."
+    }
+  },
+  {
+    "key": "track.success_added_to_queue",
+    "values": {
+      "ru": "Успешно добавлен в очередь: \"{title}\" ({artist})",
+      "en": "Successfully added to queue: \"{title}\" ({artist})",
+      "uk": "Успішно додано до черги: «{title}» ({artist})",
+      "be": "Паспяхова дададзена ў чаргу: «{title}» ({artist})"
+    }
+  }
+]

@@ -1,0 +1,1154 @@
+[
+  {
+    "key": "landing_page.about.blog_link",
+    "values": {
+      "ru": "Блог и публикации авторов",
+      "en": "Blog and author posts",
+      "uk": "Блог і дописи авторів",
+      "be": "Блог і публікацыі аўтараў"
+    }
+  },
+  {
+    "key": "landing_page.about.body",
+    "values": {
+      "ru": "Sharpy объединяет музыкального бота Twitch, веб-плеер и виджеты для OBS. Зритель отправляет заказ командой {command}, наградой за баллы или через страницу канала, а вы видите его в общей очереди. Плеер показывает обложку и текст песни, сохраняет историю и позволяет управлять воспроизведением с компьютера или телефона.",
+      "en": "Sharpy brings a Twitch music bot, a web player and OBS widgets together. A viewer sends a request with {command}, a channel points reward or the channel page, and it appears in your shared queue. The player shows cover art and lyrics, keeps listening history and works from a computer or a phone.",
+      "uk": "Sharpy об’єднує музичного бота Twitch, вебплеєр і віджети OBS. Глядач надсилає замовлення через {command}, винагороду за бали каналу або сторінку каналу, і воно з’являється у спільній черзі. Плеєр показує обкладинки й тексти пісень, зберігає історію прослуховування та працює з комп’ютера або телефона.",
+      "be": "Sharpy аб'ядноўвае музычнага бота Twitch, вэб-плэер і віджэты OBS. Глядач адпраўляе заказ праз {command}, узнагароду за балы канала або старонку канала, і ён з'яўляецца ў агульнай чарзе. Плэер паказвае вокладкі і тэксты песень, захоўвае гісторыю праслухоўвання і працуе з камп'ютара або тэлефона."
+    }
+  },
+  {
+    "key": "landing_page.about.changelog_link",
+    "values": {
+      "ru": "История обновлений",
+      "en": "Release history",
+      "uk": "Історія випусків",
+      "be": "Гісторыя выпускаў"
+    }
+  },
+  {
+    "key": "landing_page.about.control_body",
+    "values": {
+      "ru": "Ограничивайте длительность и число заказов, блокируйте треки и исполнителей, выдавайте права модераторам. Спорные заказы можно удалить вручную.",
+      "en": "Limit track duration and request counts, block tracks and artists, and give moderators the right permissions. You can always remove a request yourself.",
+      "uk": "Обмежуйте тривалість треків і кількість замовлень, блокуйте треки та виконавців, надавайте модераторам потрібні права. Ви завжди можете самостійно видалити замовлення.",
+      "be": "Абмяжоўвайце працягласць трэкаў і колькасць заказаў, блакіруйце трэкі і выканаўцаў, давайце мадэратарам патрэбныя правы. Вы заўсёды можаце самастойна выдаліць заказ."
+    }
+  },
+  {
+    "key": "landing_page.about.control_title",
+    "values": {
+      "ru": "Очередь остаётся под контролем",
+      "en": "You stay in control of the queue",
+      "uk": "Ви контролюєте чергу",
+      "be": "Вы захоўваеце кантроль над чаргой"
+    }
+  },
+  {
+    "key": "landing_page.about.links_label",
+    "values": {
+      "ru": "Подробнее о Sharpy",
+      "en": "More about Sharpy",
+      "uk": "Більше про Sharpy",
+      "be": "Больш пра Sharpy"
+    }
+  },
+  {
+    "key": "landing_page.about.streamer_body",
+    "values": {
+      "ru": "Подключите канал через Twitch, выберите способы заказа и добавьте виджет в OBS. Настройки лимитов, прав доступа и внешнего вида собраны в одном месте.",
+      "en": "Connect your Twitch channel, choose how viewers can request songs and add the widget to OBS. Limits, permissions and appearance settings are all in one place.",
+      "uk": "Підключіть канал Twitch, виберіть способи замовлення пісень глядачами й додайте віджет в OBS. Обмеження, права й налаштування зовнішнього вигляду в одному місці.",
+      "be": "Падключыце канал Twitch, выберыце, як гледачы могуць заказваць песні, і дадайце віджэт у OBS. Абмежаванні, правы і налады выгляду ў адным месцы."
+    }
+  },
+  {
+    "key": "landing_page.about.streamer_title",
+    "values": {
+      "ru": "Стримеру – готовый набор",
+      "en": "A complete toolkit for streamers",
+      "uk": "Повний набір інструментів для стримерів",
+      "be": "Поўны набор інструментаў для стрымераў"
+    }
+  },
+  {
+    "key": "landing_page.about.support_link",
+    "values": {
+      "ru": "Помощь и поддержка",
+      "en": "Help and support",
+      "uk": "Допомога та підтримка",
+      "be": "Дапамога і падтрымка"
+    }
+  },
+  {
+    "key": "landing_page.about.title",
+    "values": {
+      "ru": "Один Sharpy для музыки, заказов и управления эфиром",
+      "en": "One Sharpy for music, requests and stream control",
+      "uk": "Один Sharpy для музики, замовлень і керування стримом",
+      "be": "Адзін Sharpy для музыкі, заказаў і кіравання стрымам"
+    }
+  },
+  {
+    "key": "landing_page.about.viewer_body",
+    "values": {
+      "ru": "Публичную очередь можно открыть без регистрации, найти песню и посмотреть, что играет сейчас. Вход через Twitch нужен для заказов там, где его требуют правила канала.",
+      "en": "Open a public queue without an account, find a song and see what is playing. Twitch sign-in is needed for requests only when the channel rules require it.",
+      "uk": "Відкривайте публічну чергу без облікового запису, знаходьте пісні й дивіться, що грає. Вхід через Twitch потрібен для замовлень лише тоді, коли цього вимагають правила каналу.",
+      "be": "Адкрыйце публічную чаргу без уліковага запісу, знайдзіце песню і паглядзіце, што грае. Уваход праз Twitch патрэбны для заказаў толькі тады, калі гэтага патрабуюць правілы канала."
+    }
+  },
+  {
+    "key": "landing_page.about.viewer_title",
+    "values": {
+      "ru": "Зрителю – без лишних шагов",
+      "en": "A simple experience for viewers",
+      "uk": "Простий інтерфейс для глядачів",
+      "be": "Простае карыстанне для гледачоў"
+    }
+  },
+  {
+    "key": "landing_page.channels.hint",
+    "values": {
+      "ru": "Сначала те, кто сейчас в эфире",
+      "en": "Live channels first",
+      "uk": "Спочатку канали в ефірі",
+      "be": "Спачатку каналы ў эфіры"
+    }
+  },
+  {
+    "key": "landing_page.channels.offline",
+    "values": {
+      "ru": "Не в эфире",
+      "en": "Offline",
+      "uk": "Офлайн",
+      "be": "Не ў эфіры"
+    }
+  },
+  {
+    "key": "landing_page.channels.title",
+    "values": {
+      "ru": "Ваши каналы",
+      "en": "Your channels",
+      "uk": "Ваші канали",
+      "be": "Вашы каналы"
+    }
+  },
+  {
+    "key": "landing_page.channels.viewers",
+    "values": {
+      "ru": "{count} зрит.",
+      "en": "{count} watching",
+      "uk": "Дивляться: {count}",
+      "be": "Гледачоў: {count}"
+    }
+  },
+  {
+    "key": "landing_page.faq.bot.a",
+    "values": {
+      "ru": "Нет. Вход и подключение бота идут через официальную авторизацию Twitch – пароль Sharpy не получает, доступ можно отозвать в настройках Twitch.",
+      "en": "No. Sign-in and the bot connection use the official Twitch authorization – Sharpy never gets your password and you can revoke access in Twitch settings.",
+      "uk": "Ні. Вхід і підключення бота використовують офіційну авторизацію Twitch – Sharpy ніколи не отримує ваш пароль, а доступ можна відкликати в налаштуваннях Twitch.",
+      "be": "Не. Уваход і падключэнне бота выкарыстоўваюць афіцыйную аўтарызацыю Twitch – Sharpy ніколі не атрымлівае ваш пароль, а доступ можна адклікаць у наладах Twitch."
+    }
+  },
+  {
+    "key": "landing_page.faq.bot.q",
+    "values": {
+      "ru": "Нужно ли давать боту пароль от Twitch?",
+      "en": "Do I give the bot my Twitch password?",
+      "uk": "Чи потрібно повідомляти боту пароль Twitch?",
+      "be": "Ці трэба даваць боту пароль Twitch?"
+    }
+  },
+  {
+    "key": "landing_page.faq.data.q",
+    "values": {
+      "ru": "Какие данные хранит Sharpy?",
+      "en": "What data does Sharpy keep?",
+      "uk": "Які дані зберігає Sharpy?",
+      "be": "Якія даныя захоўвае Sharpy?"
+    }
+  },
+  {
+    "key": "landing_page.faq.obs.a",
+    "values": {
+      "ru": "В настройках канала скопируйте ссылку виджета и добавьте её в OBS как источник «Браузер». Оформление меняется без перезапуска.",
+      "en": "Copy the widget link in your channel settings and add it to OBS as a Browser source. Styling changes apply without a restart.",
+      "uk": "Скопіюйте посилання на віджет у налаштуваннях каналу й додайте його в OBS як джерело браузера. Зміни стилю застосовуються без перезапуску.",
+      "be": "Скапіруйце спасылку віджэта ў наладах канала і дадайце яе ў OBS як крыніцу браўзера. Змяненні стылю ўжываюцца без перазапуску."
+    }
+  },
+  {
+    "key": "landing_page.faq.obs.q",
+    "values": {
+      "ru": "Как показать трек на стриме?",
+      "en": "How do I show the track on stream?",
+      "uk": "Як показати трек на стримі?",
+      "be": "Як паказаць трэк на стрыме?"
+    }
+  },
+  {
+    "key": "landing_page.faq.price.a",
+    "values": {
+      "ru": "Основные функции бесплатны: заказы из чата, очередь, веб-плеер и виджеты. Донаты и платные функции блога включаются отдельно.",
+      "en": "The core is free: chat requests, the queue, the web player and widgets. Donations and paid blog features are switched on separately.",
+      "uk": "Основні функції безкоштовні: замовлення з чату, черга, вебплеєр і віджети. Донати й платні функції блогу вмикаються окремо.",
+      "be": "Асноўныя функцыі бясплатныя: заказы з чата, чарга, вэб-плэер і віджэты. Данаты і платныя функцыі блога ўключаюцца асобна."
+    }
+  },
+  {
+    "key": "landing_page.faq.price.q",
+    "values": {
+      "ru": "Сколько стоит Sharpy?",
+      "en": "How much does Sharpy cost?",
+      "uk": "Скільки коштує Sharpy?",
+      "be": "Колькі каштуе Sharpy?"
+    }
+  },
+  {
+    "key": "landing_page.faq.sources.a",
+    "values": {
+      "ru": "YouTube, Spotify, Яндекс Музыка, VK Музыка, SoundCloud, Apple Music и обычный поиск по названию. Недоступные треки отклоняются с понятной причиной. Некоторые ссылки VK Музыки не распознаются из-за ограниченного доступа к метаданным. Если ссылка не работает, попробуйте поиск по названию и исполнителю.",
+      "en": "YouTube, Spotify, Yandex Music, VK Music, SoundCloud, Apple Music and plain search by name. Unavailable tracks are refused with a clear reason. Some VK Music links cannot be resolved due to limited access to metadata. If a link does not work, search by track title and artist.",
+      "uk": "YouTube, Spotify, Яндекс Музика, VK Музика, SoundCloud, Apple Music і звичайний пошук за назвою. Недоступні треки відхиляються з чіткою причиною. Деякі посилання VK Музики не розпізнаються через обмежений доступ до метаданих. Якщо посилання не працює, спробуйте пошук за назвою та виконавцем.",
+      "be": "YouTube, Spotify, Яндэкс Музыка, VK Музыка, SoundCloud, Apple Music і звычайны пошук па назве. Недаступныя трэкі адхіляюцца з указаннем прычыны. Некаторыя спасылкі VK Музыкі не распазнаюцца праз абмежаваны доступ да метаданых. Калі спасылка не працуе, паспрабуйце пошук па назве і выканаўцы."
+    }
+  },
+  {
+    "key": "landing_page.faq.sources.q",
+    "values": {
+      "ru": "Какие ссылки принимает бот?",
+      "en": "Which links does the bot accept?",
+      "uk": "Які посилання приймає бот?",
+      "be": "Якія спасылкі прымае бот?"
+    }
+  },
+  {
+    "key": "landing_page.faq.title",
+    "values": {
+      "ru": "Частые вопросы",
+      "en": "Frequently asked questions",
+      "uk": "Поширені запитання",
+      "be": "Частыя пытанні"
+    }
+  },
+  {
+    "key": "landing_page.features.blog.desc",
+    "values": {
+      "ru": "Новости, посты авторов и обсуждения.",
+      "en": "News, author posts and discussions.",
+      "uk": "Новини, дописи авторів та обговорення.",
+      "be": "Навіны, публікацыі аўтараў і абмеркаванні."
+    }
+  },
+  {
+    "key": "landing_page.features.blog.eyebrow",
+    "values": {
+      "ru": "Сообщество",
+      "en": "Community",
+      "uk": "Спільнота",
+      "be": "Супольнасць"
+    }
+  },
+  {
+    "key": "landing_page.features.blog.title",
+    "values": {
+      "ru": "Блог",
+      "en": "Blog",
+      "uk": "Блог",
+      "be": "Блог"
+    }
+  },
+  {
+    "key": "landing_page.features.donations.desc",
+    "values": {
+      "ru": "Принимайте донаты, музыкальные заказы и управляйте оповещениями в Sharpy.",
+      "en": "Accept donations and song requests, and manage alerts in Sharpy.",
+      "uk": "Приймайте донати й музичні замовлення та керуйте сповіщеннями в Sharpy.",
+      "be": "Прымайце данаты і музычныя заказы ды кіруйце апавяшчэннямі ў Sharpy."
+    }
+  },
+  {
+    "key": "landing_page.features.donations.eyebrow",
+    "values": {
+      "ru": "Донаты",
+      "en": "Donations",
+      "uk": "Донати",
+      "be": "Данаты"
+    }
+  },
+  {
+    "key": "landing_page.features.donations.title",
+    "values": {
+      "ru": "Заказы за донаты",
+      "en": "Donation requests",
+      "uk": "Замовлення за донати",
+      "be": "Заказы за данаты"
+    }
+  },
+  {
+    "key": "landing_page.features.hint",
+    "values": {
+      "ru": "Заказы, воспроизведение и инструменты для стрима",
+      "en": "Everything you need for music on stream",
+      "uk": "Усе потрібне для музики на стримі",
+      "be": "Усё неабходнае для музыкі на стрыме"
+    }
+  },
+  {
+    "key": "landing_page.features.player.desc",
+    "values": {
+      "ru": "Воспроизведение очереди с обложками, текстами и управлением с телефона.",
+      "en": "Plays the queue with cover art, lyrics and control from your phone.",
+      "uk": "Відтворює чергу з обкладинками, текстами пісень і керуванням із телефона.",
+      "be": "Прайграе чаргу з вокладкамі, тэкстамі песень і кіраваннем з тэлефона."
+    }
+  },
+  {
+    "key": "landing_page.features.player.eyebrow",
+    "values": {
+      "ru": "Плеер",
+      "en": "Player",
+      "uk": "Плеєр",
+      "be": "Плэер"
+    }
+  },
+  {
+    "key": "landing_page.features.player.title",
+    "values": {
+      "ru": "Веб-плеер",
+      "en": "Web player",
+      "uk": "Вебплеєр",
+      "be": "Вэб-плэер"
+    }
+  },
+  {
+    "key": "landing_page.features.queue.desc",
+    "values": {
+      "ru": "Заказы из чата ({command}), за баллы канала и через веб-плеер с модерацией и лимитами.",
+      "en": "Requests from chat ({command}), channel points and the web player, with moderation and limits.",
+      "uk": "Замовлення з чату ({command}), за бали каналу та через вебплеєр, з модерацією й обмеженнями.",
+      "be": "Заказы з чата ({command}), за балы канала і з вэб-плэера, з мадэрацыяй і абмежаваннямі."
+    }
+  },
+  {
+    "key": "landing_page.features.queue.eyebrow",
+    "values": {
+      "ru": "Заказы",
+      "en": "Requests",
+      "uk": "Замовлення",
+      "be": "Заказы"
+    }
+  },
+  {
+    "key": "landing_page.features.queue.title",
+    "values": {
+      "ru": "Очередь треков",
+      "en": "Track queue",
+      "uk": "Черга треків",
+      "be": "Чарга трэкаў"
+    }
+  },
+  {
+    "key": "landing_page.features.sounds.desc",
+    "values": {
+      "ru": "Звуковые алерты и озвучка событий стрима.",
+      "en": "Sound alerts and voice-over for stream events.",
+      "uk": "Звукові сповіщення й озвучення подій стриму.",
+      "be": "Гукавыя апавяшчэнні і агучванне падзей стрыму."
+    }
+  },
+  {
+    "key": "landing_page.features.sounds.eyebrow",
+    "values": {
+      "ru": "Звуки",
+      "en": "Sounds",
+      "uk": "Звуки",
+      "be": "Гукі"
+    }
+  },
+  {
+    "key": "landing_page.features.sounds.title",
+    "values": {
+      "ru": "Студия звуков",
+      "en": "Sound studio",
+      "uk": "Студія звуків",
+      "be": "Гукавая студыя"
+    }
+  },
+  {
+    "key": "landing_page.features.title",
+    "values": {
+      "ru": "Возможности",
+      "en": "Features",
+      "uk": "Можливості",
+      "be": "Магчымасці"
+    }
+  },
+  {
+    "key": "landing_page.features.widgets.desc",
+    "values": {
+      "ru": "Текущий трек и очередь на экране стрима в вашем оформлении.",
+      "en": "The current track and queue on your stream, in your own style.",
+      "uk": "Поточний трек і черга на стримі у вашому стилі.",
+      "be": "Бягучы трэк і чарга на вашым стрыме ў вашым стылі."
+    }
+  },
+  {
+    "key": "landing_page.features.widgets.eyebrow",
+    "values": {
+      "ru": "OBS",
+      "en": "OBS",
+      "uk": "OBS",
+      "be": "OBS"
+    }
+  },
+  {
+    "key": "landing_page.features.widgets.title",
+    "values": {
+      "ru": "Виджеты для стрима",
+      "en": "Stream widgets",
+      "uk": "Віджети стриму",
+      "be": "Віджэты стрыму"
+    }
+  },
+  {
+    "key": "landing_page.glance.description",
+    "values": {
+      "ru": "Что вы получаете сразу после подключения канала.",
+      "en": "What you get right after connecting your channel.",
+      "uk": "Що ви отримаєте одразу після підключення каналу.",
+      "be": "Што вы атрымліваеце адразу пасля падключэння канала."
+    }
+  },
+  {
+    "key": "landing_page.glance.devices.body",
+    "values": {
+      "ru": "Один аккаунт на компьютере, телефоне, планшете и телевизоре – очередь и настройки синхронизируются.",
+      "en": "One account on desktop, phone, tablet and TV – the queue and settings stay in sync.",
+      "uk": "Один обліковий запис на комп’ютері, телефоні, планшеті й телевізорі – черга та налаштування синхронізуються.",
+      "be": "Адзін уліковы запіс на камп'ютары, тэлефоне, планшэце і тэлевізары – чарга і налады сінхранізуюцца."
+    }
+  },
+  {
+    "key": "landing_page.glance.devices.title",
+    "values": {
+      "ru": "На любом устройстве",
+      "en": "On any device",
+      "uk": "На будь-якому пристрої",
+      "be": "На любой прыладзе"
+    }
+  },
+  {
+    "key": "landing_page.glance.free.body",
+    "values": {
+      "ru": "Очередь, плеер, виджеты и бот работают без оплаты. Платные функции включаются отдельно и по желанию.",
+      "en": "The queue, player, widgets and bot work without payment. Paid features are optional and switched on separately.",
+      "uk": "Черга, плеєр, віджети й бот працюють без оплати. Платні функції необов’язкові й вмикаються окремо.",
+      "be": "Чарга, плэер, віджэты і бот працуюць без аплаты. Платныя функцыі неабавязковыя і ўключаюцца асобна."
+    }
+  },
+  {
+    "key": "landing_page.glance.free.title",
+    "values": {
+      "ru": "Бесплатно для старта",
+      "en": "Free to start",
+      "uk": "Безкоштовний початок",
+      "be": "Бясплатны пачатак"
+    }
+  },
+  {
+    "key": "landing_page.glance.obs.body",
+    "values": {
+      "ru": "Виджет текущего трека и алерты донатов добавляются в OBS как источник «Браузер».",
+      "en": "The now playing widget and donation alerts are added to OBS as a Browser source.",
+      "uk": "Віджет поточного треку та сповіщення про донати додаються в OBS як джерело браузера.",
+      "be": "Віджэт бягучага трэка і апавяшчэнні пра данаты дадаюцца ў OBS як крыніца браўзера."
+    }
+  },
+  {
+    "key": "landing_page.glance.obs.title",
+    "values": {
+      "ru": "Готово для OBS",
+      "en": "Ready for OBS",
+      "uk": "Готовий до OBS",
+      "be": "Гатова для OBS"
+    }
+  },
+  {
+    "key": "landing_page.glance.safety.body",
+    "values": {
+      "ru": "Лимиты, чёрный список треков и исполнителей, модераторы и ручное удаление заказов.",
+      "en": "Limits, track and artist blacklists, moderators and manual removal of requests.",
+      "uk": "Обмеження, чорні списки треків і виконавців, модератори та ручне видалення замовлень.",
+      "be": "Абмежаванні, чорныя спісы трэкаў і выканаўцаў, мадэратары і ручное выдаленне заказаў."
+    }
+  },
+  {
+    "key": "landing_page.glance.safety.title",
+    "values": {
+      "ru": "Под вашим контролем",
+      "en": "Under your control",
+      "uk": "Під вашим контролем",
+      "be": "Пад вашым кантролем"
+    }
+  },
+  {
+    "key": "landing_page.glance.sources_body",
+    "values": {
+      "ru": "Зрители присылают ссылку или название трека – Sharpy найдёт его в поддерживаемых сервисах.",
+      "en": "Viewers send a link or a song name – Sharpy finds it in the supported services.",
+      "uk": "Глядачі надсилають посилання або назву пісні – Sharpy знаходить її в підтримуваних сервісах.",
+      "be": "Гледачы адпраўляюць спасылку або назву песні – Sharpy знаходзіць яе ў сэрвісах, якія падтрымліваюцца."
+    }
+  },
+  {
+    "key": "landing_page.glance.sources_title",
+    "values": {
+      "ru": "Откуда можно заказывать",
+      "en": "Where requests can come from",
+      "uk": "Звідки можуть надходити замовлення",
+      "be": "Адкуль могуць паступаць заказы"
+    }
+  },
+  {
+    "key": "landing_page.glance.title",
+    "values": {
+      "ru": "Коротко о главном",
+      "en": "At a glance",
+      "uk": "Коротко",
+      "be": "Коратка"
+    }
+  },
+  {
+    "key": "landing_page.guide.description",
+    "values": {
+      "ru": "Публичные очереди можно смотреть без входа. Чтобы принимать заказы на своём канале, понадобится аккаунт Twitch и пара минут на настройку.",
+      "en": "Anyone can browse public queues without signing in. To accept requests on your own channel, you need a Twitch account and a couple of minutes to set things up.",
+      "uk": "Будь-хто може переглядати публічні черги без входу. Щоб приймати замовлення на власному каналі, потрібен обліковий запис Twitch і кілька хвилин для налаштування.",
+      "be": "Любы можа праглядаць публічныя чаргі без уваходу. Каб прымаць заказы на сваім канале, патрэбны ўліковы запіс Twitch і некалькі хвілін на наладу."
+    }
+  },
+  {
+    "key": "landing_page.guide.details_description",
+    "values": {
+      "ru": "Сохраняйте музыку, разграничивайте доступ и выбирайте удобный способ управления. Необязательные функции можно отключить, чтобы оставить только нужное.",
+      "en": "Save your music, manage access and choose the controls that suit you. Turn off the features you do not need to keep things simple.",
+      "uk": "Зберігайте музику, керуйте доступом і вибирайте зручні елементи керування. Вимкніть непотрібні функції, щоб спростити інтерфейс.",
+      "be": "Захоўвайце музыку, кіруйце доступам і выбірайце зручныя элементы кіравання. Выключайце непатрэбныя функцыі, каб усё заставалася простым."
+    }
+  },
+  {
+    "key": "landing_page.guide.details_title",
+    "values": {
+      "ru": "Не только очередь заказов",
+      "en": "More than a request queue",
+      "uk": "Більше ніж черга замовлень",
+      "be": "Больш за чаргу заказаў"
+    }
+  },
+  {
+    "key": "landing_page.guide.details.access",
+    "values": {
+      "ru": "Права для модераторов, блокировка исполнителей и ограничения заказов",
+      "en": "Moderator permissions, blocked artists and request limits",
+      "uk": "Права модераторів, заблоковані виконавці й обмеження замовлень",
+      "be": "Правы мадэратараў, заблакіраваныя выканаўцы і абмежаванні заказаў"
+    }
+  },
+  {
+    "key": "landing_page.guide.details.collections",
+    "values": {
+      "ru": "Свои плейлисты, избранное, история прослушивания и медиатека",
+      "en": "Your playlists, favourites, listening history and media library",
+      "uk": "Ваші списки відтворення, обране, історія прослуховування та медіатека",
+      "be": "Вашы плэйлісты, абранае, гісторыя праслухоўвання і медыятэка"
+    }
+  },
+  {
+    "key": "landing_page.guide.details.playback",
+    "values": {
+      "ru": "Караоке, горячие клавиши, компактный плеер и управление с телефона",
+      "en": "Karaoke, hotkeys, a compact player and phone controls",
+      "uk": "Караоке, гарячі клавіші, компактний плеєр і керування з телефона",
+      "be": "Караоке, гарачыя клавішы, кампактны плэер і кіраванне з тэлефона"
+    }
+  },
+  {
+    "key": "landing_page.guide.details.requests",
+    "values": {
+      "ru": "Поиск треков, повторный заказ из истории и сохранение очереди в плейлист",
+      "en": "Track search, repeat requests from history and saving the queue as a playlist",
+      "uk": "Пошук треків, повторні замовлення з історії та збереження черги як списку відтворення",
+      "be": "Пошук трэкаў, паўторныя заказы з гісторыі і захаванне чаргі як плэйліста"
+    }
+  },
+  {
+    "key": "landing_page.guide.steps.connect.description",
+    "values": {
+      "ru": "Авторизуйтесь на сайте и подключите бота к своему каналу. Пароль от Twitch не нужен.",
+      "en": "Sign in and connect the bot to your channel. You do not need to share your Twitch password.",
+      "uk": "Увійдіть і підключіть бота до каналу. Не потрібно повідомляти пароль Twitch.",
+      "be": "Увайдзіце і падключыце бота да свайго канала. Не трэба паведамляць пароль Twitch."
+    }
+  },
+  {
+    "key": "landing_page.guide.steps.connect.title",
+    "values": {
+      "ru": "Войдите через Twitch",
+      "en": "Sign in with Twitch",
+      "uk": "Увійдіть через Twitch",
+      "be": "Увайдзіце праз Twitch"
+    }
+  },
+  {
+    "key": "landing_page.guide.steps.play.description",
+    "values": {
+      "ru": "Запустите очередь в веб-плеере. Для показа текущего трека на стриме добавьте виджет в OBS.",
+      "en": "Play the queue in the web player. To show the current track on stream, add the widget to OBS.",
+      "uk": "Відтворюйте чергу у вебплеєрі. Щоб показувати поточний трек на стримі, додайте віджет в OBS.",
+      "be": "Прайгравайце чаргу ў вэб-плэеры. Каб паказаць бягучы трэк на стрыме, дадайце віджэт у OBS."
+    }
+  },
+  {
+    "key": "landing_page.guide.steps.play.title",
+    "values": {
+      "ru": "Откройте плеер или виджет",
+      "en": "Open the player or a widget",
+      "uk": "Відкрийте плеєр або віджет",
+      "be": "Адкрыйце плэер або віджэт"
+    }
+  },
+  {
+    "key": "landing_page.guide.steps.rules.description",
+    "values": {
+      "ru": "Включите команды чата или награды за баллы, задайте лимиты и правила для треков.",
+      "en": "Enable chat commands or channel points rewards, then set track limits and rules.",
+      "uk": "Увімкніть команди чату або винагороди за бали каналу, потім налаштуйте обмеження та правила треків.",
+      "be": "Уключыце каманды чата або ўзнагароды за балы канала, затым задайце абмежаванні і правілы трэкаў."
+    }
+  },
+  {
+    "key": "landing_page.guide.steps.rules.title",
+    "values": {
+      "ru": "Выберите способы заказа",
+      "en": "Choose how viewers request songs",
+      "uk": "Виберіть, як глядачі замовлятимуть пісні",
+      "be": "Выберыце, як гледачы будуць заказваць песні"
+    }
+  },
+  {
+    "key": "landing_page.guide.title",
+    "values": {
+      "ru": "Как начать",
+      "en": "Getting started",
+      "uk": "Початок роботи",
+      "be": "Пачатак працы"
+    }
+  },
+  {
+    "key": "landing_page.hero.explore",
+    "values": {
+      "ru": "Посмотреть возможности",
+      "en": "Explore features",
+      "uk": "Переглянути можливості",
+      "be": "Пазнаёміцца з магчымасцямі"
+    }
+  },
+  {
+    "key": "landing_page.hero.eyebrow",
+    "values": {
+      "ru": "Музыкальный бот и плеер для Twitch",
+      "en": "A music bot and player for Twitch",
+      "uk": "Музичний бот і плеєр для Twitch",
+      "be": "Музычны бот і плэер для Twitch"
+    }
+  },
+  {
+    "key": "landing_page.hero.find_channel",
+    "values": {
+      "ru": "Найти канал",
+      "en": "Find a channel",
+      "uk": "Знайти канал",
+      "be": "Знайсці канал"
+    }
+  },
+  {
+    "key": "landing_page.hero.keyboard_hint",
+    "values": {
+      "ru": "Нажмите Tab, чтобы выбрать карточку, используйте стрелки для перехода между карточками, а Enter — для открытия. Вне карточек ↑ и ↓ прокручивают страницу.",
+      "en": "Press Tab to select a card, use the arrow keys to move between cards and Enter to open one. Outside cards, ↑ and ↓ scroll the page.",
+      "uk": "Натисніть Tab, щоб вибрати картку, стрілки для переміщення між картками та Enter для відкриття. Поза картками ↑ і ↓ прокручують сторінку.",
+      "be": "Націсніце Tab, каб выбраць картку, выкарыстоўвайце стрэлкі для пераходу паміж карткамі і Enter для адкрыцця. Па-за карткамі ↑ і ↓ пракручваюць старонку."
+    }
+  },
+  {
+    "key": "landing_page.hero.open_player",
+    "values": {
+      "ru": "Открыть мой плеер",
+      "en": "Open my player",
+      "uk": "Відкрити мій плеєр",
+      "be": "Адкрыць мой плэер"
+    }
+  },
+  {
+    "key": "landing_page.hero.pitch",
+    "values": {
+      "ru": "Зрители заказывают песни в чате Twitch или на странице канала. Вы управляете очередью, звуком и виджетами в одном окне.",
+      "en": "Viewers request songs in Twitch chat or on the channel page. You manage the queue, audio and stream widgets in one place.",
+      "uk": "Глядачі замовляють пісні в чаті Twitch або на сторінці каналу. Ви керуєте чергою, звуком і віджетами стриму в одному місці.",
+      "be": "Гледачы заказваюць песні ў чаце Twitch або на старонцы канала. Вы кіруеце чаргой, гукам і віджэтамі стрыму ў адным месцы."
+    }
+  },
+  {
+    "key": "landing_page.hero.title",
+    "values": {
+      "ru": "Музыка для стрима без лишней возни",
+      "en": "Stream music without the busywork",
+      "uk": "Музика на стримі без зайвих клопотів",
+      "be": "Музыка на стрыме без лішніх клопатаў"
+    }
+  },
+  {
+    "key": "landing_page.hero.title_user",
+    "values": {
+      "ru": "С возвращением, {name}",
+      "en": "Welcome back, {name}",
+      "uk": "З поверненням, {name}",
+      "be": "З вяртаннем, {name}"
+    }
+  },
+  {
+    "key": "landing_page.nav.about",
+    "values": {
+      "ru": "О Sharpy",
+      "en": "About Sharpy",
+      "uk": "Про Sharpy",
+      "be": "Пра Sharpy"
+    }
+  },
+  {
+    "key": "landing_page.nav.channels",
+    "values": {
+      "ru": "Каналы",
+      "en": "Channels",
+      "uk": "Канали",
+      "be": "Каналы"
+    }
+  },
+  {
+    "key": "landing_page.nav.faq",
+    "values": {
+      "ru": "Вопросы",
+      "en": "FAQ",
+      "uk": "Поширені запитання",
+      "be": "Частыя пытанні"
+    }
+  },
+  {
+    "key": "landing_page.nav.features",
+    "values": {
+      "ru": "Возможности",
+      "en": "Features",
+      "uk": "Можливості",
+      "be": "Магчымасці"
+    }
+  },
+  {
+    "key": "landing_page.nav.glance",
+    "values": {
+      "ru": "Коротко",
+      "en": "At a glance",
+      "uk": "Коротко",
+      "be": "Коратка"
+    }
+  },
+  {
+    "key": "landing_page.nav.how",
+    "values": {
+      "ru": "Как начать",
+      "en": "Getting started",
+      "uk": "Початок роботи",
+      "be": "Пачатак працы"
+    }
+  },
+  {
+    "key": "landing_page.nav.label",
+    "values": {
+      "ru": "Разделы стартовой страницы",
+      "en": "Start page sections",
+      "uk": "Розділи стартової сторінки",
+      "be": "Раздзелы пачатковай старонкі"
+    }
+  },
+  {
+    "key": "landing_page.preview.artist",
+    "values": {
+      "ru": "Sharpy Radio",
+      "en": "Sharpy Radio",
+      "uk": "Sharpy Radio",
+      "be": "Sharpy Radio"
+    }
+  },
+  {
+    "key": "landing_page.preview.chat_card",
+    "values": {
+      "ru": "Новый заказ",
+      "en": "New request",
+      "uk": "Нове замовлення",
+      "be": "Новы заказ"
+    }
+  },
+  {
+    "key": "landing_page.preview.chat_command",
+    "values": {
+      "ru": "{command} Midnight City",
+      "en": "{command} Midnight City",
+      "uk": "{command} Midnight City",
+      "be": "{command} Midnight City"
+    }
+  },
+  {
+    "key": "landing_page.preview.from_chat",
+    "values": {
+      "ru": "Заказ из чата",
+      "en": "Requested in chat",
+      "uk": "Замовлено в чаті",
+      "be": "Заказана ў чаце"
+    }
+  },
+  {
+    "key": "landing_page.preview.from_points",
+    "values": {
+      "ru": "За баллы канала",
+      "en": "Channel points request",
+      "uk": "Замовлення за бали каналу",
+      "be": "Заказ за балы канала"
+    }
+  },
+  {
+    "key": "landing_page.preview.from_web",
+    "values": {
+      "ru": "Из веб-плеера",
+      "en": "From the web player",
+      "uk": "З вебплеєра",
+      "be": "З вэб-плэера"
+    }
+  },
+  {
+    "key": "landing_page.preview.lyrics_card",
+    "values": {
+      "ru": "Текст синхронизирован",
+      "en": "Lyrics synchronised",
+      "uk": "Текст пісні синхронізовано",
+      "be": "Тэкст песні сінхранізаваны"
+    }
+  },
+  {
+    "key": "landing_page.preview.lyrics_status",
+    "values": {
+      "ru": "Режим караоке включён",
+      "en": "Karaoke mode is on",
+      "uk": "Режим караоке ввімкнено",
+      "be": "Рэжым караоке ўключаны"
+    }
+  },
+  {
+    "key": "landing_page.preview.now_playing",
+    "values": {
+      "ru": "Сейчас играет",
+      "en": "Now playing",
+      "uk": "Зараз грає",
+      "be": "Зараз грае"
+    }
+  },
+  {
+    "key": "landing_page.preview.queue_card",
+    "values": {
+      "ru": "Очередь обновлена",
+      "en": "Queue updated",
+      "uk": "Чергу оновлено",
+      "be": "Чарга абноўлена"
+    }
+  },
+  {
+    "key": "landing_page.preview.queue_one",
+    "values": {
+      "ru": "Neon Skyline",
+      "en": "Neon Skyline",
+      "uk": "Neon Skyline",
+      "be": "Неонавы небасхіл"
+    }
+  },
+  {
+    "key": "landing_page.preview.queue_status",
+    "values": {
+      "ru": "3 трека · 11 минут",
+      "en": "3 tracks · 11 minutes",
+      "uk": "3 треки · 11 хвилин",
+      "be": "3 трэкі · 11 хвілін"
+    }
+  },
+  {
+    "key": "landing_page.preview.queue_three",
+    "values": {
+      "ru": "Afterglow",
+      "en": "Afterglow",
+      "uk": "Afterglow",
+      "be": "Пасляззянне"
+    }
+  },
+  {
+    "key": "landing_page.preview.queue_two",
+    "values": {
+      "ru": "Midnight Drive",
+      "en": "Midnight Drive",
+      "uk": "Midnight Drive",
+      "be": "Паўночная паездка"
+    }
+  },
+  {
+    "key": "landing_page.preview.track",
+    "values": {
+      "ru": "Ночной эфир",
+      "en": "Midnight broadcast",
+      "uk": "Опівнічна трансляція",
+      "be": "Паўночная трансляцыя"
+    }
+  },
+  {
+    "key": "landing_page.preview.up_next",
+    "values": {
+      "ru": "Далее",
+      "en": "Up next",
+      "uk": "Далі",
+      "be": "Далей"
+    }
+  },
+  {
+    "key": "landing_page.scene_preview.added",
+    "values": {
+      "ru": "Трек добавлен в очередь",
+      "en": "Track added to the queue",
+      "uk": "Трек додано до черги",
+      "be": "Трэк дададзены ў чаргу"
+    }
+  },
+  {
+    "key": "landing_page.scene_preview.chat",
+    "values": {
+      "ru": "Чат канала",
+      "en": "Channel chat",
+      "uk": "Чат каналу",
+      "be": "Чат канала"
+    }
+  },
+  {
+    "key": "landing_page.scene_preview.karaoke",
+    "values": {
+      "ru": "Караоке",
+      "en": "Karaoke",
+      "uk": "Караоке",
+      "be": "Караоке"
+    }
+  },
+  {
+    "key": "landing_page.scene_preview.queue",
+    "values": {
+      "ru": "Очередь",
+      "en": "Queue",
+      "uk": "Черга",
+      "be": "Чарга"
+    }
+  },
+  {
+    "key": "landing_page.scene_preview.remote",
+    "values": {
+      "ru": "Пульт",
+      "en": "Remote",
+      "uk": "Дистанційне керування",
+      "be": "Дыстанцыйнае кіраванне"
+    }
+  },
+  {
+    "key": "landing_page.scene_preview.synced",
+    "values": {
+      "ru": "Строки следуют за музыкой",
+      "en": "Every line follows the music",
+      "uk": "Кожен рядок слідує за музикою",
+      "be": "Кожны радок ідзе за музыкай"
+    }
+  },
+  {
+    "key": "landing_page.scenes.control.bullet_one",
+    "values": {
+      "ru": "Текущий трек и очередь в OBS обновляются во время эфира",
+      "en": "The current track and queue update in OBS during the stream",
+      "uk": "Поточний трек і черга оновлюються в OBS під час стриму",
+      "be": "Бягучы трэк і чарга абнаўляюцца ў OBS падчас стрыму"
+    }
+  },
+  {
+    "key": "landing_page.scenes.control.bullet_two",
+    "values": {
+      "ru": "Одни настройки и заказы на компьютере, планшете и телефоне",
+      "en": "The same settings and requests on desktop, tablet and phone",
+      "uk": "Однакові налаштування й замовлення на комп’ютері, планшеті та телефоні",
+      "be": "Аднолькавыя налады і заказы на камп'ютары, планшэце і тэлефоне"
+    }
+  },
+  {
+    "key": "landing_page.scenes.control.description",
+    "values": {
+      "ru": "Добавьте виджет текущего трека в OBS, выберите оформление и открывайте очередь на компьютере или телефоне. Изменения сразу отображаются в плеере и виджетах.",
+      "en": "Add the current-track widget to OBS, choose its appearance and open the queue on your computer or phone. Changes appear in the player and widgets straight away.",
+      "uk": "Додайте віджет поточного треку в OBS, виберіть його вигляд і відкрийте чергу на комп’ютері або телефоні. Зміни одразу з’являться в плеєрі та віджетах.",
+      "be": "Дадайце віджэт бягучага трэка ў OBS, выберыце яго выгляд і адкрыйце чаргу на камп'ютары або тэлефоне. Змяненні адразу з'яўляюцца ў плэеры і віджэтах."
+    }
+  },
+  {
+    "key": "landing_page.scenes.control.eyebrow",
+    "values": {
+      "ru": "Плеер и виджеты",
+      "en": "Player and widgets",
+      "uk": "Плеєр і віджети",
+      "be": "Плэер і віджэты"
+    }
+  },
+  {
+    "key": "landing_page.scenes.control.title",
+    "values": {
+      "ru": "Настройте один раз и управляйте с любого устройства",
+      "en": "Set it up once, control it from any device",
+      "uk": "Налаштуйте один раз, керуйте з будь-якого пристрою",
+      "be": "Наладзьце адзін раз, кіруйце з любой прылады"
+    }
+  },
+  {
+    "key": "landing_page.scenes.player.bullet_one",
+    "values": {
+      "ru": "Синхронизированные тексты с подсветкой слов в караоке",
+      "en": "Synced lyrics with word-by-word karaoke highlighting",
+      "uk": "Синхронізовані тексти пісень із послівним підсвічуванням караоке",
+      "be": "Сінхранізаваны тэкст песні з паслоўным падсвечваннем караоке"
+    }
+  },
+  {
+    "key": "landing_page.scenes.player.bullet_two",
+    "values": {
+      "ru": "Горячие клавиши, плавные переходы и отдельное окно плеера",
+      "en": "Hotkeys, smooth transitions and a separate mini player window",
+      "uk": "Гарячі клавіші, плавний перехід і окреме вікно мініплеєра",
+      "be": "Гарачыя клавішы, плаўны пераход і асобнае акно міні-плэера"
+    }
+  },
+  {
+    "key": "landing_page.scenes.player.description",
+    "values": {
+      "ru": "В плеере видны текущий трек и следующие заказы. Откройте полноэкранный режим с обложкой или видео, включите караоке и настройте звук под свой стрим.",
+      "en": "See what is playing and what comes next. Open the full-screen player with cover art or video, turn on karaoke and adjust the sound for your stream.",
+      "uk": "Дізнавайтеся, що грає і що буде далі. Відкрийте повноекранний плеєр з обкладинкою або відео, увімкніть караоке й налаштуйте звук для стриму.",
+      "be": "Глядзіце, што грае зараз і што будзе далей. Адкрыйце поўнаэкранны плэер з вокладкай або відэа, уключыце караоке і наладзьце гук для стрыму."
+    }
+  },
+  {
+    "key": "landing_page.scenes.player.eyebrow",
+    "values": {
+      "ru": "Воспроизведение и тексты",
+      "en": "Playback and lyrics",
+      "uk": "Відтворення та тексти пісень",
+      "be": "Прайграванне і тэксты песень"
+    }
+  },
+  {
+    "key": "landing_page.scenes.player.title",
+    "values": {
+      "ru": "Управляйте музыкой, не отвлекаясь от стрима",
+      "en": "Control the music without losing focus on your stream",
+      "uk": "Керуйте музикою, не відволікаючись від стриму",
+      "be": "Кіруйце музыкай, не адцягваючыся ад стрыму"
+    }
+  },
+  {
+    "key": "landing_page.scenes.requests.bullet_one",
+    "values": {
+      "ru": "Заказы через чат, баллы канала и страницу канала",
+      "en": "Requests through chat, channel points and the channel page",
+      "uk": "Замовлення через чат, бали каналу та сторінку каналу",
+      "be": "Заказы праз чат, балы канала і старонку канала"
+    }
+  },
+  {
+    "key": "landing_page.scenes.requests.bullet_two",
+    "values": {
+      "ru": "Лимиты, фильтры и ручная модерация",
+      "en": "Limits, filters and manual queue moderation",
+      "uk": "Обмеження, фільтри й ручна модерація черги",
+      "be": "Абмежаванні, фільтры і ручная мадэрацыя чаргі"
+    }
+  },
+  {
+    "key": "landing_page.scenes.requests.description",
+    "values": {
+      "ru": "Зритель отправляет команду {command} или использует награду за баллы. Sharpy найдёт трек, проверит ваши правила и покажет заказ в очереди.",
+      "en": "A viewer sends {command} or redeems a channel points reward. Sharpy finds the track, checks your rules and adds the request to the queue.",
+      "uk": "Глядач надсилає {command} або активує винагороду за бали каналу. Sharpy знаходить трек, перевіряє ваші правила й додає замовлення до черги.",
+      "be": "Глядач адпраўляе {command} або актывуе ўзнагароду за балы канала. Sharpy знаходзіць трэк, правярае вашы правілы і дадае заказ у чаргу."
+    }
+  },
+  {
+    "key": "landing_page.scenes.requests.eyebrow",
+    "values": {
+      "ru": "Заказы от зрителей",
+      "en": "Viewer requests",
+      "uk": "Замовлення глядачів",
+      "be": "Заказы гледачоў"
+    }
+  },
+  {
+    "key": "landing_page.scenes.requests.title",
+    "values": {
+      "ru": "Из сообщения в чате сразу в общую очередь",
+      "en": "From a chat message to the shared queue",
+      "uk": "Від повідомлення в чаті до спільної черги",
+      "be": "Ад паведамлення ў чаце да агульнай чаргі"
+    }
+  },
+  {
+    "key": "landing_page.search.button",
+    "values": {
+      "ru": "Перейти",
+      "en": "Go",
+      "uk": "Перейти",
+      "be": "Перайсці"
+    }
+  },
+  {
+    "key": "landing_page.search.desc",
+    "values": {
+      "ru": "Введите логин или имя канала, чтобы открыть его активную очередь треков или заказать песню",
+      "en": "Enter the Twitch channel login to open its active track queue or order a song",
+      "uk": "Введіть логін каналу Twitch, щоб відкрити його активну чергу треків або замовити пісню",
+      "be": "Увядзіце лагін канала Twitch, каб адкрыць яго актыўную чаргу трэкаў або заказаць песню"
+    }
+  },
+  {
+    "key": "landing_page.search.placeholder",
+    "values": {
+      "ru": "Никнейм или имя канала",
+      "en": "Streamer's nickname",
+      "uk": "Нік стримера",
+      "be": "Нік стрымера"
+    }
+  },
+  {
+    "key": "landing_page.search.title",
+    "values": {
+      "ru": "Перейти к плейлисту канала",
+      "en": "Go to Streamer's Playlist",
+      "uk": "Перейти до списку відтворення стримера",
+      "be": "Перайсці да плэйліста стрымера"
+    }
+  }
+]

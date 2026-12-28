@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "revision": "442a5ec916f1138ca163badf33a6711d1c2af43a5f2cf4fdf23e09eb9c4d2629",
+  "examined": 2982,
+  "keys": 2791,
+  "languages": [
+    "ru",
+    "en",
+    "uk",
+    "be"
+  ],
+  "modules": [
+    "announcements",
+    "blog",
+    "channel",
+    "emotes",
+    "goals-roulette",
+    "history",
+    "hotkeys",
+    "landing",
+    "player",
+    "playlists",
+    "profile-page",
+    "queue",
+    "reviews",
+    "sounds",
+    "status",
+    "stream-polls",
+    "suggestions",
+    "track-rules",
+    "tracks",
+    "twitch-chat"
+  ]
+}

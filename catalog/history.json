@@ -1,0 +1,137 @@
+[
+  {
+    "key": "fields.history_search",
+    "values": {
+      "ru": "Поиск в истории",
+      "en": "Search history",
+      "uk": "Пошук в історії",
+      "be": "Пошук у гісторыі"
+    }
+  },
+  {
+    "key": "history_page.add_all",
+    "values": {
+      "ru": "Всё в очередь",
+      "en": "Queue all",
+      "uk": "Додати всі до черги",
+      "be": "Дадаць усе ў чаргу"
+    }
+  },
+  {
+    "key": "history_page.added_all",
+    "values": {
+      "ru": "Добавлено в очередь треков: {count}",
+      "en": "Tracks added to the queue: {count}",
+      "uk": "Додано треків до черги: {count}",
+      "be": "У чаргу дададзена трэкаў: {count}"
+    }
+  },
+  {
+    "key": "history_page.clear_history",
+    "values": {
+      "ru": "Очистить историю",
+      "en": "Clear history",
+      "uk": "Очистити історію",
+      "be": "Ачысціць гісторыю"
+    }
+  },
+  {
+    "key": "history_page.clear_history_confirm",
+    "values": {
+      "ru": "Очистить всю историю прослушанных треков?",
+      "en": "Clear all played tracks history?",
+      "uk": "Очистити всю історію відтворених треків?",
+      "be": "Ачысціць усю гісторыю прайграных трэкаў?"
+    }
+  },
+  {
+    "key": "history_page.clear_history_title",
+    "values": {
+      "ru": "Очистка истории",
+      "en": "Clear history",
+      "uk": "Очистити історію",
+      "be": "Ачысціць гісторыю"
+    }
+  },
+  {
+    "key": "history_page.desc",
+    "values": {
+      "ru": "История прослушиваний, включая повторные воспроизведения",
+      "en": "Playback history, including repeat plays",
+      "uk": "Історія прослуховувань, включно з повторними відтвореннями",
+      "be": "Гісторыя праслухоўванняў, уключаючы паўторныя прайграванні"
+    }
+  },
+  {
+    "key": "history_page.history_empty",
+    "values": {
+      "ru": "История пуста.",
+      "en": "History is empty.",
+      "uk": "Історія порожня.",
+      "be": "Гісторыя пустая."
+    }
+  },
+  {
+    "key": "history_page.link_copied",
+    "values": {
+      "ru": "Ссылка на историю скопирована",
+      "en": "History link copied",
+      "uk": "Посилання на історію скопійовано",
+      "be": "Спасылка на гісторыю скапіравана"
+    }
+  },
+  {
+    "key": "history_page.load_failed",
+    "values": {
+      "ru": "Не удалось загрузить историю. Попробуйте ещё раз.",
+      "en": "Could not load history. Please retry.",
+      "uk": "Не вдалося завантажити історію. Спробуйте ще раз.",
+      "be": "Не ўдалося загрузіць гісторыю. Паспрабуйце яшчэ раз."
+    }
+  },
+  {
+    "key": "history_page.nothing_found",
+    "values": {
+      "ru": "По вашему запросу ничего не найдено.",
+      "en": "No tracks found for your search.",
+      "uk": "За вашим запитом треків не знайдено.",
+      "be": "Па вашым запыце трэкі не знойдзены."
+    }
+  },
+  {
+    "key": "history_page.order_again",
+    "values": {
+      "ru": "Добавить в очередь",
+      "en": "Add to queue",
+      "uk": "Додати до черги",
+      "be": "Дадаць у чаргу"
+    }
+  },
+  {
+    "key": "history_page.remove_from_history",
+    "values": {
+      "ru": "Удалить из истории",
+      "en": "Remove from history",
+      "uk": "Видалити з історії",
+      "be": "Выдаліць з гісторыі"
+    }
+  },
+  {
+    "key": "history_page.replay",
+    "values": {
+      "ru": "Включить снова",
+      "en": "Play again",
+      "uk": "Відтворити знову",
+      "be": "Прайграць зноў"
+    }
+  },
+  {
+    "key": "history_page.track_added_to_queue",
+    "values": {
+      "ru": "Трек добавлен в очередь!",
+      "en": "Track added to queue!",
+      "uk": "Трек додано до черги!",
+      "be": "Трэк дададзены ў чаргу!"
+    }
+  }
+]

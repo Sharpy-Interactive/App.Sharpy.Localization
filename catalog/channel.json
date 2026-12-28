@@ -1,0 +1,227 @@
+[
+  {
+    "key": "app.player_search_desc",
+    "values": {
+      "ru": "Введите имя канала Twitch, чтобы открыть музыкальный плеер для этого канала",
+      "en": "Enter a Twitch channel name to open its music player",
+      "uk": "Введіть назву каналу Twitch, щоб відкрити його музичний плеєр",
+      "be": "Увядзіце назву канала Twitch, каб адкрыць яго музычны плэер"
+    }
+  },
+  {
+    "key": "app.search_results",
+    "values": {
+      "ru": "Результаты поиска",
+      "en": "Search results",
+      "uk": "Результати пошуку",
+      "be": "Вынікі пошуку"
+    }
+  },
+  {
+    "key": "apps_page.drawer.my_apps",
+    "values": {
+      "ru": "Консоль",
+      "en": "Console",
+      "uk": "Консоль",
+      "be": "Кансоль"
+    }
+  },
+  {
+    "key": "apps.search_desc",
+    "values": {
+      "ru": "Введите имя канала Twitch, чтобы открыть студию приложений для этого канала",
+      "en": "Enter a Twitch channel name to open its app studio",
+      "uk": "Введіть назву каналу Twitch, щоб відкрити його студію застосунків",
+      "be": "Увядзіце назву канала Twitch, каб адкрыць яго студыю праграм"
+    }
+  },
+  {
+    "key": "channel_card.player.idle",
+    "values": {
+      "ru": "Плеер выключен",
+      "en": "Player off",
+      "uk": "Плеєр вимкнено",
+      "be": "Плэер выключаны"
+    }
+  },
+  {
+    "key": "channel_card.player.paused",
+    "values": {
+      "ru": "Плеер на паузе",
+      "en": "Player paused",
+      "uk": "Плеєр на паузі",
+      "be": "Плэер на паўзе"
+    }
+  },
+  {
+    "key": "channel_card.player.playing",
+    "values": {
+      "ru": "Играет музыка",
+      "en": "Music is playing",
+      "uk": "Музика грає",
+      "be": "Грае музыка"
+    }
+  },
+  {
+    "key": "channel_card.player.queued",
+    "values": {
+      "ru": "Плеер выключен, в очереди есть треки",
+      "en": "Player off, tracks are queued",
+      "uk": "Плеєр вимкнено, треки в черзі",
+      "be": "Плэер выключаны, у чарзе ёсць трэкі"
+    }
+  },
+  {
+    "key": "channel_card.queue",
+    "values": {
+      "ru": "В очереди {{tracks}}",
+      "en": "{{tracks}} in the queue",
+      "uk": "У черзі: {{tracks}}",
+      "be": "У чарзе: {{tracks}}"
+    }
+  },
+  {
+    "key": "channel_card.queue_empty",
+    "values": {
+      "ru": "Очередь пуста",
+      "en": "The queue is empty",
+      "uk": "Черга порожня",
+      "be": "Чарга пустая"
+    }
+  },
+  {
+    "key": "channel_card.requesters",
+    "values": {
+      "ru": "Заказывают: {{count}}",
+      "en": "Requesting: {{count}}",
+      "uk": "Замовляють: {{count}}",
+      "be": "Заказваюць: {{count}}"
+    }
+  },
+  {
+    "key": "channel_card.viewers",
+    "values": {
+      "ru": "{{count}} зрителей",
+      "en": "{{count}} viewers",
+      "uk": "Глядачів: {{count}}",
+      "be": "Гледачы: {{count}}"
+    }
+  },
+  {
+    "key": "channel_card.viewers_short",
+    "values": {
+      "ru": "{{count}} зр.",
+      "en": "{{count}} watching",
+      "uk": "Дивляться: {{count}}",
+      "be": "Глядзяць: {{count}}"
+    }
+  },
+  {
+    "key": "channel_search.doc_title_player",
+    "values": {
+      "ru": "Sharpy Player – Поиск музыкального плеера каналов",
+      "en": "Sharpy Player – Channel music player search",
+      "uk": "Sharpy Player – пошук музичного плеєра каналу",
+      "be": "Sharpy Player – пошук музычнага плэера канала"
+    }
+  },
+  {
+    "key": "channel_search.empty_hint",
+    "values": {
+      "ru": "Введите логин канала Twitch, чтобы открыть его страницу",
+      "en": "Enter a Twitch channel login to open its page",
+      "uk": "Введіть логін каналу Twitch, щоб відкрити його сторінку",
+      "be": "Увядзіце лагін канала Twitch, каб адкрыць яго старонку"
+    }
+  },
+  {
+    "key": "channel_search.not_found_hint",
+    "values": {
+      "ru": "Проверьте написание логина Twitch",
+      "en": "Check the spelling of the Twitch login",
+      "uk": "Перевірте правильність написання логіна Twitch",
+      "be": "Праверце правільнасць напісання лагіна Twitch"
+    }
+  },
+  {
+    "key": "channel_search.recent",
+    "values": {
+      "ru": "Недавние",
+      "en": "Recent",
+      "uk": "Нещодавні",
+      "be": "Нядаўнія"
+    }
+  },
+  {
+    "key": "channel_search.tracked",
+    "values": {
+      "ru": "Отслеживаемые каналы",
+      "en": "Tracked channels",
+      "uk": "Відстежувані канали",
+      "be": "Каналы, за якімі вы сочыце"
+    }
+  },
+  {
+    "key": "channel_search.your_channel",
+    "values": {
+      "ru": "Ваш канал",
+      "en": "Your channel",
+      "uk": "Ваш канал",
+      "be": "Ваш канал"
+    }
+  },
+  {
+    "key": "fields.channel_name",
+    "values": {
+      "ru": "Имя канала",
+      "en": "Channel name",
+      "uk": "Назва каналу",
+      "be": "Назва канала"
+    }
+  },
+  {
+    "key": "fields.channel_name_placeholder",
+    "values": {
+      "ru": "Например: twitch",
+      "en": "E.g.: twitch",
+      "uk": "Напр.: twitch",
+      "be": "Напрыклад: twitch"
+    }
+  },
+  {
+    "key": "sounds.search_desc",
+    "values": {
+      "ru": "Введите имя канала Twitch, чтобы открыть звуковую студию для этого канала",
+      "en": "Enter a Twitch channel name to open its sound studio",
+      "uk": "Введіть назву каналу Twitch, щоб відкрити його студію звуків",
+      "be": "Увядзіце назву канала Twitch, каб адкрыць яго гукавую студыю"
+    }
+  },
+  {
+    "key": "twitch_user_search.label",
+    "values": {
+      "ru": "Логин Twitch",
+      "en": "Twitch login",
+      "uk": "Логін Twitch",
+      "be": "Лагін Twitch"
+    }
+  },
+  {
+    "key": "twitch_user_search.placeholder",
+    "values": {
+      "ru": "Например: twitch",
+      "en": "E.g.: twitch",
+      "uk": "Напр.: twitch",
+      "be": "Напрыклад: twitch"
+    }
+  },
+  {
+    "key": "twitch_user_search.verify_error",
+    "values": {
+      "ru": "Ошибка проверки пользователя",
+      "en": "User verification error",
+      "uk": "Помилка перевірки користувача",
+      "be": "Памылка праверкі карыстальніка"
+    }
+  }
+]

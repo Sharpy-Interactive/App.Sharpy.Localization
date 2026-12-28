@@ -1,0 +1,155 @@
+[
+  {
+    "key": "twitch_chat.action",
+    "values": {
+      "ru": "Чат Twitch",
+      "en": "Twitch chat",
+      "uk": "Чат Twitch",
+      "be": "Чат Twitch"
+    }
+  },
+  {
+    "key": "twitch_chat.back_to_chat",
+    "values": {
+      "ru": "Назад к чату",
+      "en": "Back to chat",
+      "uk": "Назад до чату",
+      "be": "Назад да чата"
+    }
+  },
+  {
+    "key": "twitch_chat.frame_title",
+    "values": {
+      "ru": "Чат Twitch канала {{channel}}",
+      "en": "Twitch chat for {{channel}}",
+      "uk": "Чат Twitch каналу {{channel}}",
+      "be": "Чат Twitch канала {{channel}}"
+    }
+  },
+  {
+    "key": "twitch_chat.menu_info",
+    "values": {
+      "ru": "Информация",
+      "en": "Info",
+      "uk": "Інформація",
+      "be": "Інфармацыя"
+    }
+  },
+  {
+    "key": "twitch_chat.menu_open_channel",
+    "values": {
+      "ru": "Открыть канал",
+      "en": "Open channel",
+      "uk": "Відкрити канал",
+      "be": "Адкрыць канал"
+    }
+  },
+  {
+    "key": "twitch_chat.menu_open_chat",
+    "values": {
+      "ru": "Открыть чат",
+      "en": "Open chat",
+      "uk": "Відкрити чат",
+      "be": "Адкрыць чат"
+    }
+  },
+  {
+    "key": "twitch_chat.more",
+    "values": {
+      "ru": "Ещё",
+      "en": "More",
+      "uk": "Більше",
+      "be": "Яшчэ"
+    }
+  },
+  {
+    "key": "twitch_chat.move",
+    "values": {
+      "ru": "Переместить чат",
+      "en": "Move chat",
+      "uk": "Перемістити чат",
+      "be": "Перамясціць чат"
+    }
+  },
+  {
+    "key": "twitch_chat.open",
+    "values": {
+      "ru": "Открыть чат Twitch",
+      "en": "Open Twitch chat",
+      "uk": "Відкрити чат Twitch",
+      "be": "Адкрыць чат Twitch"
+    }
+  },
+  {
+    "key": "twitch_chat.open_channel",
+    "values": {
+      "ru": "Открыть канал на Twitch",
+      "en": "Open channel on Twitch",
+      "uk": "Відкрити канал на Twitch",
+      "be": "Адкрыць канал на Twitch"
+    }
+  },
+  {
+    "key": "twitch_chat.open_window",
+    "values": {
+      "ru": "Открыть чат в новом окне",
+      "en": "Open chat in a new window",
+      "uk": "Відкрити чат у новому вікні",
+      "be": "Адкрыць чат у новым акне"
+    }
+  },
+  {
+    "key": "twitch_chat.points_currency",
+    "values": {
+      "ru": "Валюта канала: {{name}}",
+      "en": "Channel currency: {{name}}",
+      "uk": "Валюта каналу: {{name}}",
+      "be": "Валюта канала: {{name}}"
+    }
+  },
+  {
+    "key": "twitch_chat.points_hint",
+    "values": {
+      "ru": "Точный баланс и активация наград доступны в официальном чате Twitch после входа.",
+      "en": "Your exact balance and reward redemptions are available in the official Twitch chat after you sign in.",
+      "uk": "Точний баланс і використання винагород доступні в офіційному чаті Twitch після входу.",
+      "be": "Дакладны баланс і атрыманне ўзнагарод даступныя ў афіцыйным чаце Twitch пасля ўваходу."
+    }
+  },
+  {
+    "key": "twitch_chat.points_title",
+    "values": {
+      "ru": "Баллы и награды",
+      "en": "Channel points and rewards",
+      "uk": "Бали каналу та винагороди",
+      "be": "Балы канала і ўзнагароды"
+    }
+  },
+  {
+    "key": "twitch_chat.resize",
+    "values": {
+      "ru": "Изменить размер чата",
+      "en": "Resize chat",
+      "uk": "Змінити розмір чату",
+      "be": "Змяніць памер чата"
+    }
+  },
+  {
+    "key": "twitch_chat.rewards_hint",
+    "values": {
+      "ru": "В окне Twitch нажмите на значок баллов рядом с полем сообщения.",
+      "en": "In the Twitch window, select the points icon next to the message field.",
+      "uk": "У вікні Twitch виберіть значок балів поруч із полем повідомлення.",
+      "be": "У акне Twitch выберыце значок балаў побач з полем паведамлення."
+    }
+  },
+  {
+    "key": "twitch_chat.title",
+    "values": {
+      "ru": "Чат канала",
+      "en": "Channel chat",
+      "uk": "Чат каналу",
+      "be": "Чат канала"
+    }
+  }
+]

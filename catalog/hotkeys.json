@@ -1,0 +1,515 @@
+[
+  {
+    "key": "fields.description_placeholder",
+    "values": {
+      "ru": "Например: Пропускает трек и проигрывает звук",
+      "en": "E.g.: Skips the track and plays a sound",
+      "uk": "Напр.: пропускає трек і відтворює звук",
+      "be": "Напрыклад: прапускае трэк і прайграе гук"
+    }
+  },
+  {
+    "key": "fields.hotkey_name",
+    "values": {
+      "ru": "Название хоткея",
+      "en": "Hotkey name",
+      "uk": "Назва гарячої клавіші",
+      "be": "Назва гарачай клавішы"
+    }
+  },
+  {
+    "key": "fields.hotkey_name_placeholder",
+    "values": {
+      "ru": "Например: Скип с эффектом",
+      "en": "E.g.: Skip with effect",
+      "uk": "Напр.: пропуск з ефектом",
+      "be": "Напрыклад: прапусціць з эфектам"
+    }
+  },
+  {
+    "key": "hotkeys.add_custom_hotkey",
+    "values": {
+      "ru": "Добавить хоткей Консоли",
+      "en": "Add Console Hotkey",
+      "uk": "Додати гарячу клавішу консолі",
+      "be": "Дадаць гарачую клавішу Кансолі"
+    }
+  },
+  {
+    "key": "hotkeys.assigned_combo",
+    "values": {
+      "ru": "Назначенная комбинация",
+      "en": "Assigned Combination",
+      "uk": "Призначена комбінація",
+      "be": "Прызначанае спалучэнне"
+    }
+  },
+  {
+    "key": "hotkeys.cancel_recording_tooltip",
+    "values": {
+      "ru": "Отменить запись (Esc)",
+      "en": "Cancel recording (Esc)",
+      "uk": "Скасувати запис (Esc)",
+      "be": "Скасаваць запіс (Esc)"
+    }
+  },
+  {
+    "key": "hotkeys.clear_tooltip",
+    "values": {
+      "ru": "Очистить горячую клавишу",
+      "en": "Clear hotkey",
+      "uk": "Очистити комбінацію",
+      "be": "Ачысціць гарачую клавішу"
+    }
+  },
+  {
+    "key": "hotkeys.conflict_message",
+    "values": {
+      "ru": "Конфликт: комбинация совпадает с «{actions}»",
+      "en": "Conflict: combination matches \"{actions}\"",
+      "uk": "Конфлікт: комбінація збігається з «{actions}»",
+      "be": "Канфлікт: спалучэнне супадае з «{actions}»"
+    }
+  },
+  {
+    "key": "hotkeys.conflicts_desc",
+    "values": {
+      "ru": "Одна и та же комбинация назначена на несколько действий (карточки подсвечены красной рамкой). Сохранение заблокировано до устранения дубликатов.",
+      "en": "The same key combination is assigned to multiple actions (cards highlighted in red). Saving is blocked until duplicates are resolved.",
+      "uk": "Одну комбінацію призначено кільком діям (картки виділено червоним). Збереження заблоковано до усунення дублікатів.",
+      "be": "Адно спалучэнне клавіш прызначана некалькім дзеянням (карткі падсвечаны чырвоным). Захаванне заблакіравана, пакуль не ліквідаваны дублікаты."
+    }
+  },
+  {
+    "key": "hotkeys.conflicts_detected",
+    "values": {
+      "ru": "Обнаружены конфликты комбинаций клавиш!",
+      "en": "Key combination conflicts detected!",
+      "uk": "Виявлено конфлікти комбінацій клавіш!",
+      "be": "Выяўлены канфлікты спалучэнняў клавіш!"
+    }
+  },
+  {
+    "key": "hotkeys.custom_action_fallback_name",
+    "values": {
+      "ru": "хоткея",
+      "en": "hotkey",
+      "uk": "гаряча клавіша",
+      "be": "гарачая клавіша"
+    }
+  },
+  {
+    "key": "hotkeys.custom_action_missing",
+    "values": {
+      "ru": "Действие для «{name}» не выбрано",
+      "en": "No action selected for “{name}”",
+      "uk": "Для «{name}» не вибрано дію",
+      "be": "Для «{name}» не выбрана дзеянне"
+    }
+  },
+  {
+    "key": "hotkeys.custom_apps_desc",
+    "values": {
+      "ru": "Назначьте глобальные комбинации клавиш для быстрого выполнения Low-Code скриптов из Консоли с возможностью передачи параметров (params).",
+      "en": "Assign global key combinations to quickly execute Low-Code Console scripts with optional parameters (params).",
+      "uk": "Призначайте глобальні комбінації для швидкого виконання скриптів Low-Code Console з необов’язковими параметрами (params).",
+      "be": "Прызначайце глабальныя спалучэнні клавіш для хуткага запуску скрыптоў Low-Code Кансолі з неабавязковымі параметрамі (params)."
+    }
+  },
+  {
+    "key": "hotkeys.custom_apps_title",
+    "values": {
+      "ru": "Пользовательские Хоткеи (Консоль)",
+      "en": "Custom Console Hotkeys",
+      "uk": "Власні гарячі клавіші консолі",
+      "be": "Уласныя гарачыя клавішы Кансолі"
+    }
+  },
+  {
+    "key": "hotkeys.delete_hotkey_tooltip",
+    "values": {
+      "ru": "Удалить хоткей",
+      "en": "Delete hotkey",
+      "uk": "Видалити гарячу клавішу",
+      "be": "Выдаліць гарачую клавішу"
+    }
+  },
+  {
+    "key": "hotkeys.edit_tooltip",
+    "values": {
+      "ru": "Изменить комбинацию клавиш",
+      "en": "Change key combination",
+      "uk": "Змінити комбінацію клавіш",
+      "be": "Змяніць спалучэнне клавіш"
+    }
+  },
+  {
+    "key": "hotkeys.export_error_toast",
+    "values": {
+      "ru": "Ошибка при экспорте файла конфигурации",
+      "en": "Error exporting configuration file",
+      "uk": "Помилка експорту файлу конфігурації",
+      "be": "Памылка экспарту файла канфігурацыі"
+    }
+  },
+  {
+    "key": "hotkeys.export_toast",
+    "values": {
+      "ru": "Файл конфигурации горячих клавиш экспортирован",
+      "en": "Hotkey configuration file exported",
+      "uk": "Файл конфігурації гарячих клавіш експортовано",
+      "be": "Файл канфігурацыі гарачых клавіш экспартаваны"
+    }
+  },
+  {
+    "key": "hotkeys.groups.global",
+    "values": {
+      "ru": "Глобальные",
+      "en": "Global",
+      "uk": "Глобальні",
+      "be": "Глабальныя"
+    }
+  },
+  {
+    "key": "hotkeys.groups.navigation",
+    "values": {
+      "ru": "Навигация",
+      "en": "Navigation",
+      "uk": "Навігація",
+      "be": "Навігацыя"
+    }
+  },
+  {
+    "key": "hotkeys.groups.playback",
+    "values": {
+      "ru": "Воспроизведение",
+      "en": "Playback",
+      "uk": "Відтворення",
+      "be": "Прайграванне"
+    }
+  },
+  {
+    "key": "hotkeys.groups.queue",
+    "values": {
+      "ru": "Очередь",
+      "en": "Queue",
+      "uk": "Черга",
+      "be": "Чарга"
+    }
+  },
+  {
+    "key": "hotkeys.groups.track",
+    "values": {
+      "ru": "Трек",
+      "en": "Track",
+      "uk": "Трек",
+      "be": "Трэк"
+    }
+  },
+  {
+    "key": "hotkeys.groups.view",
+    "values": {
+      "ru": "Плеер и вид",
+      "en": "Player & view",
+      "uk": "Плеєр і вигляд",
+      "be": "Плэер і выгляд"
+    }
+  },
+  {
+    "key": "hotkeys.held",
+    "values": {
+      "ru": "Удерживается:",
+      "en": "Held:",
+      "uk": "Утримуються:",
+      "be": "Націснутыя:"
+    }
+  },
+  {
+    "key": "hotkeys.key_esc",
+    "values": {
+      "ru": "Esc",
+      "en": "Esc",
+      "uk": "Esc",
+      "be": "Esc"
+    }
+  },
+  {
+    "key": "hotkeys.new_custom_hotkey_name",
+    "values": {
+      "ru": "Новый хоткей Консоли",
+      "en": "New Console Hotkey",
+      "uk": "Нова гаряча клавіша консолі",
+      "be": "Новая гарачая клавіша Кансолі"
+    }
+  },
+  {
+    "key": "hotkeys.no_custom_hotkeys",
+    "values": {
+      "ru": "Нет пользовательских хоткеев Консоли. Нажмите «+ Добавить хоткей Консоли», чтобы создать первый хоткей.",
+      "en": "No custom Console hotkeys. Click \"+ Add Console Hotkey\" to create your first hotkey.",
+      "uk": "Власних гарячих клавіш консолі немає. Натисніть «+ Додати гарячу клавішу консолі», щоб створити першу.",
+      "be": "Уласных гарачых клавіш Кансолі няма. Націсніце «+ Дадаць гарачую клавішу Кансолі», каб стварыць першую."
+    }
+  },
+  {
+    "key": "hotkeys.not_assigned",
+    "values": {
+      "ru": "Не назначено",
+      "en": "Not assigned",
+      "uk": "Не призначено",
+      "be": "Не прызначана"
+    }
+  },
+  {
+    "key": "hotkeys.not_assigned_tooltip",
+    "values": {
+      "ru": "Клавиша не назначена. Нажмите, чтобы задать",
+      "en": "Key not assigned. Click to set",
+      "uk": "Клавішу не призначено. Натисніть для налаштування",
+      "be": "Клавіша не прызначана. Націсніце, каб задаць"
+    }
+  },
+  {
+    "key": "hotkeys.page.reset_all",
+    "values": {
+      "ru": "Сбросить все",
+      "en": "Reset all",
+      "uk": "Скинути все",
+      "be": "Скінуць усё"
+    }
+  },
+  {
+    "key": "hotkeys.presets.export",
+    "values": {
+      "ru": "Экспорт JSON",
+      "en": "Export JSON",
+      "uk": "Експорт JSON",
+      "be": "Экспарт JSON"
+    }
+  },
+  {
+    "key": "hotkeys.presets.import",
+    "values": {
+      "ru": "Импорт JSON",
+      "en": "Import JSON",
+      "uk": "Імпорт JSON",
+      "be": "Імпарт JSON"
+    }
+  },
+  {
+    "key": "hotkeys.presets.import_error",
+    "values": {
+      "ru": "Некорректный JSON файл конфигурации",
+      "en": "Invalid configuration JSON file",
+      "uk": "Некоректний файл конфігурації JSON",
+      "be": "Няправільны файл канфігурацыі JSON"
+    }
+  },
+  {
+    "key": "hotkeys.presets.import_success",
+    "values": {
+      "ru": "Горячие клавиши успешно импортированы",
+      "en": "Hotkeys imported successfully",
+      "uk": "Гарячі клавіші успішно імпортовано",
+      "be": "Гарачыя клавішы паспяхова імпартаваны"
+    }
+  },
+  {
+    "key": "hotkeys.presets.swap",
+    "values": {
+      "ru": "Обменять",
+      "en": "Swap",
+      "uk": "Поміняти місцями",
+      "be": "Памяняць месцамі"
+    }
+  },
+  {
+    "key": "hotkeys.reassign_tooltip",
+    "values": {
+      "ru": "Нажмите, чтобы переназначить сочетание",
+      "en": "Click to reassign shortcut",
+      "uk": "Натисніть, щоб перепризначити комбінацію",
+      "be": "Націсніце, каб перапрызначыць спалучэнне"
+    }
+  },
+  {
+    "key": "hotkeys.record",
+    "values": {
+      "ru": "Записать",
+      "en": "Record",
+      "uk": "Записати",
+      "be": "Запісаць"
+    }
+  },
+  {
+    "key": "hotkeys.recording_desc",
+    "values": {
+      "ru": "Нажмите клавишу или сочетание (например {alt} + {one}, {shift} + {n}, {backquote} или {bracket}).",
+      "en": "Press a key or combination (e.g., {alt} + {one}, {shift} + {n}, {backquote}, or {bracket}).",
+      "uk": "Натисніть клавішу або комбінацію (напр., {alt} + {one}, {shift} + {n}, {backquote} або {bracket}).",
+      "be": "Націсніце клавішу або спалучэнне (напрыклад, {alt} + {one}, {shift} + {n}, {backquote} або {bracket})."
+    }
+  },
+  {
+    "key": "hotkeys.recording_label",
+    "values": {
+      "ru": "Запись...",
+      "en": "Recording...",
+      "uk": "Запис…",
+      "be": "Запіс..."
+    }
+  },
+  {
+    "key": "hotkeys.recording_title",
+    "values": {
+      "ru": "Режим записи комбинации",
+      "en": "Shortcut Recording Mode",
+      "uk": "Режим запису комбінації",
+      "be": "Рэжым запісу спалучэння"
+    }
+  },
+  {
+    "key": "hotkeys.reset_all_toast",
+    "values": {
+      "ru": "Все комбинации сброшены по умолчанию",
+      "en": "All shortcuts reset to defaults",
+      "uk": "Усі комбінації скинуто до стандартних",
+      "be": "Усе спалучэнні скінуты да прадвызначаных"
+    }
+  },
+  {
+    "key": "hotkeys.reset_defaults",
+    "values": {
+      "ru": "По умолчанию",
+      "en": "Default",
+      "uk": "За замовчуванням",
+      "be": "Прадвызначаныя"
+    }
+  },
+  {
+    "key": "hotkeys.reset_defaults_tooltip",
+    "values": {
+      "ru": "Сбросить все сочетания к стандартным (требуется сохранение)",
+      "en": "Reset all shortcuts to defaults (saving required)",
+      "uk": "Скинути всі комбінації до стандартних (потрібне збереження)",
+      "be": "Скінуць усе спалучэнні да прадвызначаных (патрэбна захаванне)"
+    }
+  },
+  {
+    "key": "hotkeys.reset_single_tooltip",
+    "values": {
+      "ru": "Сбросить к умолчанию: {key}",
+      "en": "Reset to default: {key}",
+      "uk": "Скинути до стандартної: {key}",
+      "be": "Скінуць да прадвызначанага: {key}"
+    }
+  },
+  {
+    "key": "hotkeys.reset_toast",
+    "values": {
+      "ru": "Изменения горячих клавиш сброшены",
+      "en": "Hotkey changes reset",
+      "uk": "Зміни гарячих клавіш скинуто",
+      "be": "Змяненні гарачых клавіш скінуты"
+    }
+  },
+  {
+    "key": "hotkeys.row.change_aria",
+    "values": {
+      "ru": "{action}: {combo}. Нажмите, чтобы изменить",
+      "en": "{action}: {combo}. Press to change",
+      "uk": "{action}: {combo}. Натисніть, щоб змінити",
+      "be": "{action}: {combo}. Націсніце, каб змяніць"
+    }
+  },
+  {
+    "key": "hotkeys.row.changed",
+    "values": {
+      "ru": "Изменено",
+      "en": "Changed",
+      "uk": "Змінено",
+      "be": "Зменена"
+    }
+  },
+  {
+    "key": "hotkeys.row.in_menu",
+    "values": {
+      "ru": "В меню",
+      "en": "In menu",
+      "uk": "У меню",
+      "be": "У меню"
+    }
+  },
+  {
+    "key": "hotkeys.row.pending_conflict",
+    "values": {
+      "ru": "{combo} уже назначено на «{actions}». Переназначить?",
+      "en": "{combo} is already used by “{actions}”. Reassign?",
+      "uk": "{combo} вже використовується для «{actions}». Перепризначити?",
+      "be": "{combo} ужо выкарыстоўваецца для «{actions}». Перапрызначыць?"
+    }
+  },
+  {
+    "key": "hotkeys.row.press_keys",
+    "values": {
+      "ru": "Нажмите сочетание…",
+      "en": "Press a combination…",
+      "uk": "Натисніть комбінацію…",
+      "be": "Націсніце спалучэнне…"
+    }
+  },
+  {
+    "key": "hotkeys.row.reassign",
+    "values": {
+      "ru": "Переназначить",
+      "en": "Reassign",
+      "uk": "Перепризначити",
+      "be": "Перапрызначыць"
+    }
+  },
+  {
+    "key": "hotkeys.saved_toast",
+    "values": {
+      "ru": "Настройки горячих клавиш сохранены",
+      "en": "Hotkey settings saved",
+      "uk": "Налаштування гарячих клавіш збережено",
+      "be": "Налады гарачых клавіш захаваны"
+    }
+  },
+  {
+    "key": "hotkeys.subtitle",
+    "values": {
+      "ru": "Удобное управление плеером и сайтом. Поддерживаются сочетания с Alt, Shift и Ctrl.",
+      "en": "Convenient player and site control. Key combinations with Alt, Shift, and Ctrl are supported.",
+      "uk": "Зручне керування плеєром і сайтом. Підтримуються комбінації клавіш із Alt, Shift та Ctrl.",
+      "be": "Зручнае кіраванне плэерам і сайтам. Падтрымліваюцца спалучэнні клавіш Alt, Shift і Ctrl."
+    }
+  },
+  {
+    "key": "hotkeys.swap_toast",
+    "values": {
+      "ru": "Комбинации клавиш успешно поменяны местами",
+      "en": "Key combinations swapped successfully",
+      "uk": "Комбінації успішно поміняно місцями",
+      "be": "Спалучэнні клавіш паспяхова памяняліся месцамі"
+    }
+  },
+  {
+    "key": "hotkeys.title",
+    "values": {
+      "ru": "Горячие клавиши",
+      "en": "Hotkeys",
+      "uk": "Гарячі клавіші",
+      "be": "Гарачыя клавішы"
+    }
+  },
+  {
+    "key": "navigation.player_search",
+    "values": {
+      "ru": "Поиск каналов",
+      "en": "Channel Search",
+      "uk": "Пошук каналів",
+      "be": "Пошук канала"
+    }
+  }
+]

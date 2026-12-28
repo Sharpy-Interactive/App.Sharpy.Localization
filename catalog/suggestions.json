@@ -1,0 +1,1811 @@
+[
+  {
+    "key": "suggestions.access_panel",
+    "values": {
+      "ru": "Доступ",
+      "en": "Access",
+      "uk": "Доступ",
+      "be": "Доступ"
+    }
+  },
+  {
+    "key": "suggestions.action_error",
+    "values": {
+      "ru": "Не удалось выполнить действие. Попробуйте снова.",
+      "en": "Couldn't perform this action. Please try again.",
+      "uk": "Не вдалося виконати дію. Спробуйте ще раз.",
+      "be": "Не ўдалося выканаць дзеянне. Паўтарыце спробу."
+    }
+  },
+  {
+    "key": "suggestions.already_handled",
+    "values": {
+      "ru": "Этот вариант уже обработан. Его нельзя повторно поддержать через отправку.",
+      "en": "This suggestion has already been handled and cannot receive new votes.",
+      "uk": "Цю пропозицію вже опрацьовано, вона не може отримувати нові голоси.",
+      "be": "Гэтая прапанова ўжо апрацавана і не можа атрымліваць новыя галасы."
+    }
+  },
+  {
+    "key": "suggestions.appearance",
+    "values": {
+      "ru": "Оформление доски",
+      "en": "Board appearance",
+      "uk": "Вигляд дошки",
+      "be": "Знешні выгляд дошкі"
+    }
+  },
+  {
+    "key": "suggestions.appearance_hint",
+    "values": {
+      "ru": "Палитра, обложка и фон применяются к публичной странице и предпросмотру.",
+      "en": "Palette, cover and background apply to the public page and preview.",
+      "uk": "Палітра, обкладинка та фон застосовуються до публічної сторінки й попереднього перегляду.",
+      "be": "Палітра, вокладка і фон ужываюцца да публічнай старонкі і папярэдняга прагляду."
+    }
+  },
+  {
+    "key": "suggestions.approve",
+    "values": {
+      "ru": "Принять",
+      "en": "Approve",
+      "uk": "Схвалити",
+      "be": "Ухваліць"
+    }
+  },
+  {
+    "key": "suggestions.approved",
+    "values": {
+      "ru": "Одобрено",
+      "en": "Approved",
+      "uk": "Схвалено",
+      "be": "Ухвалена"
+    }
+  },
+  {
+    "key": "suggestions.auth_required",
+    "values": {
+      "ru": "Чтобы отправить предложение, войдите в Sharpy через Twitch.",
+      "en": "Sign in to Sharpy through Twitch to submit a suggestion.",
+      "uk": "Увійдіть до Sharpy через Twitch, щоб надіслати пропозицію.",
+      "be": "Увайдзіце ў Sharpy праз Twitch, каб адправіць прапанову."
+    }
+  },
+  {
+    "key": "suggestions.author_limit",
+    "values": {
+      "ru": "У вас уже 30 активных предложений на этой доске. Дождитесь их обработки.",
+      "en": "You already have 30 active suggestions on this board. Wait until some are handled.",
+      "uk": "У вас уже є 30 активних пропозицій на цій дошці. Дочекайтеся опрацювання деяких із них.",
+      "be": "У вас ужо 30 актыўных прапаноў на гэтай дошцы. Пачакайце, пакуль некаторыя з іх апрацуюць."
+    }
+  },
+  {
+    "key": "suggestions.background",
+    "values": {
+      "ru": "Фон карточки",
+      "en": "Card background",
+      "uk": "Фон картки",
+      "be": "Фон карткі"
+    }
+  },
+  {
+    "key": "suggestions.bg_color",
+    "values": {
+      "ru": "Цвет",
+      "en": "Color",
+      "uk": "Колір",
+      "be": "Колер"
+    }
+  },
+  {
+    "key": "suggestions.bg_gradient",
+    "values": {
+      "ru": "Градиент",
+      "en": "Gradient",
+      "uk": "Градієнт",
+      "be": "Градыент"
+    }
+  },
+  {
+    "key": "suggestions.bg_image",
+    "values": {
+      "ru": "Изображение",
+      "en": "Image",
+      "uk": "Зображення",
+      "be": "Выява"
+    }
+  },
+  {
+    "key": "suggestions.bg_none",
+    "values": {
+      "ru": "Системный",
+      "en": "System",
+      "uk": "Системний",
+      "be": "Сістэмны"
+    }
+  },
+  {
+    "key": "suggestions.blocked_word",
+    "values": {
+      "ru": "Предложение содержит запрещённое выражение.",
+      "en": "The suggestion contains a blocked phrase.",
+      "uk": "Пропозиція містить заборонену фразу.",
+      "be": "Прапанова змяшчае забароненую фразу."
+    }
+  },
+  {
+    "key": "suggestions.blocked_words",
+    "values": {
+      "ru": "Запрещённые слова",
+      "en": "Blocked words",
+      "uk": "Заборонені слова",
+      "be": "Забароненыя словы"
+    }
+  },
+  {
+    "key": "suggestions.blocked_words_hint",
+    "values": {
+      "ru": "Одно слово или выражение на строку, до 30.",
+      "en": "One word or phrase per line, up to 30.",
+      "uk": "Одне слово або фраза в рядку, до 30.",
+      "be": "Адно слова або фраза на радок, да 30."
+    }
+  },
+  {
+    "key": "suggestions.board_count",
+    "values": {
+      "ru": "Досок: {count}",
+      "en": "Boards: {count}",
+      "uk": "Дошок: {count}",
+      "be": "Дошкі: {count}"
+    }
+  },
+  {
+    "key": "suggestions.board_deleted",
+    "values": {
+      "ru": "Доска и её предложения удалены.",
+      "en": "Board and its suggestions deleted.",
+      "uk": "Дошку та її пропозиції видалено.",
+      "be": "Дошка і яе прапановы выдалены."
+    }
+  },
+  {
+    "key": "suggestions.board_full",
+    "values": {
+      "ru": "Доска достигла лимита в 5000 предложений. Обратитесь к стримеру.",
+      "en": "This board reached its 5,000-suggestion limit. Contact the streamer.",
+      "uk": "На цій дошці досягнуто ліміту в 5000 пропозицій. Зверніться до стримера.",
+      "be": "На гэтай дошцы дасягнута мяжа ў 5000 прапаноў. Звярніцеся да стрымера."
+    }
+  },
+  {
+    "key": "suggestions.board_kind",
+    "values": {
+      "ru": "Тип предложений",
+      "en": "Suggestion type",
+      "uk": "Тип пропозицій",
+      "be": "Тып прапаноў"
+    }
+  },
+  {
+    "key": "suggestions.board_label",
+    "values": {
+      "ru": "Доска",
+      "en": "Board",
+      "uk": "Дошка",
+      "be": "Дошка"
+    }
+  },
+  {
+    "key": "suggestions.board_name",
+    "values": {
+      "ru": "Название",
+      "en": "Name",
+      "uk": "Назва",
+      "be": "Назва"
+    }
+  },
+  {
+    "key": "suggestions.board_slug",
+    "values": {
+      "ru": "Адрес доски (латиницей)",
+      "en": "Board address (Latin letters)",
+      "uk": "Адреса дошки (латиницею)",
+      "be": "Адрас дошкі (лацінскія літары)"
+    }
+  },
+  {
+    "key": "suggestions.close_editor",
+    "values": {
+      "ru": "Закрыть редактор",
+      "en": "Close editor",
+      "uk": "Закрити редактор",
+      "be": "Закрыць рэдактар"
+    }
+  },
+  {
+    "key": "suggestions.color_presets",
+    "values": {
+      "ru": "Готовые цвета",
+      "en": "Color presets",
+      "uk": "Готові кольори",
+      "be": "Гатовыя колеры"
+    }
+  },
+  {
+    "key": "suggestions.copy_link",
+    "values": {
+      "ru": "Скопировать ссылку",
+      "en": "Copy link",
+      "uk": "Копіювати посилання",
+      "be": "Скапіраваць спасылку"
+    }
+  },
+  {
+    "key": "suggestions.cover",
+    "values": {
+      "ru": "Обложка доски",
+      "en": "Board cover",
+      "uk": "Обкладинка дошки",
+      "be": "Вокладка дошкі"
+    }
+  },
+  {
+    "key": "suggestions.create_board",
+    "values": {
+      "ru": "Создать (выключена по умолчанию)",
+      "en": "Create (disabled by default)",
+      "uk": "Створити (за замовчуванням вимкнено)",
+      "be": "Стварыць (прадвызначана выключана)"
+    }
+  },
+  {
+    "key": "suggestions.defer",
+    "values": {
+      "ru": "Отложить",
+      "en": "Defer",
+      "uk": "Відкласти",
+      "be": "Адкласці"
+    }
+  },
+  {
+    "key": "suggestions.deferred",
+    "values": {
+      "ru": "Отложено",
+      "en": "Deferred",
+      "uk": "Відкладено",
+      "be": "Адкладзена"
+    }
+  },
+  {
+    "key": "suggestions.delegated_board",
+    "values": {
+      "ru": "Доска, доступная для модерации",
+      "en": "Shared moderation board",
+      "uk": "Спільна дошка модерації",
+      "be": "Дошка з агульнай мадэрацыяй"
+    }
+  },
+  {
+    "key": "suggestions.delete_board",
+    "values": {
+      "ru": "Удалить доску",
+      "en": "Delete board",
+      "uk": "Видалити дошку",
+      "be": "Выдаліць дошку"
+    }
+  },
+  {
+    "key": "suggestions.delete_board_confirm",
+    "values": {
+      "ru": "Удалить доску «{title}» вместе со всеми предложениями и голосами? Это действие невозможно отменить.",
+      "en": "Delete “{title}” and all its suggestions and votes? This cannot be undone.",
+      "uk": "Видалити «{title}» та всі її пропозиції й голоси? Цю дію не можна скасувати.",
+      "be": "Выдаліць «{title}» і ўсе яе прапановы і галасы? Гэта дзеянне нельга адмяніць."
+    }
+  },
+  {
+    "key": "suggestions.discard_draft",
+    "values": {
+      "ru": "Отменить изменения",
+      "en": "Discard changes",
+      "uk": "Відхилити зміни",
+      "be": "Адхіліць змяненні"
+    }
+  },
+  {
+    "key": "suggestions.duration_exceeded",
+    "values": {
+      "ru": "Видео превышает допустимую длительность.",
+      "en": "The video exceeds the duration limit.",
+      "uk": "Відео перевищує обмеження тривалості.",
+      "be": "Відэа перавышае дапушчальную працягласць."
+    }
+  },
+  {
+    "key": "suggestions.duration_unknown",
+    "values": {
+      "ru": "Не удалось подтвердить длительность ролика.",
+      "en": "Could not verify the video's duration.",
+      "uk": "Не вдалося перевірити тривалість відео.",
+      "be": "Не ўдалося праверыць працягласць відэа."
+    }
+  },
+  {
+    "key": "suggestions.edit_board",
+    "values": {
+      "ru": "Настроить доску",
+      "en": "Board settings",
+      "uk": "Налаштування дошки",
+      "be": "Налады дошкі"
+    }
+  },
+  {
+    "key": "suggestions.editor_basics",
+    "values": {
+      "ru": "Основное",
+      "en": "Basics",
+      "uk": "Основне",
+      "be": "Асноўнае"
+    }
+  },
+  {
+    "key": "suggestions.editor_kind",
+    "values": {
+      "ru": "Тип предложений",
+      "en": "Suggestion type",
+      "uk": "Тип пропозицій",
+      "be": "Тып прапаноў"
+    }
+  },
+  {
+    "key": "suggestions.editor_preview",
+    "values": {
+      "ru": "Предпросмотр",
+      "en": "Preview",
+      "uk": "Попередній перегляд",
+      "be": "Папярэдні прагляд"
+    }
+  },
+  {
+    "key": "suggestions.editor_sections",
+    "values": {
+      "ru": "Разделы редактора",
+      "en": "Editor sections",
+      "uk": "Розділи редактора",
+      "be": "Раздзелы рэдактара"
+    }
+  },
+  {
+    "key": "suggestions.empty_draft",
+    "values": {
+      "ru": "Новый черновик",
+      "en": "New draft",
+      "uk": "Нова чернетка",
+      "be": "Новы чарнавік"
+    }
+  },
+  {
+    "key": "suggestions.empty_entries_hint",
+    "values": {
+      "ru": "Предложения появятся здесь, когда зрители отправят их или выберут этот статус.",
+      "en": "Suggestions appear here when viewers submit them or when they match the selected status.",
+      "uk": "Пропозиції з’являться тут, коли глядачі їх надішлють або коли вони відповідатимуть вибраному статусу.",
+      "be": "Прапановы з'явяцца тут, калі гледачы іх адправяць або калі яны будуць адпавядаць выбранаму стану."
+    }
+  },
+  {
+    "key": "suggestions.entries",
+    "values": {
+      "ru": "Предложения",
+      "en": "Suggestions",
+      "uk": "Пропозиції",
+      "be": "Прапановы"
+    }
+  },
+  {
+    "key": "suggestions.entries_empty",
+    "values": {
+      "ru": "Пока предложений нет.",
+      "en": "No suggestions yet.",
+      "uk": "Пропозицій поки немає.",
+      "be": "Прапаноў пакуль няма."
+    }
+  },
+  {
+    "key": "suggestions.export_csv",
+    "values": {
+      "ru": "Экспорт CSV",
+      "en": "Export CSV",
+      "uk": "Експорт CSV",
+      "be": "Экспарт CSV"
+    }
+  },
+  {
+    "key": "suggestions.export_limit",
+    "values": {
+      "ru": "Экспорт ограничен первыми 5000 заявками.",
+      "en": "Export is limited to the first 5,000 submissions.",
+      "uk": "Експорт обмежено першими 5000 пропозицій.",
+      "be": "Экспарт абмежаваны першымі 5000 прапановамі."
+    }
+  },
+  {
+    "key": "suggestions.filter_all",
+    "values": {
+      "ru": "Все статусы",
+      "en": "All statuses",
+      "uk": "Усі статуси",
+      "be": "Усе станы"
+    }
+  },
+  {
+    "key": "suggestions.filter_status",
+    "values": {
+      "ru": "Статус",
+      "en": "Status",
+      "uk": "Статус",
+      "be": "Стан"
+    }
+  },
+  {
+    "key": "suggestions.game_loading",
+    "values": {
+      "ru": "Ищем игру…",
+      "en": "Looking up the game…",
+      "uk": "Пошук гри…",
+      "be": "Пошук гульні…"
+    }
+  },
+  {
+    "key": "suggestions.gradient_angle",
+    "values": {
+      "ru": "Угол градиента",
+      "en": "Gradient angle",
+      "uk": "Кут градієнта",
+      "be": "Вугал градыенту"
+    }
+  },
+  {
+    "key": "suggestions.gradient_preset",
+    "values": {
+      "ru": "Градиент {count}",
+      "en": "Gradient {count}",
+      "uk": "Градієнт {count}",
+      "be": "Градыент {count}"
+    }
+  },
+  {
+    "key": "suggestions.gradient_presets",
+    "values": {
+      "ru": "Готовые градиенты",
+      "en": "Gradient presets",
+      "uk": "Готові градієнти",
+      "be": "Гатовыя градыенты"
+    }
+  },
+  {
+    "key": "suggestions.idea_description",
+    "values": {
+      "ru": "Описание идеи (обязательно)",
+      "en": "Idea description (required)",
+      "uk": "Опис ідеї (обов’язково)",
+      "be": "Апісанне ідэі (абавязкова)"
+    }
+  },
+  {
+    "key": "suggestions.image_dimming",
+    "values": {
+      "ru": "Затемнение",
+      "en": "Image dimming",
+      "uk": "Затемнення зображення",
+      "be": "Зацямненне выявы"
+    }
+  },
+  {
+    "key": "suggestions.image_horizontal",
+    "values": {
+      "ru": "Положение по горизонтали",
+      "en": "Horizontal position",
+      "uk": "Горизонтальне положення",
+      "be": "Гарызантальная пазіцыя"
+    }
+  },
+  {
+    "key": "suggestions.image_vertical",
+    "values": {
+      "ru": "Положение по вертикали",
+      "en": "Vertical position",
+      "uk": "Вертикальне положення",
+      "be": "Вертыкальная пазіцыя"
+    }
+  },
+  {
+    "key": "suggestions.instructions",
+    "values": {
+      "ru": "Дополнительные правила (описание)",
+      "en": "Additional rules (description)",
+      "uk": "Додаткові правила (опис)",
+      "be": "Дадатковыя правілы (апісанне)"
+    }
+  },
+  {
+    "key": "suggestions.invalid_url",
+    "values": {
+      "ru": "Укажи корректную HTTPS-ссылку.",
+      "en": "Enter a valid HTTPS link.",
+      "uk": "Введіть дійсне посилання HTTPS.",
+      "be": "Увядзіце сапраўдную спасылку HTTPS."
+    }
+  },
+  {
+    "key": "suggestions.kind_change_hint",
+    "values": {
+      "ru": "Тип можно изменить, пока доска закрыта и в ней нет предложений.",
+      "en": "The type can be changed while the board is closed and has no suggestions.",
+      "uk": "Тип можна змінити, коли дошка закрита й не містить пропозицій.",
+      "be": "Тып можна змяніць, пакуль дошка закрыта і не мае прапаноў."
+    }
+  },
+  {
+    "key": "suggestions.kind_description_game",
+    "values": {
+      "ru": "Игры и ссылки на магазины",
+      "en": "Games and store links",
+      "uk": "Ігри та посилання на магазини",
+      "be": "Гульні і спасылкі на крамы"
+    }
+  },
+  {
+    "key": "suggestions.kind_description_idea",
+    "values": {
+      "ru": "Идеи и пожелания зрителей",
+      "en": "Viewer ideas and feedback",
+      "uk": "Ідеї та відгуки глядачів",
+      "be": "Ідэі і водгукі гледачоў"
+    }
+  },
+  {
+    "key": "suggestions.kind_description_movie",
+    "values": {
+      "ru": "Фильмы, сериалы и аниме",
+      "en": "Movies, series and anime",
+      "uk": "Фільми, серіали та аніме",
+      "be": "Фільмы, серыялы і анімэ"
+    }
+  },
+  {
+    "key": "suggestions.kind_description_video",
+    "values": {
+      "ru": "Предложить ролик по ссылке",
+      "en": "Suggest a video by link",
+      "uk": "Запропонувати відео за посиланням",
+      "be": "Прапануйце відэа па спасылцы"
+    }
+  },
+  {
+    "key": "suggestions.kind_game",
+    "values": {
+      "ru": "Игры",
+      "en": "Games",
+      "uk": "Ігри",
+      "be": "Гульні"
+    }
+  },
+  {
+    "key": "suggestions.kind_idea",
+    "values": {
+      "ru": "Идеи",
+      "en": "Ideas",
+      "uk": "Ідеї",
+      "be": "Ідэі"
+    }
+  },
+  {
+    "key": "suggestions.kind_locked_entries",
+    "values": {
+      "ru": "Тип нельзя сменить: в доске уже есть предложения. Создай новую доску для другой тематики.",
+      "en": "Cannot change the type: this board already contains suggestions. Create another board for a different category.",
+      "uk": "Не можна змінити тип: ця дошка вже містить пропозиції. Створіть іншу дошку для іншої категорії.",
+      "be": "Нельга змяніць тып: дошка ўжо змяшчае прапановы. Стварыце іншую дошку для іншай катэгорыі."
+    }
+  },
+  {
+    "key": "suggestions.kind_locked_open",
+    "values": {
+      "ru": "Чтобы изменить тип доски, сначала отключи приём предложений.",
+      "en": "Close submissions before changing the board type.",
+      "uk": "Закрийте приймання пропозицій перед зміною типу дошки.",
+      "be": "Закрыйце прыём прапаноў перад зменай тыпу дошкі."
+    }
+  },
+  {
+    "key": "suggestions.kind_movie",
+    "values": {
+      "ru": "Фильмы",
+      "en": "Movies",
+      "uk": "Фільми",
+      "be": "Фільмы"
+    }
+  },
+  {
+    "key": "suggestions.kind_video",
+    "values": {
+      "ru": "Видео",
+      "en": "Videos",
+      "uk": "Відео",
+      "be": "Відэа"
+    }
+  },
+  {
+    "key": "suggestions.link_copied",
+    "values": {
+      "ru": "Ссылка скопирована",
+      "en": "Link copied",
+      "uk": "Посилання скопійовано",
+      "be": "Спасылка скапіравана"
+    }
+  },
+  {
+    "key": "suggestions.load_boards_error",
+    "values": {
+      "ru": "Не удалось загрузить доски.",
+      "en": "Couldn't load boards.",
+      "uk": "Не вдалося завантажити дошки.",
+      "be": "Не ўдалося загрузіць дошкі."
+    }
+  },
+  {
+    "key": "suggestions.load_items_error",
+    "values": {
+      "ru": "Не удалось загрузить предложения.",
+      "en": "Couldn't load suggestions.",
+      "uk": "Не вдалося завантажити пропозиції.",
+      "be": "Не ўдалося загрузіць прапановы."
+    }
+  },
+  {
+    "key": "suggestions.load_more",
+    "values": {
+      "ru": "Показать ещё",
+      "en": "Load more",
+      "uk": "Завантажити ще",
+      "be": "Загрузіць яшчэ"
+    }
+  },
+  {
+    "key": "suggestions.loaded_count",
+    "values": {
+      "ru": "Загружено: {count}",
+      "en": "Loaded: {count}",
+      "uk": "Завантажено: {count}",
+      "be": "Загружана: {count}"
+    }
+  },
+  {
+    "key": "suggestions.loading_boards",
+    "values": {
+      "ru": "Загружаем доски…",
+      "en": "Loading boards…",
+      "uk": "Завантаження дошок…",
+      "be": "Загрузка дошак…"
+    }
+  },
+  {
+    "key": "suggestions.loading_items",
+    "values": {
+      "ru": "Загружаем предложения…",
+      "en": "Loading suggestions…",
+      "uk": "Завантаження пропозицій…",
+      "be": "Загрузка прапаноў…"
+    }
+  },
+  {
+    "key": "suggestions.loading_public",
+    "values": {
+      "ru": "Загружаем доску…",
+      "en": "Loading board…",
+      "uk": "Завантаження дошки…",
+      "be": "Загрузка дошкі…"
+    }
+  },
+  {
+    "key": "suggestions.manage_boards",
+    "values": {
+      "ru": "Управление досками",
+      "en": "Manage boards",
+      "uk": "Керувати дошками",
+      "be": "Кіраваць дошкамі"
+    }
+  },
+  {
+    "key": "suggestions.max_video_minutes",
+    "values": {
+      "ru": "Максимальная длительность видео, мин",
+      "en": "Maximum video duration, minutes",
+      "uk": "Максимальна тривалість відео, хвилин",
+      "be": "Максімальная працягласць відэа, хвіліны"
+    }
+  },
+  {
+    "key": "suggestions.media_loading",
+    "values": {
+      "ru": "Загружаем медиатеку…",
+      "en": "Loading media library…",
+      "uk": "Завантаження медіатеки…",
+      "be": "Загрузка медыятэкі…"
+    }
+  },
+  {
+    "key": "suggestions.media_retry",
+    "values": {
+      "ru": "Повторить загрузку медиатеки",
+      "en": "Retry media library",
+      "uk": "Повторити завантаження медіатеки",
+      "be": "Паўтарыць загрузку медыятэкі"
+    }
+  },
+  {
+    "key": "suggestions.minutes",
+    "values": {
+      "ru": "{count} мин",
+      "en": "{count} min",
+      "uk": "{count} хв",
+      "be": "{count} хв"
+    }
+  },
+  {
+    "key": "suggestions.moderated_by",
+    "values": {
+      "ru": "Последнее действие модератора: {login}",
+      "en": "Last moderated by {login}",
+      "uk": "Остання модерація від {login}",
+      "be": "Апошняя мадэрацыя: {login}"
+    }
+  },
+  {
+    "key": "suggestions.moderators_hint",
+    "values": {
+      "ru": "Выбери зарегистрированных пользователей Sharpy. Они могут модерировать предложения, но не изменять настройки или экспортировать архив.",
+      "en": "Choose registered Sharpy users. They can moderate suggestions, but cannot change settings or export the archive.",
+      "uk": "Виберіть зареєстрованих користувачів Sharpy. Вони можуть модерувати пропозиції, але не можуть змінювати налаштування або експортувати архів.",
+      "be": "Выберыце зарэгістраваных карыстальнікаў Sharpy. Яны могуць мадэраваць прапановы, але не могуць змяняць налады або экспартаваць архіў."
+    }
+  },
+  {
+    "key": "suggestions.moderators_invalid",
+    "values": {
+      "ru": "Выбери до 20 зарегистрированных пользователей Sharpy.",
+      "en": "Choose up to 20 registered Sharpy users.",
+      "uk": "Виберіть до 20 зареєстрованих користувачів Sharpy.",
+      "be": "Выберыце да 20 зарэгістраваных карыстальнікаў Sharpy."
+    }
+  },
+  {
+    "key": "suggestions.moderators_placeholder",
+    "values": {
+      "ru": "Поиск зарегистрированных пользователей Sharpy",
+      "en": "Search registered Sharpy users",
+      "uk": "Пошук зареєстрованих користувачів Sharpy",
+      "be": "Пошук зарэгістраваных карыстальнікаў Sharpy"
+    }
+  },
+  {
+    "key": "suggestions.moderators_registered_only",
+    "values": {
+      "ru": "Добавлять можно только зарегистрированных пользователей Sharpy.",
+      "en": "Only registered Sharpy users can be moderators.",
+      "uk": "Модераторами можуть бути лише зареєстровані користувачі Sharpy.",
+      "be": "Мадэратарамі могуць быць толькі зарэгістраваныя карыстальнікі Sharpy."
+    }
+  },
+  {
+    "key": "suggestions.moderators_save",
+    "values": {
+      "ru": "Сохранить модераторов",
+      "en": "Save moderators",
+      "uk": "Зберегти модераторів",
+      "be": "Захаваць мадэратараў"
+    }
+  },
+  {
+    "key": "suggestions.moderators_saved",
+    "values": {
+      "ru": "Доступ модераторов обновлён.",
+      "en": "Moderator access updated.",
+      "uk": "Доступ модераторів оновлено.",
+      "be": "Доступ мадэратараў абноўлены."
+    }
+  },
+  {
+    "key": "suggestions.moderators_title",
+    "values": {
+      "ru": "Модераторы доски",
+      "en": "Board moderators",
+      "uk": "Модератори дошки",
+      "be": "Мадэратары дошкі"
+    }
+  },
+  {
+    "key": "suggestions.movie_actors",
+    "values": {
+      "ru": "В ролях",
+      "en": "Cast",
+      "uk": "У ролях",
+      "be": "У ролях"
+    }
+  },
+  {
+    "key": "suggestions.movie_animation",
+    "values": {
+      "ru": "Мультфильм",
+      "en": "Animation",
+      "uk": "Анімація",
+      "be": "Анімацыя"
+    }
+  },
+  {
+    "key": "suggestions.movie_anime",
+    "values": {
+      "ru": "Аниме",
+      "en": "Anime",
+      "uk": "Аніме",
+      "be": "Анімэ"
+    }
+  },
+  {
+    "key": "suggestions.movie_catalog_hint",
+    "values": {
+      "ru": "Поиск по названию и году поможет выбрать точную версию. Можно отправить название вручную.",
+      "en": "Search by title and year to choose the exact version, or submit manually.",
+      "uk": "Пошук за назвою та роком допоможе вибрати точну версію. Можна надіслати назву вручну.",
+      "be": "Пошук па назве і годзе дапаможа выбраць дакладную версію. Можна даслаць назву ўручную."
+    }
+  },
+  {
+    "key": "suggestions.movie_catalog_loading",
+    "values": {
+      "ru": "Поиск кино…",
+      "en": "Searching movies…",
+      "uk": "Пошук кіно…",
+      "be": "Пошук кіно…"
+    }
+  },
+  {
+    "key": "suggestions.movie_catalog_manual",
+    "values": {
+      "ru": "Вручную",
+      "en": "Enter manually",
+      "uk": "Вручну",
+      "be": "Уручную"
+    }
+  },
+  {
+    "key": "suggestions.movie_catalog_manual_info",
+    "values": {
+      "ru": "Для этой заявки фильм не связан с каталогом. Показаны сохранённые название и год.",
+      "en": "This suggestion is not linked to the catalog. Its saved title and year are shown.",
+      "uk": "Ця пропозиція не пов’язана з каталогом. Показано збережені назву та рік.",
+      "be": "Гэта прапанова не звязаная з каталогам. Паказаныя захаваныя назва і год."
+    }
+  },
+  {
+    "key": "suggestions.movie_catalog_matches",
+    "values": {
+      "ru": "Результаты поиска кино",
+      "en": "Movie search results",
+      "uk": "Результати пошуку кіно",
+      "be": "Вынікі пошуку кіно"
+    }
+  },
+  {
+    "key": "suggestions.movie_catalog_no_results",
+    "values": {
+      "ru": "Ничего не найдено. Уточните название или отправьте его вручную.",
+      "en": "No matches. Refine the title or submit it manually.",
+      "uk": "Нічого не знайдено. Уточніть назву або надішліть її вручну.",
+      "be": "Нічога не знойдзена. Удакладніце назву або дашліце яе ўручную."
+    }
+  },
+  {
+    "key": "suggestions.movie_catalog_search",
+    "values": {
+      "ru": "Найти в каталоге кино",
+      "en": "Find in movie catalog",
+      "uk": "Знайти в каталозі кіно",
+      "be": "Знайсці ў каталогу кіно"
+    }
+  },
+  {
+    "key": "suggestions.movie_catalog_selected",
+    "values": {
+      "ru": "Выбрано из каталога",
+      "en": "Selected from catalog",
+      "uk": "Вибрано з каталогу",
+      "be": "Выбрана з каталога"
+    }
+  },
+  {
+    "key": "suggestions.movie_catalog_source",
+    "values": {
+      "ru": "Данные ПоискКино",
+      "en": "PoiskKino data",
+      "uk": "Дані ПоискКіно",
+      "be": "Даныя ПоискКіно"
+    }
+  },
+  {
+    "key": "suggestions.movie_catalog_unavailable",
+    "values": {
+      "ru": "Каталог сейчас недоступен. Попробуйте позже или укажите фильм вручную.",
+      "en": "The catalog is unavailable. Try again later or enter the movie manually.",
+      "uk": "Каталог зараз недоступний. Спробуйте пізніше або введіть назву вручну.",
+      "be": "Каталог зараз недаступны. Паспрабуйце пазней або ўвядзіце назву ўручную."
+    }
+  },
+  {
+    "key": "suggestions.movie_directors",
+    "values": {
+      "ru": "Режиссёр",
+      "en": "Director",
+      "uk": "Режисер",
+      "be": "Рэжысёр"
+    }
+  },
+  {
+    "key": "suggestions.movie_episode_runtime",
+    "values": {
+      "ru": "Длительность серии",
+      "en": "Episode runtime",
+      "uk": "Тривалість серії",
+      "be": "Працягласць серыі"
+    }
+  },
+  {
+    "key": "suggestions.movie_facts",
+    "values": {
+      "ru": "Факты",
+      "en": "Facts",
+      "uk": "Факти",
+      "be": "Факты"
+    }
+  },
+  {
+    "key": "suggestions.movie_format_animated_series",
+    "values": {
+      "ru": "Мультсериал",
+      "en": "Animated series",
+      "uk": "Мультсеріал",
+      "be": "Мультсерыял"
+    }
+  },
+  {
+    "key": "suggestions.movie_format_anime",
+    "values": {
+      "ru": "Аниме",
+      "en": "Anime",
+      "uk": "Аніме",
+      "be": "Анімэ"
+    }
+  },
+  {
+    "key": "suggestions.movie_format_cartoon",
+    "values": {
+      "ru": "Мультфильм",
+      "en": "Animated film",
+      "uk": "Мультфільм",
+      "be": "Мультфільм"
+    }
+  },
+  {
+    "key": "suggestions.movie_format_movie",
+    "values": {
+      "ru": "Фильм",
+      "en": "Movie",
+      "uk": "Фільм",
+      "be": "Фільм"
+    }
+  },
+  {
+    "key": "suggestions.movie_format_series",
+    "values": {
+      "ru": "Сериал",
+      "en": "Series",
+      "uk": "Серіал",
+      "be": "Серыял"
+    }
+  },
+  {
+    "key": "suggestions.movie_info",
+    "values": {
+      "ru": "Информация о фильме",
+      "en": "Movie information",
+      "uk": "Інформація про фільм",
+      "be": "Інфармацыя пра фільм"
+    }
+  },
+  {
+    "key": "suggestions.movie_minutes",
+    "values": {
+      "ru": "мин",
+      "en": "min",
+      "uk": "хв",
+      "be": "хв"
+    }
+  },
+  {
+    "key": "suggestions.movie_movie",
+    "values": {
+      "ru": "Фильм",
+      "en": "Movie",
+      "uk": "Фільм",
+      "be": "Фільм"
+    }
+  },
+  {
+    "key": "suggestions.movie_official_trailer",
+    "values": {
+      "ru": "Официальный трейлер",
+      "en": "Official trailer",
+      "uk": "Офіційний трейлер",
+      "be": "Афіцыйны трэйлер"
+    }
+  },
+  {
+    "key": "suggestions.movie_play_trailer",
+    "values": {
+      "ru": "Воспроизвести трейлер",
+      "en": "Play trailer",
+      "uk": "Відтворити трейлер",
+      "be": "Прайграць трэйлер"
+    }
+  },
+  {
+    "key": "suggestions.movie_premiere",
+    "values": {
+      "ru": "Премьера",
+      "en": "Premiere",
+      "uk": "Прем’єра",
+      "be": "Прэм’ера"
+    }
+  },
+  {
+    "key": "suggestions.movie_rating_votes",
+    "values": {
+      "ru": "оценок",
+      "en": "votes",
+      "uk": "оцінок",
+      "be": "ацэнак"
+    }
+  },
+  {
+    "key": "suggestions.movie_ratings",
+    "values": {
+      "ru": "Оценки",
+      "en": "Ratings",
+      "uk": "Оцінки",
+      "be": "Ацэнкі"
+    }
+  },
+  {
+    "key": "suggestions.movie_runtime",
+    "values": {
+      "ru": "Продолжительность",
+      "en": "Runtime",
+      "uk": "Тривалість",
+      "be": "Працягласць"
+    }
+  },
+  {
+    "key": "suggestions.movie_series",
+    "values": {
+      "ru": "Сериал",
+      "en": "Series",
+      "uk": "Серіал",
+      "be": "Серыял"
+    }
+  },
+  {
+    "key": "suggestions.movie_stop_trailer",
+    "values": {
+      "ru": "Остановить трейлер",
+      "en": "Stop trailer",
+      "uk": "Зупинити трейлер",
+      "be": "Спыніць трэйлер"
+    }
+  },
+  {
+    "key": "suggestions.movie_synopsis",
+    "values": {
+      "ru": "Описание",
+      "en": "Synopsis",
+      "uk": "Опис",
+      "be": "Апісанне"
+    }
+  },
+  {
+    "key": "suggestions.movie_type",
+    "values": {
+      "ru": "Тип произведения",
+      "en": "Media type",
+      "uk": "Тип медіа",
+      "be": "Тып медыя"
+    }
+  },
+  {
+    "key": "suggestions.name_game",
+    "values": {
+      "ru": "Название игры",
+      "en": "Game title",
+      "uk": "Назва гри",
+      "be": "Назва гульні"
+    }
+  },
+  {
+    "key": "suggestions.name_idea",
+    "values": {
+      "ru": "Название идеи",
+      "en": "Idea title",
+      "uk": "Назва ідеї",
+      "be": "Назва ідэі"
+    }
+  },
+  {
+    "key": "suggestions.name_movie",
+    "values": {
+      "ru": "Название фильма или сериала",
+      "en": "Movie or series title",
+      "uk": "Назва фільму або серіалу",
+      "be": "Назва фільма або серыяла"
+    }
+  },
+  {
+    "key": "suggestions.name_video",
+    "values": {
+      "ru": "Название видео",
+      "en": "Video title",
+      "uk": "Назва відео",
+      "be": "Назва відэа"
+    }
+  },
+  {
+    "key": "suggestions.nav",
+    "values": {
+      "ru": "Предложка",
+      "en": "Suggestions",
+      "uk": "Пропозиції",
+      "be": "Прапановы"
+    }
+  },
+  {
+    "key": "suggestions.new_board",
+    "values": {
+      "ru": "Новая доска",
+      "en": "New board",
+      "uk": "Нова дошка",
+      "be": "Новая дошка"
+    }
+  },
+  {
+    "key": "suggestions.no_limit",
+    "values": {
+      "ru": "Без ограничения",
+      "en": "No limit",
+      "uk": "Без обмежень",
+      "be": "Без абмежавання"
+    }
+  },
+  {
+    "key": "suggestions.open_public_board",
+    "values": {
+      "ru": "Открыть публичную доску",
+      "en": "Open public board",
+      "uk": "Відкрити публічну дошку",
+      "be": "Адкрыць публічную дошку"
+    }
+  },
+  {
+    "key": "suggestions.owner_board",
+    "values": {
+      "ru": "Моя доска",
+      "en": "My board",
+      "uk": "Моя дошка",
+      "be": "Мая дошка"
+    }
+  },
+  {
+    "key": "suggestions.page_subtitle",
+    "values": {
+      "ru": "Доски предложений зрителей, модерация и ссылки для Twitch-чата",
+      "en": "Viewer suggestion boards, moderation, and Twitch chat links",
+      "uk": "Дошки пропозицій глядачів, модерація та посилання для чату Twitch",
+      "be": "Дошкі прапаноў гледачоў, мадэрацыя і спасылкі для чата Twitch"
+    }
+  },
+  {
+    "key": "suggestions.page_title",
+    "values": {
+      "ru": "Предложка",
+      "en": "Suggestions",
+      "uk": "Пропозиції",
+      "be": "Прапановы"
+    }
+  },
+  {
+    "key": "suggestions.pending",
+    "values": {
+      "ru": "На рассмотрении",
+      "en": "Pending review",
+      "uk": "Очікує перевірки",
+      "be": "Чакае праверкі"
+    }
+  },
+  {
+    "key": "suggestions.preview_loading",
+    "values": {
+      "ru": "Получаем информацию о видео…",
+      "en": "Fetching video details…",
+      "uk": "Отримання відомостей про відео…",
+      "be": "Атрыманне звестак пра відэа…"
+    }
+  },
+  {
+    "key": "suggestions.propose",
+    "values": {
+      "ru": "Предложить вариант",
+      "en": "Suggest something",
+      "uk": "Запропонувати щось",
+      "be": "Прапанаваць нешта"
+    }
+  },
+  {
+    "key": "suggestions.propose_name",
+    "values": {
+      "ru": "Название",
+      "en": "Title",
+      "uk": "Назва",
+      "be": "Назва"
+    }
+  },
+  {
+    "key": "suggestions.propose_note",
+    "values": {
+      "ru": "Комментарий (необязательно)",
+      "en": "Comment (optional)",
+      "uk": "Коментар (необов’язково)",
+      "be": "Каментарый (неабавязкова)"
+    }
+  },
+  {
+    "key": "suggestions.propose_placeholder",
+    "values": {
+      "ru": "Что посмотреть или во что поиграть?",
+      "en": "What should we watch or play?",
+      "uk": "Що подивимося або в що зіграємо?",
+      "be": "Што паглядзім ці ў што пагуляем?"
+    }
+  },
+  {
+    "key": "suggestions.propose_url",
+    "values": {
+      "ru": "Ссылка (необязательно)",
+      "en": "Link (optional)",
+      "uk": "Посилання (необов’язково)",
+      "be": "Спасылка (неабавязкова)"
+    }
+  },
+  {
+    "key": "suggestions.public_closed",
+    "values": {
+      "ru": "Приём предложений закрыт.",
+      "en": "Suggestions are closed.",
+      "uk": "Пропозиції закрито.",
+      "be": "Прыём прапаноў закрыты."
+    }
+  },
+  {
+    "key": "suggestions.public_empty",
+    "values": {
+      "ru": "Пока никто ничего не предложил. Можно стать первым!",
+      "en": "No suggestions yet. Be the first!",
+      "uk": "Пропозицій поки немає. Будьте першими!",
+      "be": "Прапаноў пакуль няма. Будзьце першымі!"
+    }
+  },
+  {
+    "key": "suggestions.public_items",
+    "values": {
+      "ru": "Список предложений",
+      "en": "Viewer suggestions",
+      "uk": "Пропозиції глядачів",
+      "be": "Прапановы гледачоў"
+    }
+  },
+  {
+    "key": "suggestions.public_list_hint",
+    "values": {
+      "ru": "Поддерживай идеи зрителей, которые тебе нравятся",
+      "en": "Support suggestions from viewers that you like",
+      "uk": "Підтримуйте пропозиції глядачів, які вам подобаються",
+      "be": "Падтрымлівайце прапановы гледачоў, якія вам падабаюцца"
+    }
+  },
+  {
+    "key": "suggestions.public_not_found",
+    "values": {
+      "ru": "Доска не найдена или приём предложений закрыт.",
+      "en": "Board not found or suggestions are closed.",
+      "uk": "Дошку не знайдено або пропозиції закрито.",
+      "be": "Дошка не знойдзена або прыём прапаноў закрыты."
+    }
+  },
+  {
+    "key": "suggestions.public_subtitle",
+    "values": {
+      "ru": "Предложения для @{login} · Видео, фильмы, игры и идеи",
+      "en": "Suggestions for @{login} · Videos, movies, games and ideas",
+      "uk": "Пропозиції для @{login} · Відео, фільми, ігри та ідеї",
+      "be": "Прапановы для @{login} · Відэа, фільмы, гульні і ідэі"
+    }
+  },
+  {
+    "key": "suggestions.public_subtitle_game",
+    "values": {
+      "ru": "Предложения игр для @{login}",
+      "en": "Game suggestions for @{login}",
+      "uk": "Пропозиції ігор для @{login}",
+      "be": "Прапановы гульняў для @{login}"
+    }
+  },
+  {
+    "key": "suggestions.public_subtitle_idea",
+    "values": {
+      "ru": "Идеи зрителей для @{login}",
+      "en": "Viewer ideas for @{login}",
+      "uk": "Ідеї глядачів для @{login}",
+      "be": "Ідэі гледачоў для @{login}"
+    }
+  },
+  {
+    "key": "suggestions.public_subtitle_movie",
+    "values": {
+      "ru": "Предложения фильмов и сериалов для @{login}",
+      "en": "Movie and series suggestions for @{login}",
+      "uk": "Пропозиції фільмів і серіалів для @{login}",
+      "be": "Прапановы фільмаў і серыялаў для @{login}"
+    }
+  },
+  {
+    "key": "suggestions.public_subtitle_video",
+    "values": {
+      "ru": "Видеопредложения для @{login}",
+      "en": "Video suggestions for @{login}",
+      "uk": "Пропозиції відео для @{login}",
+      "be": "Прапановы відэа для @{login}"
+    }
+  },
+  {
+    "key": "suggestions.public_title",
+    "values": {
+      "ru": "Предложка",
+      "en": "Suggestions",
+      "uk": "Пропозиції",
+      "be": "Прапановы"
+    }
+  },
+  {
+    "key": "suggestions.rate_limited",
+    "values": {
+      "ru": "Слишком много запросов. Попробуйте чуть позже.",
+      "en": "Too many requests. Try again shortly.",
+      "uk": "Забагато запитів. Спробуйте трохи згодом.",
+      "be": "Занадта шмат запытаў. Паўтарыце крыху пазней."
+    }
+  },
+  {
+    "key": "suggestions.receiving_closed",
+    "values": {
+      "ru": "Приём предложений закрыт",
+      "en": "Suggestions are closed",
+      "uk": "Пропозиції закрито",
+      "be": "Прыём прапаноў закрыты"
+    }
+  },
+  {
+    "key": "suggestions.receiving_open",
+    "values": {
+      "ru": "Приём предложений открыт",
+      "en": "Suggestions are open",
+      "uk": "Пропозиції відкрито",
+      "be": "Прыём прапаноў адкрыты"
+    }
+  },
+  {
+    "key": "suggestions.reject",
+    "values": {
+      "ru": "Отклонить",
+      "en": "Reject",
+      "uk": "Відхилити",
+      "be": "Адхіліць"
+    }
+  },
+  {
+    "key": "suggestions.rejected",
+    "values": {
+      "ru": "Отклонено",
+      "en": "Rejected",
+      "uk": "Відхилено",
+      "be": "Адхілена"
+    }
+  },
+  {
+    "key": "suggestions.release_year",
+    "values": {
+      "ru": "Год выпуска (необязательно)",
+      "en": "Release year (optional)",
+      "uk": "Рік випуску (необов’язково)",
+      "be": "Год выпуску (неабавязкова)"
+    }
+  },
+  {
+    "key": "suggestions.require_comment",
+    "values": {
+      "ru": "Комментарий обязателен",
+      "en": "Comment is required",
+      "uk": "Коментар обов’язковий",
+      "be": "Каментарый абавязковы"
+    }
+  },
+  {
+    "key": "suggestions.reset_appearance",
+    "values": {
+      "ru": "Сбросить оформление",
+      "en": "Reset appearance",
+      "uk": "Скинути вигляд",
+      "be": "Скінуць знешні выгляд"
+    }
+  },
+  {
+    "key": "suggestions.reset_image_position",
+    "values": {
+      "ru": "Сбросить положение",
+      "en": "Reset position",
+      "uk": "Скинути положення",
+      "be": "Скінуць пазіцыю"
+    }
+  },
+  {
+    "key": "suggestions.restore",
+    "values": {
+      "ru": "Вернуть",
+      "en": "Restore",
+      "uk": "Відновити",
+      "be": "Аднавіць"
+    }
+  },
+  {
+    "key": "suggestions.retry_list",
+    "values": {
+      "ru": "Повторить попытку",
+      "en": "Try again",
+      "uk": "Спробувати ще раз",
+      "be": "Паспрабаваць яшчэ раз"
+    }
+  },
+  {
+    "key": "suggestions.review_before_public",
+    "values": {
+      "ru": "Публикация только после модерации",
+      "en": "Publish only after moderation",
+      "uk": "Публікувати лише після модерації",
+      "be": "Публікаваць толькі пасля мадэрацыі"
+    }
+  },
+  {
+    "key": "suggestions.rule_game",
+    "values": {
+      "ru": "Укажи название игры; ссылка на магазин необязательна.",
+      "en": "Enter a game title; a store link is optional.",
+      "uk": "Введіть назву гри; посилання на магазин необов’язкове.",
+      "be": "Увядзіце назву гульні; спасылка на краму неабавязковая."
+    }
+  },
+  {
+    "key": "suggestions.rule_idea",
+    "values": {
+      "ru": "Укажи название и описание идеи.",
+      "en": "Enter a title and description for your idea.",
+      "uk": "Введіть назву та опис своєї ідеї.",
+      "be": "Увядзіце назву і апісанне сваёй ідэі."
+    }
+  },
+  {
+    "key": "suggestions.rule_movie",
+    "values": {
+      "ru": "Укажи название фильма или сериала.",
+      "en": "Enter a movie or series title.",
+      "uk": "Введіть назву фільму або серіалу.",
+      "be": "Увядзіце назву фільма або серыяла."
+    }
+  },
+  {
+    "key": "suggestions.rule_video",
+    "values": {
+      "ru": "Укажи ссылку на видео.",
+      "en": "Enter a video link.",
+      "uk": "Введіть посилання на відео.",
+      "be": "Увядзіце спасылку на відэа."
+    }
+  },
+  {
+    "key": "suggestions.rules",
+    "values": {
+      "ru": "Правила доски",
+      "en": "Board rules",
+      "uk": "Правила дошки",
+      "be": "Правілы дошкі"
+    }
+  },
+  {
+    "key": "suggestions.save_appearance",
+    "values": {
+      "ru": "Сохранить оформление",
+      "en": "Save appearance",
+      "uk": "Зберегти вигляд",
+      "be": "Захаваць знешні выгляд"
+    }
+  },
+  {
+    "key": "suggestions.save_board",
+    "values": {
+      "ru": "Сохранить настройки",
+      "en": "Save settings",
+      "uk": "Зберегти налаштування",
+      "be": "Захаваць налады"
+    }
+  },
+  {
+    "key": "suggestions.saved_state",
+    "values": {
+      "ru": "Сохранено",
+      "en": "Saved",
+      "uk": "Збережено",
+      "be": "Захавана"
+    }
+  },
+  {
+    "key": "suggestions.search_boards",
+    "values": {
+      "ru": "Поиск досок",
+      "en": "Search boards",
+      "uk": "Пошук дошок",
+      "be": "Пошук дошак"
+    }
+  },
+  {
+    "key": "suggestions.search_empty",
+    "values": {
+      "ru": "Ничего не найдено",
+      "en": "No matches found",
+      "uk": "Нічого не знайдено",
+      "be": "Нічога не знойдзена"
+    }
+  },
+  {
+    "key": "suggestions.search_entries",
+    "values": {
+      "ru": "Поиск предложений",
+      "en": "Search suggestions",
+      "uk": "Пошук пропозицій",
+      "be": "Пошук прапаноў"
+    }
+  },
+  {
+    "key": "suggestions.second_color",
+    "values": {
+      "ru": "Второй цвет",
+      "en": "Second color",
+      "uk": "Другий колір",
+      "be": "Другі колер"
+    }
+  },
+  {
+    "key": "suggestions.sign_in",
+    "values": {
+      "ru": "Войти в Sharpy",
+      "en": "Sign in to Sharpy",
+      "uk": "Увійти до Sharpy",
+      "be": "Увайсці ў Sharpy"
+    }
+  },
+  {
+    "key": "suggestions.sign_in_to_support",
+    "values": {
+      "ru": "Войти, чтобы поддержать",
+      "en": "Sign in to support",
+      "uk": "Увійдіть, щоб підтримати",
+      "be": "Увайсці, каб падтрымаць"
+    }
+  },
+  {
+    "key": "suggestions.slug_help",
+    "values": {
+      "ru": "Короткая уникальная часть публичной ссылки.",
+      "en": "A short unique part of the public link.",
+      "uk": "Коротка унікальна частина публічного посилання.",
+      "be": "Кароткая ўнікальная частка публічнай спасылкі."
+    }
+  },
+  {
+    "key": "suggestions.source_any",
+    "values": {
+      "ru": "Любая HTTPS-ссылка",
+      "en": "Any HTTPS link",
+      "uk": "Будь-яке посилання HTTPS",
+      "be": "Любая спасылка HTTPS"
+    }
+  },
+  {
+    "key": "suggestions.source_denied",
+    "values": {
+      "ru": "Разрешены только ссылки на видео YouTube.",
+      "en": "Only YouTube video links are allowed.",
+      "uk": "Дозволено лише посилання на відео YouTube.",
+      "be": "Дазволены толькі спасылкі на відэа YouTube."
+    }
+  },
+  {
+    "key": "suggestions.status_action",
+    "values": {
+      "ru": "Изменить статус",
+      "en": "Change status",
+      "uk": "Змінити статус",
+      "be": "Змяніць стан"
+    }
+  },
+  {
+    "key": "suggestions.submit",
+    "values": {
+      "ru": "Отправить предложение",
+      "en": "Submit suggestion",
+      "uk": "Надіслати пропозицію",
+      "be": "Адправіць прапанову"
+    }
+  },
+  {
+    "key": "suggestions.submit_error",
+    "values": {
+      "ru": "Не удалось отправить предложение. Проверьте поля и попробуйте снова.",
+      "en": "Couldn't submit the suggestion. Check the fields and try again.",
+      "uk": "Не вдалося надіслати пропозицію. Перевірте поля та спробуйте ще раз.",
+      "be": "Не ўдалося адправіць прапанову. Праверце палі і паўтарыце спробу."
+    }
+  },
+  {
+    "key": "suggestions.submitted",
+    "values": {
+      "ru": "Предложение отправлено! Если оно уже было в списке, ваш голос учтён.",
+      "en": "Suggestion submitted! If it already existed, your vote has been counted.",
+      "uk": "Пропозицію надіслано! Якщо вона вже існувала, ваш голос зараховано.",
+      "be": "Прапанова адпраўлена! Калі яна ўжо існавала, ваш голас улічаны."
+    }
+  },
+  {
+    "key": "suggestions.submitting",
+    "values": {
+      "ru": "Отправка…",
+      "en": "Submitting…",
+      "uk": "Надсилання…",
+      "be": "Адпраўка…"
+    }
+  },
+  {
+    "key": "suggestions.support",
+    "values": {
+      "ru": "Поддержать +1",
+      "en": "Support +1",
+      "uk": "Підтримати +1",
+      "be": "Падтрымаць +1"
+    }
+  },
+  {
+    "key": "suggestions.supported",
+    "values": {
+      "ru": "поддержали",
+      "en": "supporters",
+      "uk": "прихильників",
+      "be": "падтрымалі"
+    }
+  },
+  {
+    "key": "suggestions.supported_already",
+    "values": {
+      "ru": "Ты поддержал",
+      "en": "Supported",
+      "uk": "Підтримано",
+      "be": "Падтрымана"
+    }
+  },
+  {
+    "key": "suggestions.supported_error",
+    "values": {
+      "ru": "Не удалось поддержать вариант. Для голосования необходимо войти в Sharpy.",
+      "en": "Couldn't support this item. Sign in to Sharpy to vote.",
+      "uk": "Не вдалося підтримати цей елемент. Увійдіть до Sharpy, щоб голосувати.",
+      "be": "Не ўдалося падтрымаць прапанову. Увайдзіце ў Sharpy, каб прагаласаваць."
+    }
+  },
+  {
+    "key": "suggestions.supported_success",
+    "values": {
+      "ru": "Ваш голос учтён. Повторная поддержка одного варианта не увеличивает счётчик.",
+      "en": "Your vote is counted. Supporting the same item again won't increase its score.",
+      "uk": "Ваш голос зараховано. Повторна підтримка того самого елемента не збільшить його оцінку.",
+      "be": "Ваш голас улічаны. Паўторная падтрымка гэтай прапановы не павялічыць яе адзнаку."
+    }
+  },
+  {
+    "key": "suggestions.title_required",
+    "values": {
+      "ru": "Укажи название — автоматически определить его не удалось.",
+      "en": "Enter a title — it could not be resolved automatically.",
+      "uk": "Введіть назву – її не вдалося визначити автоматично.",
+      "be": "Увядзіце назву – яе не ўдалося вызначыць аўтаматычна."
+    }
+  },
+  {
+    "key": "suggestions.unsaved_changes",
+    "values": {
+      "ru": "Несохранённые изменения",
+      "en": "Unsaved changes",
+      "uk": "Незбережені зміни",
+      "be": "Незахаваныя змяненні"
+    }
+  },
+  {
+    "key": "suggestions.use_game_title",
+    "values": {
+      "ru": "Выбрать это название",
+      "en": "Use this title",
+      "uk": "Використати цю назву",
+      "be": "Выкарыстаць гэтую назву"
+    }
+  },
+  {
+    "key": "suggestions.video_source",
+    "values": {
+      "ru": "Источники видео",
+      "en": "Video sources",
+      "uk": "Джерела відео",
+      "be": "Крыніцы відэа"
+    }
+  },
+  {
+    "key": "suggestions.video_url",
+    "values": {
+      "ru": "Ссылка на видео (обязательно)",
+      "en": "Video link (required)",
+      "uk": "Посилання на відео (обов’язково)",
+      "be": "Спасылка на відэа (абавязкова)"
+    }
+  },
+  {
+    "key": "suggestions.votes",
+    "values": {
+      "ru": "голосов",
+      "en": "votes",
+      "uk": "голосів",
+      "be": "галасы"
+    }
+  },
+  {
+    "key": "suggestions.watched",
+    "values": {
+      "ru": "Просмотрено",
+      "en": "Watched",
+      "uk": "Переглянуто",
+      "be": "Прагледжана"
+    }
+  }
+]

@@ -1,0 +1,371 @@
+[
+  {
+    "key": "reviews.cancel",
+    "values": {
+      "ru": "Отмена",
+      "en": "Cancel",
+      "uk": "Скасувати",
+      "be": "Скасаваць"
+    }
+  },
+  {
+    "key": "reviews.comment_deleted",
+    "values": {
+      "ru": "Комментарий удалён",
+      "en": "Comment deleted",
+      "uk": "Коментар видалено",
+      "be": "Каментарый выдалены"
+    }
+  },
+  {
+    "key": "reviews.confirm_delete",
+    "values": {
+      "ru": "Удалить отзыв? Его оценка будет исключена из статистики.",
+      "en": "Delete this review? Its rating will be removed from the statistics.",
+      "uk": "Видалити цей відгук? Його оцінку буде вилучено зі статистики.",
+      "be": "Выдаліць гэты водгук? Яго ацэнка будзе выдалена са статыстыкі."
+    }
+  },
+  {
+    "key": "reviews.count",
+    "values": {
+      "ru": "Оценок: {{count}}",
+      "en": "{{count}} ratings",
+      "uk": "Оцінок: {{count}}",
+      "be": "Ацэнкі: {{count}}"
+    }
+  },
+  {
+    "key": "reviews.delete",
+    "values": {
+      "ru": "Удалить",
+      "en": "Delete",
+      "uk": "Видалити",
+      "be": "Выдаліць"
+    }
+  },
+  {
+    "key": "reviews.edit",
+    "values": {
+      "ru": "Изменить",
+      "en": "Edit",
+      "uk": "Редагувати",
+      "be": "Рэдагаваць"
+    }
+  },
+  {
+    "key": "reviews.edit_reply",
+    "values": {
+      "ru": "Изменить ответ",
+      "en": "Edit reply",
+      "uk": "Редагувати відповідь",
+      "be": "Рэдагаваць адказ"
+    }
+  },
+  {
+    "key": "reviews.edit_review",
+    "values": {
+      "ru": "Изменить отзыв",
+      "en": "Edit your review",
+      "uk": "Редагувати свій відгук",
+      "be": "Рэдагаваць свой водгук"
+    }
+  },
+  {
+    "key": "reviews.empty",
+    "values": {
+      "ru": "Отзывов пока нет",
+      "en": "No reviews yet",
+      "uk": "Відгуків поки немає",
+      "be": "Водгукаў пакуль няма"
+    }
+  },
+  {
+    "key": "reviews.error",
+    "values": {
+      "ru": "Не удалось выполнить действие",
+      "en": "Could not complete the action",
+      "uk": "Не вдалося виконати дію",
+      "be": "Не ўдалося выканаць дзеянне"
+    }
+  },
+  {
+    "key": "reviews.filter_stars",
+    "values": {
+      "ru": "{{count}} зв.: оценок {{total}}",
+      "en": "{{count}} stars: {{total}} ratings",
+      "uk": "Зірок: {{count}}, оцінок: {{total}}",
+      "be": "Зоркі: {{count}}, ацэнкі: {{total}}"
+    }
+  },
+  {
+    "key": "reviews.helpful",
+    "values": {
+      "ru": "Полезно · {{count}}",
+      "en": "Helpful · {{count}}",
+      "uk": "Корисно · {{count}}",
+      "be": "Карысна · {{count}}"
+    }
+  },
+  {
+    "key": "reviews.helpful_count",
+    "values": {
+      "ru": "Полезно для {{count}} чел.",
+      "en": "{{count}} people found this helpful",
+      "uk": "Вважають корисним: {{count}}",
+      "be": "Лічылі карысным: {{count}}"
+    }
+  },
+  {
+    "key": "reviews.hide",
+    "values": {
+      "ru": "Скрыть",
+      "en": "Hide",
+      "uk": "Приховати",
+      "be": "Схаваць"
+    }
+  },
+  {
+    "key": "reviews.list_label",
+    "values": {
+      "ru": "Отзывы",
+      "en": "Reviews",
+      "uk": "Відгуки",
+      "be": "Водгукі"
+    }
+  },
+  {
+    "key": "reviews.moderate_delete",
+    "values": {
+      "ru": "Удалить отзыв",
+      "en": "Delete review",
+      "uk": "Видалити відгук",
+      "be": "Выдаліць водгук"
+    }
+  },
+  {
+    "key": "reviews.publish",
+    "values": {
+      "ru": "Опубликовать",
+      "en": "Publish",
+      "uk": "Опублікувати",
+      "be": "Апублікаваць"
+    }
+  },
+  {
+    "key": "reviews.remove_reply",
+    "values": {
+      "ru": "Удалить ответ",
+      "en": "Remove reply",
+      "uk": "Видалити відповідь",
+      "be": "Выдаліць адказ"
+    }
+  },
+  {
+    "key": "reviews.replies_count",
+    "values": {
+      "ru": "Ответы ({{count}})",
+      "en": "Replies ({{count}})",
+      "uk": "Відповіді ({{count}})",
+      "be": "Адказы ({{count}})"
+    }
+  },
+  {
+    "key": "reviews.reply",
+    "values": {
+      "ru": "Ответить",
+      "en": "Reply",
+      "uk": "Відповісти",
+      "be": "Адказаць"
+    }
+  },
+  {
+    "key": "reviews.reply_by",
+    "values": {
+      "ru": "Ответ от {{name}}",
+      "en": "Reply from {{name}}",
+      "uk": "Відповідь від {{name}}",
+      "be": "Адказ ад {{name}}"
+    }
+  },
+  {
+    "key": "reviews.reply_label",
+    "values": {
+      "ru": "Ответ на отзыв",
+      "en": "Reply to the review",
+      "uk": "Відповісти на відгук",
+      "be": "Адказ на водгук"
+    }
+  },
+  {
+    "key": "reviews.review_placeholder",
+    "values": {
+      "ru": "Поделитесь впечатлениями о треке",
+      "en": "Share your thoughts about this track",
+      "uk": "Поділіться думкою про цей трек",
+      "be": "Падзяліцеся сваімі думкамі пра гэты трэк"
+    }
+  },
+  {
+    "key": "reviews.saved",
+    "values": {
+      "ru": "Отзыв сохранён",
+      "en": "Review saved",
+      "uk": "Відгук збережено",
+      "be": "Водгук захаваны"
+    }
+  },
+  {
+    "key": "reviews.send_reply",
+    "values": {
+      "ru": "Отправить ответ",
+      "en": "Send reply",
+      "uk": "Надіслати відповідь",
+      "be": "Адправіць адказ"
+    }
+  },
+  {
+    "key": "reviews.shown_of",
+    "values": {
+      "ru": "Показано {{shown}} из {{total}}",
+      "en": "Showing {{shown}} of {{total}}",
+      "uk": "Показано {{shown}} із {{total}}",
+      "be": "Паказана {{shown}} з {{total}}"
+    }
+  },
+  {
+    "key": "reviews.sign_in",
+    "values": {
+      "ru": "Войдите, чтобы оценивать треки",
+      "en": "Sign in to rate tracks",
+      "uk": "Увійдіть, щоб оцінювати треки",
+      "be": "Увайдзіце, каб ацэньваць трэкі"
+    }
+  },
+  {
+    "key": "reviews.sort_highest",
+    "values": {
+      "ru": "Сначала высокие",
+      "en": "Highest",
+      "uk": "Найвищі оцінки",
+      "be": "З найвышэйшай ацэнкай"
+    }
+  },
+  {
+    "key": "reviews.sort_label",
+    "values": {
+      "ru": "Сортировка отзывов",
+      "en": "Sort reviews",
+      "uk": "Сортувати відгуки",
+      "be": "Сартаванне водгукаў"
+    }
+  },
+  {
+    "key": "reviews.sort_lowest",
+    "values": {
+      "ru": "Сначала низкие",
+      "en": "Lowest",
+      "uk": "Найнижчі оцінки",
+      "be": "З найніжэйшай ацэнкай"
+    }
+  },
+  {
+    "key": "reviews.sort_newest",
+    "values": {
+      "ru": "Сначала новые",
+      "en": "Newest",
+      "uk": "Найновіші",
+      "be": "Найноўшыя"
+    }
+  },
+  {
+    "key": "reviews.sort_relevant",
+    "values": {
+      "ru": "Самые полезные",
+      "en": "Most relevant",
+      "uk": "Найдоречніші",
+      "be": "Найбольш дарэчныя"
+    }
+  },
+  {
+    "key": "reviews.stars_value",
+    "values": {
+      "ru": "Звёзд: {{count}}",
+      "en": "{{count}} stars",
+      "uk": "Зірок: {{count}}",
+      "be": "Зоркі: {{count}}"
+    }
+  },
+  {
+    "key": "reviews.summary_label",
+    "values": {
+      "ru": "Сводка оценок",
+      "en": "Rating summary",
+      "uk": "Зведення оцінок",
+      "be": "Агульная ацэнка"
+    }
+  },
+  {
+    "key": "reviews.track_reviews",
+    "values": {
+      "ru": "Оценки и отзывы",
+      "en": "Ratings and reviews",
+      "uk": "Оцінки та відгуки",
+      "be": "Ацэнкі і водгукі"
+    }
+  },
+  {
+    "key": "reviews.unhide",
+    "values": {
+      "ru": "Показать",
+      "en": "Show",
+      "uk": "Показати",
+      "be": "Паказаць"
+    }
+  },
+  {
+    "key": "reviews.update",
+    "values": {
+      "ru": "Обновить",
+      "en": "Update",
+      "uk": "Оновити",
+      "be": "Абнавіць"
+    }
+  },
+  {
+    "key": "reviews.with_text",
+    "values": {
+      "ru": "С текстом",
+      "en": "With text",
+      "uk": "З текстом",
+      "be": "З тэкстам"
+    }
+  },
+  {
+    "key": "reviews.write_review",
+    "values": {
+      "ru": "Написать отзыв",
+      "en": "Write a review",
+      "uk": "Написати відгук",
+      "be": "Напісаць водгук"
+    }
+  },
+  {
+    "key": "reviews.you",
+    "values": {
+      "ru": "(вы)",
+      "en": "(you)",
+      "uk": "(ви)",
+      "be": "(вы)"
+    }
+  },
+  {
+    "key": "reviews.your_rating",
+    "values": {
+      "ru": "Ваша оценка",
+      "en": "Your rating",
+      "uk": "Ваша оцінка",
+      "be": "Ваша ацэнка"
+    }
+  }
+]

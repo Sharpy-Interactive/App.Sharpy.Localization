@@ -1,0 +1,2018 @@
+[
+  {
+    "key": "goals_roulette.donate.goal",
+    "values": {
+      "ru": "Цель доната",
+      "en": "Donation goal",
+      "uk": "Ціль збору донатів",
+      "be": "Мэта данатаў"
+    }
+  },
+  {
+    "key": "goals_roulette.donate.goal_hint",
+    "values": {
+      "ru": "Донат пойдёт в эту цель (сейчас {{percent}}%)",
+      "en": "Your donation goes to this goal (now {{percent}}%)",
+      "uk": "Ваш донат спрямовується на цю ціль (зараз {{percent}}%)",
+      "be": "Ваш данат ідзе на гэтую мэту (цяпер {{percent}}%)"
+    }
+  },
+  {
+    "key": "goals_roulette.donate.no_goal",
+    "values": {
+      "ru": "Без цели",
+      "en": "No goal",
+      "uk": "Без цілі",
+      "be": "Без мэты"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.active",
+    "values": {
+      "ru": "Активная цель",
+      "en": "Active goal",
+      "uk": "Активна ціль",
+      "be": "Актыўная мэта"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.active_empty",
+    "values": {
+      "ru": "Создайте цель или включите существующую, чтобы показать её на виджете",
+      "en": "Create a goal or switch on an existing one to show it on the widget",
+      "uk": "Створіть ціль або увімкніть наявну, щоб показати її у віджеті",
+      "be": "Стварыце мэту або ўключыце існуючую, каб паказаць яе ў віджэце"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.active_progress",
+    "values": {
+      "ru": "Собрано {{collected}} из {{goal}} ({{pct}}%)",
+      "en": "{{collected}} of {{goal}} collected ({{pct}}%)",
+      "uk": "Зібрано {{collected}} із {{goal}} ({{pct}}%)",
+      "be": "Сабрана {{collected}} з {{goal}} ({{pct}}%)"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.collected",
+    "values": {
+      "ru": "Собрано",
+      "en": "Collected",
+      "uk": "Зібрано",
+      "be": "Сабрана"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.create",
+    "values": {
+      "ru": "Создать цель",
+      "en": "Create goal",
+      "uk": "Створити ціль",
+      "be": "Стварыць мэту"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.delete_text",
+    "values": {
+      "ru": "Цель «{{title}}» будет удалена без возможности восстановления.",
+      "en": "The goal “{{title}}” will be deleted permanently.",
+      "uk": "Ціль «{{title}}» буде видалено назавжди.",
+      "be": "Мэта «{{title}}» будзе выдалена назаўсёды."
+    }
+  },
+  {
+    "key": "goals_roulette.goals.delete_title",
+    "values": {
+      "ru": "Удалить цель?",
+      "en": "Delete goal?",
+      "uk": "Видалити ціль?",
+      "be": "Выдаліць мэту?"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.edit",
+    "values": {
+      "ru": "Изменить цель",
+      "en": "Edit goal",
+      "uk": "Редагувати ціль",
+      "be": "Рэдагаваць мэту"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.empty",
+    "values": {
+      "ru": "Сборов пока нет",
+      "en": "No goals yet",
+      "uk": "Цілей поки немає",
+      "be": "Мэт пакуль няма"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.empty_desc",
+    "values": {
+      "ru": "Создайте первую цель для донатов",
+      "en": "Create your first donation goal",
+      "uk": "Створіть першу ціль збору донатів",
+      "be": "Стварыце сваю першую мэту данатаў"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.field_goal",
+    "values": {
+      "ru": "Цель, ₽",
+      "en": "Goal, ₽",
+      "uk": "Ціль, ₽",
+      "be": "Мэта, ₽"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.field_start",
+    "values": {
+      "ru": "Стартовая сумма, ₽",
+      "en": "Start amount, ₽",
+      "uk": "Початкова сума, ₽",
+      "be": "Пачатковая сума, ₽"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.field_title",
+    "values": {
+      "ru": "Название",
+      "en": "Title",
+      "uk": "Назва",
+      "be": "Назва"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.goal_err",
+    "values": {
+      "ru": "Укажите сумму от 1 ₽",
+      "en": "Enter at least 1 ₽",
+      "uk": "Введіть щонайменше 1 ₽",
+      "be": "Увядзіце не менш за 1 ₽"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.list",
+    "values": {
+      "ru": "Ваши сборы",
+      "en": "Your goals",
+      "uk": "Ваші цілі",
+      "be": "Вашы мэты"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.new",
+    "values": {
+      "ru": "Новый сбор",
+      "en": "New goal",
+      "uk": "Нова ціль",
+      "be": "Новая мэта"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.not_found",
+    "values": {
+      "ru": "Ничего не найдено",
+      "en": "Nothing found",
+      "uk": "Нічого не знайдено",
+      "be": "Нічога не знойдзена"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.offer_in_form",
+    "values": {
+      "ru": "Предлагать в форме доната",
+      "en": "Offer in the donation form",
+      "uk": "Пропонувати у формі донату",
+      "be": "Прапаноўваць у форме данатаў"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.progress",
+    "values": {
+      "ru": "Прогресс",
+      "en": "Progress",
+      "uk": "Прогрес",
+      "be": "Прагрэс"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.saved",
+    "values": {
+      "ru": "Цель сохранена",
+      "en": "Goal saved",
+      "uk": "Ціль збережено",
+      "be": "Мэта захавана"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.search",
+    "values": {
+      "ru": "Поиск по названию или сумме",
+      "en": "Search by title or amount",
+      "uk": "Пошук за назвою або сумою",
+      "be": "Пошук па назве або суме"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.show_on_widget",
+    "values": {
+      "ru": "Показывать на виджете",
+      "en": "Show on widget",
+      "uk": "Показати у віджеті",
+      "be": "Паказаць у віджэце"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.sort_asc",
+    "values": {
+      "ru": "По возрастанию",
+      "en": "Ascending",
+      "uk": "За зростанням",
+      "be": "Па ўзрастанні"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.sort_by",
+    "values": {
+      "ru": "Сортировка",
+      "en": "Sort",
+      "uk": "Сортування",
+      "be": "Сартаванне"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.sort_collected",
+    "values": {
+      "ru": "По собранному",
+      "en": "By collected",
+      "uk": "За зібраною сумою",
+      "be": "Па сабранай суме"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.sort_created",
+    "values": {
+      "ru": "По дате",
+      "en": "By date",
+      "uk": "За датою",
+      "be": "Па даце"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.sort_desc",
+    "values": {
+      "ru": "По убыванию",
+      "en": "Descending",
+      "uk": "За спаданням",
+      "be": "Па змяншэнні"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.sort_goal",
+    "values": {
+      "ru": "По цели",
+      "en": "By goal",
+      "uk": "За ціллю",
+      "be": "Па мэце"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.sort_progress",
+    "values": {
+      "ru": "По прогрессу",
+      "en": "By progress",
+      "uk": "За прогресом",
+      "be": "Па прагрэсе"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.status_off",
+    "values": {
+      "ru": "Выключен",
+      "en": "Off",
+      "uk": "Вимкнено",
+      "be": "Выкл"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.status_on",
+    "values": {
+      "ru": "Включён",
+      "en": "On",
+      "uk": "Увімкнено",
+      "be": "Укл"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.subtitle",
+    "values": {
+      "ru": "Цели для сбора донатов. Активная цель показывается на виджете",
+      "en": "Donation goals. The active goal is shown on the widget",
+      "uk": "Цілі збору донатів. Активна ціль відображається у віджеті",
+      "be": "Мэты данатаў. Актыўная мэта паказваецца ў віджэце"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.target",
+    "values": {
+      "ru": "Цель",
+      "en": "Goal",
+      "uk": "Ціль",
+      "be": "Мэта"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.title",
+    "values": {
+      "ru": "Сборы",
+      "en": "Goals",
+      "uk": "Цілі",
+      "be": "Мэты"
+    }
+  },
+  {
+    "key": "goals_roulette.goals.to_roulette",
+    "values": {
+      "ru": "В рулетку",
+      "en": "To roulette",
+      "uk": "До рулетки",
+      "be": "Да рулеткі"
+    }
+  },
+  {
+    "key": "goals_roulette.history.clear_text",
+    "values": {
+      "ru": "Записи будут скрыты из истории. Результаты сохранены для защиты от повторного розыгрыша.",
+      "en": "Records will be hidden from history. Results are retained to prevent duplicate draws.",
+      "uk": "Записи буде приховано з історії. Результати збережено для захисту від повторного розіграшу.",
+      "be": "Запісы будуць схаваны з гісторыі. Вынікі захаваны для абароны ад паўторнага розыгрышу."
+    }
+  },
+  {
+    "key": "goals_roulette.history.clear_title",
+    "values": {
+      "ru": "Очистить историю?",
+      "en": "Clear history?",
+      "uk": "Очистити історію?",
+      "be": "Ачысціць гісторыю?"
+    }
+  },
+  {
+    "key": "goals_roulette.history.delivery_accepted",
+    "values": {
+      "ru": "Принято виджетом",
+      "en": "Accepted by widget",
+      "uk": "Прийнято віджетом",
+      "be": "Прынята віджэтам"
+    }
+  },
+  {
+    "key": "goals_roulette.history.delivery_dispatching",
+    "values": {
+      "ru": "Отправляется",
+      "en": "Dispatching",
+      "uk": "Надсилається",
+      "be": "Адпраўляецца"
+    }
+  },
+  {
+    "key": "goals_roulette.history.delivery_queued",
+    "values": {
+      "ru": "Ожидает виджет",
+      "en": "Waiting for widget",
+      "uk": "Очікує віджет",
+      "be": "Чакае віджэт"
+    }
+  },
+  {
+    "key": "goals_roulette.history.delivery_review",
+    "values": {
+      "ru": "Требует проверки",
+      "en": "Needs review",
+      "uk": "Потребує перевірки",
+      "be": "Патрабуе праверкі"
+    }
+  },
+  {
+    "key": "goals_roulette.history.empty",
+    "values": {
+      "ru": "Рулетку ещё никто не крутил",
+      "en": "Nobody has spun the roulette yet",
+      "uk": "Ще ніхто не запускав рулетку",
+      "be": "Ніхто яшчэ не круціў рулетку"
+    }
+  },
+  {
+    "key": "goals_roulette.history.fulfilled",
+    "values": {
+      "ru": "Выполнено",
+      "en": "Fulfilled",
+      "uk": "Виконано",
+      "be": "Выканана"
+    }
+  },
+  {
+    "key": "goals_roulette.history.manual",
+    "values": {
+      "ru": "Вручную",
+      "en": "Manual",
+      "uk": "Ручний запуск",
+      "be": "Ручное"
+    }
+  },
+  {
+    "key": "goals_roulette.history.next",
+    "values": {
+      "ru": "Следующая страница",
+      "en": "Next page",
+      "uk": "Наступна сторінка",
+      "be": "Наступная старонка"
+    }
+  },
+  {
+    "key": "goals_roulette.history.not_found",
+    "values": {
+      "ru": "По этому нику ничего не найдено",
+      "en": "Nothing found for this nickname",
+      "uk": "За цим ніком нічого не знайдено",
+      "be": "Па гэтым ніку нічога не знойдзена"
+    }
+  },
+  {
+    "key": "goals_roulette.history.page",
+    "values": {
+      "ru": "{{page}} из {{pages}}",
+      "en": "{{page}} of {{pages}}",
+      "uk": "{{page}} із {{pages}}",
+      "be": "{{page}} з {{pages}}"
+    }
+  },
+  {
+    "key": "goals_roulette.history.pages",
+    "values": {
+      "ru": "Страницы истории",
+      "en": "History pages",
+      "uk": "Сторінки історії",
+      "be": "Старонкі гісторыі"
+    }
+  },
+  {
+    "key": "goals_roulette.history.prev",
+    "values": {
+      "ru": "Предыдущая страница",
+      "en": "Previous page",
+      "uk": "Попередня сторінка",
+      "be": "Папярэдняя старонка"
+    }
+  },
+  {
+    "key": "goals_roulette.history.refund_pending",
+    "values": {
+      "ru": "Возврат на сверке",
+      "en": "Refund pending reconciliation",
+      "uk": "Повернення на звірці",
+      "be": "Вяртанне на зверцы"
+    }
+  },
+  {
+    "key": "goals_roulette.history.refunded",
+    "values": {
+      "ru": "Донат возвращён",
+      "en": "Donation refunded",
+      "uk": "Донат повернено",
+      "be": "Данат вернуты"
+    }
+  },
+  {
+    "key": "goals_roulette.history.search",
+    "values": {
+      "ru": "Поиск по нику",
+      "en": "Search by nickname",
+      "uk": "Пошук за ніком",
+      "be": "Пошук па ніку"
+    }
+  },
+  {
+    "key": "goals_roulette.history.summary",
+    "values": {
+      "ru": "Событий: {{total}}, ждут выполнения: {{pending}}",
+      "en": "Events: {{total}}, awaiting fulfilment: {{pending}}",
+      "uk": "Подій: {{total}}, очікують виконання: {{pending}}",
+      "be": "Падзеі: {{total}}, чакаюць выканання: {{pending}}"
+    }
+  },
+  {
+    "key": "goals_roulette.history.test",
+    "values": {
+      "ru": "Тест",
+      "en": "Test",
+      "uk": "Тест",
+      "be": "Тэст"
+    }
+  },
+  {
+    "key": "goals_roulette.history.title",
+    "values": {
+      "ru": "История прокрутов",
+      "en": "Spin history",
+      "uk": "Історія обертань",
+      "be": "Гісторыя кручэнняў"
+    }
+  },
+  {
+    "key": "goals_roulette.library.apply_named",
+    "values": {
+      "ru": "Применить стиль «{{name}}»",
+      "en": "Apply style “{{name}}”",
+      "uk": "Застосувати стиль «{{name}}»",
+      "be": "Ужыць стыль «{{name}}»"
+    }
+  },
+  {
+    "key": "goals_roulette.library.bundled",
+    "values": {
+      "ru": "Готовые стили",
+      "en": "Bundled styles",
+      "uk": "Вбудовані стилі",
+      "be": "Убудаваныя стылі"
+    }
+  },
+  {
+    "key": "goals_roulette.library.create",
+    "values": {
+      "ru": "Создать из текущего",
+      "en": "Create from current",
+      "uk": "Створити з поточного",
+      "be": "Стварыць з бягучага"
+    }
+  },
+  {
+    "key": "goals_roulette.library.current",
+    "values": {
+      "ru": "текущий",
+      "en": "current",
+      "uk": "поточний",
+      "be": "бягучы"
+    }
+  },
+  {
+    "key": "goals_roulette.library.mine",
+    "values": {
+      "ru": "Мои стили",
+      "en": "My styles",
+      "uk": "Мої стилі",
+      "be": "Мае стылі"
+    }
+  },
+  {
+    "key": "goals_roulette.library.mine_empty",
+    "values": {
+      "ru": "Сохраните текущее оформление, чтобы быстро вернуться к нему",
+      "en": "Save the current look to come back to it quickly",
+      "uk": "Збережіть поточний вигляд, щоб швидко повернутися до нього",
+      "be": "Захавайце бягучы выгляд, каб хутка да яго вярнуцца"
+    }
+  },
+  {
+    "key": "goals_roulette.library.new_name",
+    "values": {
+      "ru": "Название нового стиля",
+      "en": "New style name",
+      "uk": "Назва нового стилю",
+      "be": "Назва новага стылю"
+    }
+  },
+  {
+    "key": "goals_roulette.library.search",
+    "values": {
+      "ru": "Поиск стиля",
+      "en": "Search styles",
+      "uk": "Пошук стилів",
+      "be": "Пошук стыляў"
+    }
+  },
+  {
+    "key": "goals_roulette.library.title",
+    "values": {
+      "ru": "Библиотека стилей",
+      "en": "Style library",
+      "uk": "Бібліотека стилів",
+      "be": "Бібліятэка стыляў"
+    }
+  },
+  {
+    "key": "goals_roulette.library.update_named",
+    "values": {
+      "ru": "Сохранить текущие изменения в стиль «{{name}}»",
+      "en": "Save current changes to style “{{name}}”",
+      "uk": "Зберегти поточні зміни до стилю «{{name}}»",
+      "be": "Захаваць бягучыя змяненні ў стыль «{{name}}»"
+    }
+  },
+  {
+    "key": "goals_roulette.obs.copied",
+    "values": {
+      "ru": "Ссылка скопирована",
+      "en": "Link copied",
+      "uk": "Посилання скопійовано",
+      "be": "Спасылка скапіравана"
+    }
+  },
+  {
+    "key": "goals_roulette.obs.desc",
+    "values": {
+      "ru": "Добавьте ссылку как источник «Браузер» размером 1200×400",
+      "en": "Add the link as a 1200×400 Browser source",
+      "uk": "Додайте посилання як джерело браузера розміром 1200×400",
+      "be": "Дадайце спасылку як крыніцу браўзера 1200×400"
+    }
+  },
+  {
+    "key": "goals_roulette.obs.goal",
+    "values": {
+      "ru": "Сбор",
+      "en": "Goal",
+      "uk": "Ціль",
+      "be": "Мэта"
+    }
+  },
+  {
+    "key": "goals_roulette.obs.hide",
+    "values": {
+      "ru": "Скрыть ссылку",
+      "en": "Hide link",
+      "uk": "Приховати посилання",
+      "be": "Схаваць спасылку"
+    }
+  },
+  {
+    "key": "goals_roulette.obs.kind",
+    "values": {
+      "ru": "Тип виджета",
+      "en": "Widget type",
+      "uk": "Тип віджета",
+      "be": "Тып віджэта"
+    }
+  },
+  {
+    "key": "goals_roulette.obs.link",
+    "values": {
+      "ru": "Ссылка на виджет",
+      "en": "Widget link",
+      "uk": "Посилання віджета",
+      "be": "Спасылка віджэта"
+    }
+  },
+  {
+    "key": "goals_roulette.obs.regenerate",
+    "values": {
+      "ru": "Создать новую ссылку",
+      "en": "Create a new link",
+      "uk": "Створити нове посилання",
+      "be": "Стварыць новую спасылку"
+    }
+  },
+  {
+    "key": "goals_roulette.obs.regenerate_confirm",
+    "values": {
+      "ru": "Старая ссылка перестанет работать. Обновите источник в OBS.",
+      "en": "The old link will stop working. Update the source in OBS.",
+      "uk": "Старе посилання перестане працювати. Оновіть джерело в OBS.",
+      "be": "Старая спасылка перастане працаваць. Абнавіце крыніцу ў OBS."
+    }
+  },
+  {
+    "key": "goals_roulette.obs.regenerated",
+    "values": {
+      "ru": "Новая ссылка создана",
+      "en": "New link created",
+      "uk": "Нове посилання створено",
+      "be": "Новая спасылка створана"
+    }
+  },
+  {
+    "key": "goals_roulette.obs.roulette",
+    "values": {
+      "ru": "Рулетка",
+      "en": "Roulette",
+      "uk": "Рулетка",
+      "be": "Рулетка"
+    }
+  },
+  {
+    "key": "goals_roulette.obs.show",
+    "values": {
+      "ru": "Показать ссылку",
+      "en": "Show link",
+      "uk": "Показати посилання",
+      "be": "Паказаць спасылку"
+    }
+  },
+  {
+    "key": "goals_roulette.obs.title",
+    "values": {
+      "ru": "Ссылка для OBS",
+      "en": "OBS link",
+      "uk": "Посилання OBS",
+      "be": "Спасылка OBS"
+    }
+  },
+  {
+    "key": "goals_roulette.rarity.common",
+    "values": {
+      "ru": "Обычный",
+      "en": "Common",
+      "uk": "Звичайний",
+      "be": "Звычайная"
+    }
+  },
+  {
+    "key": "goals_roulette.rarity.epic",
+    "values": {
+      "ru": "Эпический",
+      "en": "Epic",
+      "uk": "Епічний",
+      "be": "Эпічная"
+    }
+  },
+  {
+    "key": "goals_roulette.rarity.legendary",
+    "values": {
+      "ru": "Легендарный",
+      "en": "Legendary",
+      "uk": "Легендарний",
+      "be": "Легендарная"
+    }
+  },
+  {
+    "key": "goals_roulette.rarity.rare",
+    "values": {
+      "ru": "Редкий",
+      "en": "Rare",
+      "uk": "Рідкісний",
+      "be": "Рэдкая"
+    }
+  },
+  {
+    "key": "goals_roulette.rarity.uncommon",
+    "values": {
+      "ru": "Необычный",
+      "en": "Uncommon",
+      "uk": "Незвичайний",
+      "be": "Незвычайная"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.control",
+    "values": {
+      "ru": "Управление виджетом",
+      "en": "Widget control",
+      "uk": "Керування віджетом",
+      "be": "Кіраванне віджэтам"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.disabled",
+    "values": {
+      "ru": "Виджет выключен",
+      "en": "Widget off",
+      "uk": "Віджет вимкнено",
+      "be": "Віджэт выключаны"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.enable",
+    "values": {
+      "ru": "Включить рулетку",
+      "en": "Enable roulette",
+      "uk": "Увімкнути рулетку",
+      "be": "Уключыць рулетку"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.enabled",
+    "values": {
+      "ru": "Виджет включён",
+      "en": "Widget on",
+      "uk": "Віджет увімкнено",
+      "be": "Віджэт уключаны"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.enabled_hint",
+    "values": {
+      "ru": "Пока виджет выключен, донаты не запускают рулетку",
+      "en": "While the widget is off, donations do not spin the roulette",
+      "uk": "Поки віджет вимкнено, донати не запускають рулетку",
+      "be": "Пакуль віджэт выключаны, данаты не запускаюць рулетку"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.goal_settings",
+    "values": {
+      "ru": "Настройки сбора",
+      "en": "Goal settings",
+      "uk": "Налаштування цілі",
+      "be": "Налады мэт"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.history",
+    "values": {
+      "ru": "История",
+      "en": "History",
+      "uk": "Історія",
+      "be": "Гісторыя"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.library",
+    "values": {
+      "ru": "Библиотека стилей",
+      "en": "Style library",
+      "uk": "Бібліотека стилів",
+      "be": "Бібліятэка стыляў"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.manual_cooldown",
+    "values": {
+      "ru": "Повторный запуск доступен через 5 секунд",
+      "en": "You can spin again after 5 seconds",
+      "uk": "Повторний запуск можливий за 5 секунд",
+      "be": "Зноў круціць можна праз 5 секунд"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.manual_hint",
+    "values": {
+      "ru": "Запускайте рулетку с участниками, идеями или призами без доната. В OBS появится настоящий результат, даже если автозапуск от донатов выключен.",
+      "en": "Spin with participants, ideas or prizes without a donation. OBS receives a real result even when donation auto-spins are off.",
+      "uk": "Обертайте рулетку з учасниками, ідеями або призами без донату. OBS отримує справжній результат навіть тоді, коли автоматичний запуск за донати вимкнено.",
+      "be": "Круціце з удзельнікамі, ідэямі або прызамі без даната. OBS атрымлівае сапраўдны вынік, нават калі аўтаматычныя кручэнні за данаты выключаны."
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.manual_launch",
+    "values": {
+      "ru": "Крутить в эфире",
+      "en": "Spin on stream",
+      "uk": "Запустити на стримі",
+      "be": "Круціць у эфіры"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.manual_participant",
+    "values": {
+      "ru": "Участник или ведущий (необязательно)",
+      "en": "Participant or host (optional)",
+      "uk": "Учасник або ведучий (необов’язково)",
+      "be": "Удзельнік або вядучы (неабавязкова)"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.manual_started",
+    "values": {
+      "ru": "Результат отправлен в OBS",
+      "en": "Result sent to OBS",
+      "uk": "Результат надіслано до OBS",
+      "be": "Вынік адпраўлены ў OBS"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.manual_title",
+    "values": {
+      "ru": "Ручной запуск в эфир",
+      "en": "Spin live manually",
+      "uk": "Запустити вручну в ефірі",
+      "be": "Круціць уручную ў эфіры"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.no_items",
+    "values": {
+      "ru": "Добавьте хотя бы один элемент с весом больше нуля",
+      "en": "Add at least one item with a weight above zero",
+      "uk": "Додайте хоча б один елемент із вагою понад нуль",
+      "be": "Дадайце хаця б адзін элемент з вагой большай за нуль"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.panel",
+    "values": {
+      "ru": "Раздел",
+      "en": "Section",
+      "uk": "Розділ",
+      "be": "Раздзел"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.preview",
+    "values": {
+      "ru": "Превью",
+      "en": "Preview",
+      "uk": "Попередній перегляд",
+      "be": "Папярэдні прагляд"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.preview_kind",
+    "values": {
+      "ru": "Что показать в превью",
+      "en": "What to preview",
+      "uk": "Що переглядати",
+      "be": "Што праглядаць"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.sample_note",
+    "values": {
+      "ru": "В превью показаны примерные элементы, пока вы не добавили свои",
+      "en": "The preview shows sample items until you add your own",
+      "uk": "До додавання власних елементів попередній перегляд показує зразки",
+      "be": "Папярэдні прагляд паказвае прыклады элементаў, пакуль вы не дадасце свае"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.saved",
+    "values": {
+      "ru": "Настройки сохранены",
+      "en": "Settings saved",
+      "uk": "Налаштування збережено",
+      "be": "Налады захаваны"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.settings",
+    "values": {
+      "ru": "Настройки",
+      "en": "Settings",
+      "uk": "Налаштування",
+      "be": "Налады"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.subtitle",
+    "values": {
+      "ru": "Донат от заданной суммы запускает рулетку на стриме. Результат определяется на сервере",
+      "en": "A donation above the set amount spins the roulette on stream. The result is decided on the server",
+      "uk": "Донат понад задану суму запускає рулетку на стримі. Результат визначається на сервері",
+      "be": "Данат вышэй за зададзеную суму запускае рулетку ў эфіры. Вынік вызначаецца на серверы"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.test_spin",
+    "values": {
+      "ru": "Тестовый прокрут",
+      "en": "Test spin",
+      "uk": "Тестове обертання",
+      "be": "Тэставае кручэнне"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.title",
+    "values": {
+      "ru": "Рулетка",
+      "en": "Roulette",
+      "uk": "Рулетка",
+      "be": "Рулетка"
+    }
+  },
+  {
+    "key": "goals_roulette.roulette.trigger_amount",
+    "values": {
+      "ru": "Сумма срабатывания",
+      "en": "Trigger amount",
+      "uk": "Сума запуску",
+      "be": "Сума запуску"
+    }
+  },
+  {
+    "key": "goals_roulette.sample.common",
+    "values": {
+      "ru": "Приветствие",
+      "en": "Shout-out",
+      "uk": "Привітання",
+      "be": "Прывітанне ў эфіры"
+    }
+  },
+  {
+    "key": "goals_roulette.sample.epic",
+    "values": {
+      "ru": "Смена игры",
+      "en": "Game switch",
+      "uk": "Зміна гри",
+      "be": "Змена гульні"
+    }
+  },
+  {
+    "key": "goals_roulette.sample.legendary",
+    "values": {
+      "ru": "Суперприз",
+      "en": "Grand prize",
+      "uk": "Головний приз",
+      "be": "Галоўны прыз"
+    }
+  },
+  {
+    "key": "goals_roulette.sample.rare",
+    "values": {
+      "ru": "Челлендж",
+      "en": "Challenge",
+      "uk": "Випробування",
+      "be": "Выпрабаванне"
+    }
+  },
+  {
+    "key": "goals_roulette.sample.uncommon",
+    "values": {
+      "ru": "Песня на заказ",
+      "en": "Song request",
+      "uk": "Замовлення пісні",
+      "be": "Заказ песні"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.backdrop",
+    "values": {
+      "ru": "Фон рулетки",
+      "en": "Roulette background",
+      "uk": "Фон рулетки",
+      "be": "Фон рулеткі"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.backdrop_color",
+    "values": {
+      "ru": "Цвет фона",
+      "en": "Background color",
+      "uk": "Колір фону",
+      "be": "Колер фону"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.backdrop_enabled",
+    "values": {
+      "ru": "Показывать фон в виджете",
+      "en": "Show background in widget",
+      "uk": "Показувати фон у віджеті",
+      "be": "Паказваць фон у віджэце"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.backdrop_image",
+    "values": {
+      "ru": "Изображение фона",
+      "en": "Background image",
+      "uk": "Фонове зображення",
+      "be": "Фонавая выява"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.bg_color",
+    "values": {
+      "ru": "Цвет фона",
+      "en": "Background color",
+      "uk": "Колір фону",
+      "be": "Колер фону"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.bold",
+    "values": {
+      "ru": "Жирный",
+      "en": "Bold",
+      "uk": "Жирний",
+      "be": "Тлусты"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.border_color",
+    "values": {
+      "ru": "Цвет рамки",
+      "en": "Border color",
+      "uk": "Колір межі",
+      "be": "Колер рамкі"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.border_width",
+    "values": {
+      "ru": "Толщина рамки",
+      "en": "Border width",
+      "uk": "Товщина межі",
+      "be": "Шырыня рамкі"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.bulk_add",
+    "values": {
+      "ru": "Добавить из списка",
+      "en": "Add from list",
+      "uk": "Додати зі списку",
+      "be": "Дадаць са спіса"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.bulk_example",
+    "values": {
+      "ru": "Мисайд | 5\nPortal 2 | 10\nУчастник",
+      "en": "MiSide | 5\nPortal 2 | 10\nParticipant",
+      "uk": "MiSide | 5\nPortal 2 | 10\nУчасник",
+      "be": "MiSide | 5\nPortal 2 | 10\nУдзельнік"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.bulk_hint",
+    "values": {
+      "ru": "Вставьте участников, призы или идеи — по одному на строку. Необязательно: Название | вес. Уже добавленные элементы сохранятся.",
+      "en": "Paste participants, prizes or ideas, one per line. Optionally use Name | weight. Existing items are kept.",
+      "uk": "Вставте учасників, призи або ідеї, по одному в рядку. За бажанням використовуйте формат Назва | вага. Наявні елементи зберігаються.",
+      "be": "Устаўце ўдзельнікаў, прызы або ідэі, па адным на радок. Неабавязкова выкарыстоўвайце Назва | вага. Існуючыя элементы захоўваюцца."
+    }
+  },
+  {
+    "key": "goals_roulette.settings.bulk_result",
+    "values": {
+      "ru": "Добавлено: {{added}}, пропущено: {{skipped}}",
+      "en": "Added: {{added}}, skipped: {{skipped}}",
+      "uk": "Додано: {{added}}, пропущено: {{skipped}}",
+      "be": "Дададзена: {{added}}, прапушчана: {{skipped}}"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.bulk_title",
+    "values": {
+      "ru": "Массовое добавление",
+      "en": "Add multiple items",
+      "uk": "Додати кілька елементів",
+      "be": "Дадаць некалькі элементаў"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.card_radius",
+    "values": {
+      "ru": "Скругление карточки",
+      "en": "Card corner radius",
+      "uk": "Радіус кутів картки",
+      "be": "Радыус скруглення карткі"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.card_width",
+    "values": {
+      "ru": "Ширина карточки",
+      "en": "Card width",
+      "uk": "Ширина картки",
+      "be": "Шырыня карткі"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.cards",
+    "values": {
+      "ru": "Карточки",
+      "en": "Cards",
+      "uk": "Картки",
+      "be": "Карткі"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.case",
+    "values": {
+      "ru": "Регистр",
+      "en": "Letter case",
+      "uk": "Регістр літер",
+      "be": "Рэгістр літар"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.case_lower",
+    "values": {
+      "ru": "Все строчные",
+      "en": "All lowercase",
+      "uk": "Усі малі",
+      "be": "Усе малыя"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.case_none",
+    "values": {
+      "ru": "Как написано",
+      "en": "As typed",
+      "uk": "Як введено",
+      "be": "Як уведзена"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.case_upper",
+    "values": {
+      "ru": "Все заглавные",
+      "en": "All caps",
+      "uk": "Усі великі",
+      "be": "Усе вялікія"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.color",
+    "values": {
+      "ru": "Цвет",
+      "en": "Color",
+      "uk": "Колір",
+      "be": "Колер"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.content_language",
+    "values": {
+      "ru": "Язык текста",
+      "en": "Text language",
+      "uk": "Мова тексту",
+      "be": "Мова тэксту"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.edge_fade",
+    "values": {
+      "ru": "Затухание по краям",
+      "en": "Edge fade",
+      "uk": "Згасання країв",
+      "be": "Згасанне краёў"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.edge_fade_hint",
+    "values": {
+      "ru": "Края ленты плавно уходят в прозрачность",
+      "en": "Strip edges fade to transparent",
+      "uk": "Краї стрічки плавно стають прозорими",
+      "be": "Краі стужкі плаўна пераходзяць у празрыстасць"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.elements_hint",
+    "values": {
+      "ru": "Шанс выпадения элемента пропорционален его весу. Элемент с весом 0 не выпадает",
+      "en": "An item's chance is proportional to its weight. Items with weight 0 never win",
+      "uk": "Шанс елемента пропорційний його вазі. Елементи з вагою 0 ніколи не виграють",
+      "be": "Шанц элемента прапарцыянальны яго вазе. Элементы з вагой 0 ніколі не выйграюць"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.font",
+    "values": {
+      "ru": "Шрифт",
+      "en": "Font",
+      "uk": "Шрифт",
+      "be": "Шрыфт"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.italic",
+    "values": {
+      "ru": "Курсив",
+      "en": "Italic",
+      "uk": "Курсив",
+      "be": "Курсіў"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.item_add",
+    "values": {
+      "ru": "Добавить элемент",
+      "en": "Add item",
+      "uk": "Додати елемент",
+      "be": "Дадаць элемент"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.item_chance",
+    "values": {
+      "ru": "Шанс: {{pct}}%",
+      "en": "Chance: {{pct}}%",
+      "uk": "Шанс: {{pct}}%",
+      "be": "Шанц: {{pct}}%"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.item_default",
+    "values": {
+      "ru": "Приз {{n}}",
+      "en": "Prize {{n}}",
+      "uk": "Приз {{n}}",
+      "be": "Прыз {{n}}"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.item_image",
+    "values": {
+      "ru": "Изображение",
+      "en": "Image",
+      "uk": "Зображення",
+      "be": "Выява"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.item_name",
+    "values": {
+      "ru": "Название",
+      "en": "Name",
+      "uk": "Назва",
+      "be": "Назва"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.item_rarity",
+    "values": {
+      "ru": "Редкость",
+      "en": "Rarity",
+      "uk": "Рідкісність",
+      "be": "Рэдкасць"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.item_weight",
+    "values": {
+      "ru": "Вес",
+      "en": "Weight",
+      "uk": "Вага",
+      "be": "Вага"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.motion_blur",
+    "values": {
+      "ru": "Размытие в движении",
+      "en": "Motion blur",
+      "uk": "Розмиття руху",
+      "be": "Размыццё ў руху"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.motion_blur_hint",
+    "values": {
+      "ru": "Карточки размываются на высокой скорости",
+      "en": "Cards blur at high speed",
+      "uk": "Картки розмиваються на високій швидкості",
+      "be": "Карткі размываюцца на высокай хуткасці"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.pointer",
+    "values": {
+      "ru": "Указатель",
+      "en": "Pointer",
+      "uk": "Вказівник",
+      "be": "Паказальнік"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.pointer_default",
+    "values": {
+      "ru": "Вернуть стандартный",
+      "en": "Restore default",
+      "uk": "Відновити стандартний",
+      "be": "Аднавіць прадвызначаны"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.pointer_remove",
+    "values": {
+      "ru": "Убрать указатель",
+      "en": "Remove pointer",
+      "uk": "Видалити вказівник",
+      "be": "Выдаліць паказальнік"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.pointer_upload",
+    "values": {
+      "ru": "Свой указатель",
+      "en": "Custom pointer",
+      "uk": "Власний вказівник",
+      "be": "Уласны паказальнік"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.reduced_motion_note",
+    "values": {
+      "ru": "При включённом уменьшении движения рулетка сразу показывает результат без прокрутки",
+      "en": "With reduced motion on, the roulette shows the result right away without scrolling",
+      "uk": "Якщо увімкнено зменшення руху, рулетка одразу показує результат без прокручування",
+      "be": "Пры ўключаным памяншэнні руху рулетка адразу паказвае вынік без пракруткі"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.result_example",
+    "values": {
+      "ru": "{name} выигрывает: {item}",
+      "en": "{name} wins: {item}",
+      "uk": "{name} виграє: {item}",
+      "be": "{name} выйграе: {item}"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.result_hint",
+    "values": {
+      "ru": "Используйте {name} для имени зрителя и {item} для названия приза.",
+      "en": "Use {name} for the viewer and {item} for the winning prize.",
+      "uk": "Використовуйте {name} для глядача та {item} для виграного призу.",
+      "be": "Выкарыстоўвайце {name} для гледача і {item} для выйгранага прыза."
+    }
+  },
+  {
+    "key": "goals_roulette.settings.result_message",
+    "values": {
+      "ru": "Сообщение о победе",
+      "en": "Winning message",
+      "uk": "Повідомлення про перемогу",
+      "be": "Паведамленне пра выйгрыш"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.shadow",
+    "values": {
+      "ru": "Тень",
+      "en": "Shadow",
+      "uk": "Тінь",
+      "be": "Цень"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.size",
+    "values": {
+      "ru": "Размер",
+      "en": "Size",
+      "uk": "Розмір",
+      "be": "Памер"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.sound_spin",
+    "values": {
+      "ru": "Звук прокрута",
+      "en": "Spin sound",
+      "uk": "Звук обертання",
+      "be": "Гук кручэння"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.sound_volume",
+    "values": {
+      "ru": "Громкость",
+      "en": "Volume",
+      "uk": "Гучність",
+      "be": "Гучнасць"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.sound_win",
+    "values": {
+      "ru": "Звук выигрыша",
+      "en": "Win sound",
+      "uk": "Звук перемоги",
+      "be": "Гук выйгрышу"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_add",
+    "values": {
+      "ru": "Добавить варианты",
+      "en": "Add options",
+      "uk": "Додати варіанти",
+      "be": "Дадаць варыянты"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_boards",
+    "values": {
+      "ru": "Предложка",
+      "en": "Suggestions",
+      "uk": "Пропозиції",
+      "be": "Прапановы"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_count",
+    "values": {
+      "ru": "Доступно вариантов: {{count}}",
+      "en": "Available options: {{count}}",
+      "uk": "Доступно варіантів: {{count}}",
+      "be": "Даступныя варыянты: {{count}}"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_empty",
+    "values": {
+      "ru": "Подходящих источников пока нет",
+      "en": "No eligible sources yet",
+      "uk": "Відповідних джерел поки немає",
+      "be": "Прыдатных крыніц пакуль няма"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_hint",
+    "values": {
+      "ru": "Добавьте одобренные предложения или варианты завершённого голосования. Источники не изменятся; новые варианты сохранятся после нажатия «Сохранить».",
+      "en": "Add approved suggestions or options from a completed poll. Sources stay unchanged; save the roulette to keep imported options.",
+      "uk": "Додайте схвалені пропозиції або варіанти завершеного опитування. Джерела не змінюються; збережіть рулетку, щоб залишити імпортовані варіанти.",
+      "be": "Дадайце ўхваленыя прапановы або варыянты завершанага апытання. Крыніцы не змяняюцца; захавайце рулетку, каб пакінуць імпартаваныя варыянты."
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_kind",
+    "values": {
+      "ru": "Источник вариантов",
+      "en": "Option source",
+      "uk": "Джерело варіантів",
+      "be": "Крыніца варыянтаў"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_loading",
+    "values": {
+      "ru": "Загружаем доступные источники…",
+      "en": "Loading sources…",
+      "uk": "Завантаження джерел…",
+      "be": "Загрузка крыніц…"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_polls",
+    "values": {
+      "ru": "Голосования",
+      "en": "Polls",
+      "uk": "Опитування",
+      "be": "Апытанні"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_retry",
+    "values": {
+      "ru": "Повторить",
+      "en": "Retry",
+      "uk": "Повторити",
+      "be": "Паўтарыць"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_select",
+    "values": {
+      "ru": "Выберите доску или голосование",
+      "en": "Choose a board or poll",
+      "uk": "Виберіть дошку або опитування",
+      "be": "Выберыце дошку або апытанне"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_title",
+    "values": {
+      "ru": "Импорт из интерактивов",
+      "en": "Import from interactives",
+      "uk": "Імпорт з інтерактивів",
+      "be": "Імпарт з інтэрактываў"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_weight_hint",
+    "values": {
+      "ru": "Если включено, вес равен числу голосов (не меньше 1); иначе все новые варианты получают вес 10.",
+      "en": "When enabled, weight follows vote count (minimum 1); otherwise each new option has weight 10.",
+      "uk": "Якщо увімкнено, вага відповідає кількості голосів (мінімум 1); інакше кожен новий варіант має вагу 10.",
+      "be": "Калі ўключана, вага адпавядае колькасці галасоў (мінімум 1); інакш кожны новы варыянт мае вагу 10."
+    }
+  },
+  {
+    "key": "goals_roulette.settings.source_weight_votes",
+    "values": {
+      "ru": "Учитывать поддержку и голоса",
+      "en": "Weight by supporters and votes",
+      "uk": "Вага за кількістю прихильників і голосів",
+      "be": "Вага паводле падтрымкі і галасоў"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.spin",
+    "values": {
+      "ru": "Прокрут",
+      "en": "Spin",
+      "uk": "Обертання",
+      "be": "Кручэнне"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.spin_duration",
+    "values": {
+      "ru": "Длительность",
+      "en": "Duration",
+      "uk": "Тривалість",
+      "be": "Працягласць"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.strip",
+    "values": {
+      "ru": "Лента",
+      "en": "Strip",
+      "uk": "Стрічка",
+      "be": "Стужка"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.strip_art",
+    "values": {
+      "ru": "Арт фона ленты",
+      "en": "Strip background art",
+      "uk": "Фонове зображення стрічки",
+      "be": "Фонавая выява стужкі"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.strip_art_hint",
+    "values": {
+      "ru": "Зона ленты 1152 × 236 px",
+      "en": "Strip area is 1152 × 236 px",
+      "uk": "Область стрічки: 1152 × 236 пкс",
+      "be": "Плошча стужкі – 1152 × 236 пкс"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.strip_radius",
+    "values": {
+      "ru": "Скругление ленты",
+      "en": "Strip corner radius",
+      "uk": "Радіус кутів стрічки",
+      "be": "Радыус скруглення стужкі"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.stroke",
+    "values": {
+      "ru": "Обводка",
+      "en": "Outline",
+      "uk": "Контур",
+      "be": "Контур"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.stroke_color",
+    "values": {
+      "ru": "Цвет обводки",
+      "en": "Outline color",
+      "uk": "Колір контуру",
+      "be": "Колер контуру"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.styles",
+    "values": {
+      "ru": "Начертание",
+      "en": "Text style",
+      "uk": "Стиль тексту",
+      "be": "Стыль тэксту"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.tab_appearance",
+    "values": {
+      "ru": "Оформление",
+      "en": "Appearance",
+      "uk": "Зовнішній вигляд",
+      "be": "Знешні выгляд"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.tab_elements",
+    "values": {
+      "ru": "Элементы",
+      "en": "Items",
+      "uk": "Елементи",
+      "be": "Элементы"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.tab_sound",
+    "values": {
+      "ru": "Звук",
+      "en": "Sound",
+      "uk": "Звук",
+      "be": "Гук"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.tab_trigger",
+    "values": {
+      "ru": "Условия срабатывания",
+      "en": "Trigger conditions",
+      "uk": "Умови запуску",
+      "be": "Умовы запуску"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.tabs",
+    "values": {
+      "ru": "Разделы настроек",
+      "en": "Settings sections",
+      "uk": "Розділи налаштувань",
+      "be": "Раздзелы налад"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.title",
+    "values": {
+      "ru": "Заголовок",
+      "en": "Title",
+      "uk": "Заголовок",
+      "be": "Загаловак"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.title_art",
+    "values": {
+      "ru": "Арт заголовка",
+      "en": "Title art",
+      "uk": "Зображення заголовка",
+      "be": "Выява загалоўка"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.title_hide",
+    "values": {
+      "ru": "Скрыть заголовок",
+      "en": "Hide title",
+      "uk": "Приховати заголовок",
+      "be": "Схаваць загаловак"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.title_preview",
+    "values": {
+      "ru": "Превью заголовка",
+      "en": "Title preview",
+      "uk": "Попередній перегляд заголовка",
+      "be": "Папярэдні прагляд загалоўка"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.title_show",
+    "values": {
+      "ru": "Показать заголовок",
+      "en": "Show title",
+      "uk": "Показати заголовок",
+      "be": "Паказаць загаловак"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.title_text",
+    "values": {
+      "ru": "Текст заголовка",
+      "en": "Title text",
+      "uk": "Текст заголовка",
+      "be": "Тэкст загалоўка"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.trigger_amount",
+    "values": {
+      "ru": "Минимальная сумма доната, ₽",
+      "en": "Minimum donation, ₽",
+      "uk": "Мінімальний донат, ₽",
+      "be": "Мінімальны данат, ₽"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.trigger_max",
+    "values": {
+      "ru": "Максимум прокрутов за донат",
+      "en": "Maximum spins per donation",
+      "uk": "Максимум обертань за донат",
+      "be": "Максімум кручэнняў на данат"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.trigger_mode",
+    "values": {
+      "ru": "Количество прокрутов",
+      "en": "Number of spins",
+      "uk": "Кількість обертань",
+      "be": "Колькасць кручэнняў"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.trigger_multiple",
+    "values": {
+      "ru": "За каждую сумму",
+      "en": "Per amount",
+      "uk": "За сумою",
+      "be": "Паводле сумы"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.trigger_multiple_hint",
+    "values": {
+      "ru": "Каждые полные {{amount}} ₽ доната дают ещё один прокрут",
+      "en": "Every full {{amount}} ₽ of a donation adds one more spin",
+      "uk": "Кожні повні {{amount}} ₽ донату додають ще одне обертання",
+      "be": "Кожныя поўныя {{amount}} ₽ даната дадаюць яшчэ адно кручэнне"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.trigger_once",
+    "values": {
+      "ru": "Один прокрут",
+      "en": "One spin",
+      "uk": "Одне обертання",
+      "be": "Адно кручэнне"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.trigger_once_hint",
+    "values": {
+      "ru": "Донат от {{amount}} ₽ запускает один прокрут",
+      "en": "A donation of {{amount}} ₽ or more spins once",
+      "uk": "Донат від {{amount}} ₽ запускає одне обертання",
+      "be": "Данат ад {{amount}} ₽ запускае адно кручэнне"
+    }
+  },
+  {
+    "key": "goals_roulette.settings.underline",
+    "values": {
+      "ru": "Подчёркнутый",
+      "en": "Underline",
+      "uk": "Підкреслення",
+      "be": "Падкрэслены"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.aurora",
+    "values": {
+      "ru": "Северное сияние",
+      "en": "Aurora",
+      "uk": "Північне сяйво",
+      "be": "Паўночнае ззянне"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.candy_pop",
+    "values": {
+      "ru": "Карамель",
+      "en": "Candy pop",
+      "uk": "Цукерковий поп",
+      "be": "Салодкі поп"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.cinema_night",
+    "values": {
+      "ru": "Киновечер",
+      "en": "Cinema night",
+      "uk": "Вечір кіно",
+      "be": "Ноч кіно"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.ember",
+    "values": {
+      "ru": "Пламя",
+      "en": "Ember",
+      "uk": "Полум’я",
+      "be": "Полымя"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.forest",
+    "values": {
+      "ru": "Лес",
+      "en": "Forest",
+      "uk": "Ліс",
+      "be": "Лес"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.golden_vault",
+    "values": {
+      "ru": "Золотая сокровищница",
+      "en": "Golden vault",
+      "uk": "Золота скарбниця",
+      "be": "Залатая скарбніца"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.ice_crystal",
+    "values": {
+      "ru": "Ледяной кристалл",
+      "en": "Ice crystal",
+      "uk": "Крижаний кристал",
+      "be": "Ледзяны крышталь"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.monochrome",
+    "values": {
+      "ru": "Монохром",
+      "en": "Monochrome",
+      "uk": "Монохром",
+      "be": "Монахром"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.neon_arcade",
+    "values": {
+      "ru": "Неоновый аркадный",
+      "en": "Neon arcade",
+      "uk": "Неонова аркада",
+      "be": "Неонавая аркада"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.ocean",
+    "values": {
+      "ru": "Океан",
+      "en": "Ocean",
+      "uk": "Океан",
+      "be": "Акіян"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.retro_terminal",
+    "values": {
+      "ru": "Ретро-терминал",
+      "en": "Retro terminal",
+      "uk": "Ретро-термінал",
+      "be": "Рэтра-тэрмінал"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.sakura",
+    "values": {
+      "ru": "Сакура",
+      "en": "Sakura",
+      "uk": "Сакура",
+      "be": "Сакура"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.space",
+    "values": {
+      "ru": "Космос",
+      "en": "Space",
+      "uk": "Космос",
+      "be": "Космас"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.tactical",
+    "values": {
+      "ru": "Тактика",
+      "en": "Tactical",
+      "uk": "Тактичний",
+      "be": "Тактычная"
+    }
+  },
+  {
+    "key": "goals_roulette.themes.violet_glass",
+    "values": {
+      "ru": "Лиловое стекло",
+      "en": "Violet glass",
+      "uk": "Бузкове скло",
+      "be": "Бэзавае шкло"
+    }
+  },
+  {
+    "key": "goals_roulette.widget.default_title",
+    "values": {
+      "ru": "Рулетка",
+      "en": "Roulette",
+      "uk": "Рулетка",
+      "be": "Рулетка"
+    }
+  },
+  {
+    "key": "goals_roulette.widget.no_goal",
+    "values": {
+      "ru": "Нет активной цели",
+      "en": "No active goal",
+      "uk": "Немає активної цілі",
+      "be": "Няма актыўнай мэты"
+    }
+  },
+  {
+    "key": "goals_roulette.widget.no_items",
+    "values": {
+      "ru": "Добавьте элементы рулетки",
+      "en": "Add roulette items",
+      "uk": "Додайте елементи рулетки",
+      "be": "Дадайце элементы рулеткі"
+    }
+  },
+  {
+    "key": "goals_roulette.widget.result",
+    "values": {
+      "ru": "{{name}} выигрывает: {{item}}",
+      "en": "{{name}} wins: {{item}}",
+      "uk": "{{name}} виграє: {{item}}",
+      "be": "{{name}} выйграе: {{item}}"
+    }
+  }
+]

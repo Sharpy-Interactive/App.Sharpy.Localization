@@ -1,0 +1,578 @@
+[
+  {
+    "key": "status_page.avg_latency",
+    "values": {
+      "ru": "Средний ответ {{ms}} мс",
+      "en": "Avg response {{ms}} ms",
+      "uk": "Середній час відповіді: {{ms}} мс",
+      "be": "Сярэдні час адказу: {{ms}} мс"
+    }
+  },
+  {
+    "key": "status_page.bars_label",
+    "values": {
+      "ru": "{{service}}: доступность по дням",
+      "en": "{{service}}: daily uptime",
+      "uk": "{{service}}: доступність за день",
+      "be": "{{service}}: штодзённая даступнасць"
+    }
+  },
+  {
+    "key": "status_page.checks",
+    "values": {
+      "ru": "Успешно {{ok}} из {{total}} проверок",
+      "en": "{{ok}} of {{total}} checks passed",
+      "uk": "Пройдено {{ok}} із {{total}} перевірок",
+      "be": "Пройдзена праверак: {{ok}} з {{total}}"
+    }
+  },
+  {
+    "key": "status_page.days_ago",
+    "values": {
+      "ru": "{{count}} дн. назад",
+      "en": "{{count}} days ago",
+      "uk": "Днів тому: {{count}}",
+      "be": "Дзён таму: {{count}}"
+    }
+  },
+  {
+    "key": "status_page.error",
+    "values": {
+      "ru": "Не удалось загрузить статус. Повторяем автоматически…",
+      "en": "Could not load the status. Retrying automatically…",
+      "uk": "Не вдалося завантажити стан. Автоматична повторна спроба…",
+      "be": "Не ўдалося загрузіць стан. Аўтаматычная паўторная спроба…"
+    }
+  },
+  {
+    "key": "status_page.external_hint",
+    "values": {
+      "ru": "Проверяем Twitch, 7TV и STEOS отдельно. Их сбои не считаются неполадками Sharpy. Проверки — каждые 5 минут.",
+      "en": "Twitch, 7TV and STEOS are monitored separately. Provider outages do not count as Sharpy incidents. Checks run every 5 minutes.",
+      "uk": "Twitch, 7TV і STEOS відстежуються окремо. Збої постачальників не вважаються інцидентами Sharpy. Перевірки виконуються кожні 5 хвилин.",
+      "be": "Twitch, 7TV і STEOS адсочваюцца асобна. Збоі пастаўшчыкоў не лічацца інцыдэнтамі Sharpy. Праверкі выконваюцца кожныя 5 хвілін."
+    }
+  },
+  {
+    "key": "status_page.external_title",
+    "values": {
+      "ru": "Внешние сервисы",
+      "en": "Third-party APIs",
+      "uk": "Сторонні API",
+      "be": "Староннія API"
+    }
+  },
+  {
+    "key": "status_page.footer",
+    "values": {
+      "ru": "Проверки выполняются каждую минуту.",
+      "en": "Checks run every minute.",
+      "uk": "Перевірки виконуються щохвилини.",
+      "be": "Праверкі выконваюцца кожную хвіліну."
+    }
+  },
+  {
+    "key": "status_page.hours",
+    "values": {
+      "ru": "{{count}} ч {{minutes}} мин",
+      "en": "{{count}} h {{minutes}} min",
+      "uk": "{{count}} год {{minutes}} хв",
+      "be": "{{count}} г {{minutes}} хв"
+    }
+  },
+  {
+    "key": "status_page.incident_investigating",
+    "values": {
+      "ru": "Расследуем, сервис пока недоступен.",
+      "en": "Investigating, the service is not available yet.",
+      "uk": "Триває розслідування, сервіс поки недоступний.",
+      "be": "Высвятляем прычыну, сэрвіс пакуль недаступны."
+    }
+  },
+  {
+    "key": "status_page.incident_resolved_at",
+    "values": {
+      "ru": "Устранено",
+      "en": "Resolved",
+      "uk": "Усунено",
+      "be": "Вырашана"
+    }
+  },
+  {
+    "key": "status_page.incident_started",
+    "values": {
+      "ru": "Начало",
+      "en": "Started",
+      "uk": "Початок",
+      "be": "Пачатак"
+    }
+  },
+  {
+    "key": "status_page.incident_title",
+    "values": {
+      "ru": "Платформа «{{service}}» недоступна",
+      "en": "Platform “{{service}}” is unavailable",
+      "uk": "Платформа «{{service}}» недоступна",
+      "be": "Платформа «{{service}}» недаступная"
+    }
+  },
+  {
+    "key": "status_page.incidents",
+    "values": {
+      "ru": "Инциденты (за 30 дней)",
+      "en": "Incidents (last 30 days)",
+      "uk": "Інциденти (останні 30 днів)",
+      "be": "Інцыдэнты за апошнія 30 дзён"
+    }
+  },
+  {
+    "key": "status_page.legend.degraded",
+    "values": {
+      "ru": "Частичные проблемы",
+      "en": "Partial issues",
+      "uk": "Часткові проблеми",
+      "be": "Частковыя перабоі"
+    }
+  },
+  {
+    "key": "status_page.legend.down",
+    "values": {
+      "ru": "Сбой",
+      "en": "Outage",
+      "uk": "Збій",
+      "be": "Збой"
+    }
+  },
+  {
+    "key": "status_page.legend.green",
+    "values": {
+      "ru": "≥ {{min}}%: без проблем",
+      "en": "≥ {{min}}%: no issues",
+      "uk": "≥ {{min}}%: без проблем",
+      "be": "≥ {{min}}%: без праблем"
+    }
+  },
+  {
+    "key": "status_page.legend.orange",
+    "values": {
+      "ru": "{{min}}–{{max}}%: серьёзные проблемы",
+      "en": "{{min}}–{{max}}%: major issues",
+      "uk": "{{min}}–{{max}}%: серйозні проблеми",
+      "be": "{{min}}–{{max}}%: сур'ёзныя праблемы"
+    }
+  },
+  {
+    "key": "status_page.legend.red",
+    "values": {
+      "ru": "< {{max}}%: сбой",
+      "en": "< {{max}}%: outage",
+      "uk": "< {{max}}%: збій",
+      "be": "< {{max}}%: збой"
+    }
+  },
+  {
+    "key": "status_page.legend.up",
+    "values": {
+      "ru": "Без проблем",
+      "en": "No issues",
+      "uk": "Без проблем",
+      "be": "Без праблем"
+    }
+  },
+  {
+    "key": "status_page.legend.yellow",
+    "values": {
+      "ru": "{{min}}–{{max}}%: небольшие проблемы",
+      "en": "{{min}}–{{max}}%: minor issues",
+      "uk": "{{min}}–{{max}}%: незначні проблеми",
+      "be": "{{min}}–{{max}}%: нязначныя праблемы"
+    }
+  },
+  {
+    "key": "status_page.maintenance",
+    "values": {
+      "ru": "Технические работы",
+      "en": "Maintenance",
+      "uk": "Технічні роботи",
+      "be": "Тэхнічныя работы"
+    }
+  },
+  {
+    "key": "status_page.maintenance_all",
+    "values": {
+      "ru": "Все платформы",
+      "en": "All platforms",
+      "uk": "Усі платформи",
+      "be": "Усе платформы"
+    }
+  },
+  {
+    "key": "status_page.maintenance_platforms",
+    "values": {
+      "ru": "Затронуто: {{list}}",
+      "en": "Affected: {{list}}",
+      "uk": "Зачеплено: {{list}}",
+      "be": "Закрануты: {{list}}"
+    }
+  },
+  {
+    "key": "status_page.maintenance_until",
+    "values": {
+      "ru": "ориентировочно до {{time}}",
+      "en": "expected until {{time}}",
+      "uk": "очікується до {{time}}",
+      "be": "прыкладна да {{time}}"
+    }
+  },
+  {
+    "key": "status_page.minutes",
+    "values": {
+      "ru": "{{count}} мин",
+      "en": "{{count}} min",
+      "uk": "{{count}} хв",
+      "be": "{{count}} хв"
+    }
+  },
+  {
+    "key": "status_page.nav.incidents",
+    "values": {
+      "ru": "Инциденты",
+      "en": "Incidents",
+      "uk": "Інциденти",
+      "be": "Інцыдэнты"
+    }
+  },
+  {
+    "key": "status_page.nav.overview",
+    "values": {
+      "ru": "Обзор",
+      "en": "Overview",
+      "uk": "Огляд",
+      "be": "Агляд"
+    }
+  },
+  {
+    "key": "status_page.nav.report",
+    "values": {
+      "ru": "Сообщить о проблеме",
+      "en": "Report a problem",
+      "uk": "Повідомити про проблему",
+      "be": "Паведаміць пра праблему"
+    }
+  },
+  {
+    "key": "status_page.nav.services",
+    "values": {
+      "ru": "Сервисы",
+      "en": "Services",
+      "uk": "Сервіси",
+      "be": "Сэрвісы"
+    }
+  },
+  {
+    "key": "status_page.no_data",
+    "values": {
+      "ru": "Нет данных",
+      "en": "No data",
+      "uk": "Немає даних",
+      "be": "Няма даных"
+    }
+  },
+  {
+    "key": "status_page.no_incidents",
+    "values": {
+      "ru": "За последние 30 дней инцидентов не было.",
+      "en": "No incidents in the last 30 days.",
+      "uk": "За останні 30 днів інцидентів не було.",
+      "be": "За апошнія 30 дзён інцыдэнтаў не было."
+    }
+  },
+  {
+    "key": "status_page.ongoing",
+    "values": {
+      "ru": "Продолжается",
+      "en": "Ongoing",
+      "uk": "Триває",
+      "be": "Працягваецца"
+    }
+  },
+  {
+    "key": "status_page.overall.degraded",
+    "values": {
+      "ru": "Часть систем работает с перебоями",
+      "en": "Some systems are degraded",
+      "uk": "Деякі системи працюють з перебоями",
+      "be": "Некаторыя сістэмы працуюць з перабоямі"
+    }
+  },
+  {
+    "key": "status_page.overall.maintenance",
+    "values": {
+      "ru": "Идут технические работы",
+      "en": "Maintenance in progress",
+      "uk": "Тривають технічні роботи",
+      "be": "Вядуцца тэхнічныя работы"
+    }
+  },
+  {
+    "key": "status_page.overall.operational",
+    "values": {
+      "ru": "Все системы работают",
+      "en": "All systems operational",
+      "uk": "Усі системи працюють",
+      "be": "Усе сістэмы працуюць"
+    }
+  },
+  {
+    "key": "status_page.overall.outage",
+    "values": {
+      "ru": "Серьёзный сбой",
+      "en": "Major outage",
+      "uk": "Масштабний збій",
+      "be": "Сур'ёзны збой"
+    }
+  },
+  {
+    "key": "status_page.overall.unknown",
+    "values": {
+      "ru": "Данных о статусе пока нет",
+      "en": "Status data is not available yet",
+      "uk": "Дані про стан поки недоступні",
+      "be": "Даныя пра стан пакуль недаступныя"
+    }
+  },
+  {
+    "key": "status_page.privacy",
+    "values": {
+      "ru": "Конфиденциальность",
+      "en": "Privacy",
+      "uk": "Конфіденційність",
+      "be": "Канфідэнцыяльнасць"
+    }
+  },
+  {
+    "key": "status_page.resolved",
+    "values": {
+      "ru": "Устранён за {{duration}}",
+      "en": "Resolved after {{duration}}",
+      "uk": "Усунено за {{duration}}",
+      "be": "Вырашана праз {{duration}}"
+    }
+  },
+  {
+    "key": "status_page.response_time",
+    "values": {
+      "ru": "Время ответа",
+      "en": "Response time",
+      "uk": "Час відповіді",
+      "be": "Час адказу"
+    }
+  },
+  {
+    "key": "status_page.services.account",
+    "values": {
+      "ru": "Аккаунт",
+      "en": "Account",
+      "uk": "Обліковий запис",
+      "be": "Уліковы запіс"
+    }
+  },
+  {
+    "key": "status_page.services.api",
+    "values": {
+      "ru": "API",
+      "en": "API",
+      "uk": "API",
+      "be": "API"
+    }
+  },
+  {
+    "key": "status_page.services.auth",
+    "values": {
+      "ru": "Вход",
+      "en": "Sign-in",
+      "uk": "Вхід",
+      "be": "Уваход"
+    }
+  },
+  {
+    "key": "status_page.services.blog",
+    "values": {
+      "ru": "Блог",
+      "en": "Blog",
+      "uk": "Блог",
+      "be": "Блог"
+    }
+  },
+  {
+    "key": "status_page.services.bots",
+    "values": {
+      "ru": "Маркетплейс ботов",
+      "en": "Bot marketplace",
+      "uk": "Маркетплейс ботів",
+      "be": "Крама ботаў"
+    }
+  },
+  {
+    "key": "status_page.services.info",
+    "values": {
+      "ru": "Документы",
+      "en": "Documents",
+      "uk": "Документи",
+      "be": "Дакументы"
+    }
+  },
+  {
+    "key": "status_page.services.mail",
+    "values": {
+      "ru": "Почта",
+      "en": "Mail",
+      "uk": "Пошта",
+      "be": "Пошта"
+    }
+  },
+  {
+    "key": "status_page.services.main",
+    "values": {
+      "ru": "Сайт и плеер",
+      "en": "Website & player",
+      "uk": "Сайт і плеєр",
+      "be": "Сайт і плэер"
+    }
+  },
+  {
+    "key": "status_page.services.seven_tv",
+    "values": {
+      "ru": "7TV",
+      "en": "7TV",
+      "uk": "7TV",
+      "be": "7TV"
+    }
+  },
+  {
+    "key": "status_page.services.sounds",
+    "values": {
+      "ru": "Звуки",
+      "en": "Sounds",
+      "uk": "Звуки",
+      "be": "Гукі"
+    }
+  },
+  {
+    "key": "status_page.services.steos",
+    "values": {
+      "ru": "STEOS",
+      "en": "STEOS",
+      "uk": "STEOS",
+      "be": "STEOS"
+    }
+  },
+  {
+    "key": "status_page.services.support",
+    "values": {
+      "ru": "Поддержка",
+      "en": "Support",
+      "uk": "Підтримка",
+      "be": "Падтрымка"
+    }
+  },
+  {
+    "key": "status_page.services.twitch",
+    "values": {
+      "ru": "Twitch",
+      "en": "Twitch",
+      "uk": "Twitch",
+      "be": "Twitch"
+    }
+  },
+  {
+    "key": "status_page.services.widget",
+    "values": {
+      "ru": "Виджеты OBS",
+      "en": "OBS widgets",
+      "uk": "Віджети OBS",
+      "be": "Віджэты OBS"
+    }
+  },
+  {
+    "key": "status_page.state.degraded",
+    "values": {
+      "ru": "Перебои",
+      "en": "Degraded",
+      "uk": "Перебої",
+      "be": "Перабоі"
+    }
+  },
+  {
+    "key": "status_page.state.down",
+    "values": {
+      "ru": "Сбой",
+      "en": "Outage",
+      "uk": "Збій",
+      "be": "Збой"
+    }
+  },
+  {
+    "key": "status_page.state.unknown",
+    "values": {
+      "ru": "Нет данных",
+      "en": "No data",
+      "uk": "Немає даних",
+      "be": "Няма даных"
+    }
+  },
+  {
+    "key": "status_page.state.up",
+    "values": {
+      "ru": "Работает",
+      "en": "Operational",
+      "uk": "Працює",
+      "be": "Працуе"
+    }
+  },
+  {
+    "key": "status_page.support",
+    "values": {
+      "ru": "Поддержка",
+      "en": "Support",
+      "uk": "Підтримка",
+      "be": "Падтрымка"
+    }
+  },
+  {
+    "key": "status_page.terms",
+    "values": {
+      "ru": "Условия",
+      "en": "Terms",
+      "uk": "Умови",
+      "be": "Умовы"
+    }
+  },
+  {
+    "key": "status_page.title",
+    "values": {
+      "ru": "Статус Sharpy",
+      "en": "Sharpy Status",
+      "uk": "Стан Sharpy",
+      "be": "Стан Sharpy"
+    }
+  },
+  {
+    "key": "status_page.updated",
+    "values": {
+      "ru": "Обновлено в {{time}}",
+      "en": "Updated at {{time}}",
+      "uk": "Оновлено о {{time}}",
+      "be": "Абноўлена а {{time}}"
+    }
+  },
+  {
+    "key": "status_page.uptime",
+    "values": {
+      "ru": "Доступность {{value}}",
+      "en": "{{value}} uptime",
+      "uk": "Доступність: {{value}}",
+      "be": "Даступнасць: {{value}}"
+    }
+  }
+]

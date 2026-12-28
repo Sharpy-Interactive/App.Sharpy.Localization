@@ -1,0 +1,938 @@
+[
+  {
+    "key": "fields.playlist_desc_placeholder",
+    "values": {
+      "ru": "Например: Спокойные треки для вечерних стримов",
+      "en": "E.g.: Calm tracks for evening streams",
+      "uk": "Напр.: спокійні треки для вечірніх стримів",
+      "be": "Напрыклад: спакойныя трэкі для вячэрніх стрымаў"
+    }
+  },
+  {
+    "key": "fields.playlist_name_placeholder",
+    "values": {
+      "ru": "Например: Музыка для стрима",
+      "en": "E.g.: Stream music",
+      "uk": "Напр.: музика для стриму",
+      "be": "Напрыклад: музыка для стрыму"
+    }
+  },
+  {
+    "key": "fields.playlist_track_search",
+    "values": {
+      "ru": "Поиск по трекам плейлиста",
+      "en": "Search playlist tracks",
+      "uk": "Пошук треків у списку відтворення",
+      "be": "Пошук трэкаў плэйліста"
+    }
+  },
+  {
+    "key": "modals.add_to_playlist.added_to",
+    "values": {
+      "ru": "Добавлено в «{name}»",
+      "en": "Added to \"{name}\"",
+      "uk": "Додано до «{name}»",
+      "be": "Дададзена ў «{name}»"
+    }
+  },
+  {
+    "key": "modals.add_to_playlist.new_playlist",
+    "values": {
+      "ru": "Новый плейлист",
+      "en": "New playlist",
+      "uk": "Новий список відтворення",
+      "be": "Новы плэйліст"
+    }
+  },
+  {
+    "key": "modals.add_to_playlist.no_playlists_desc",
+    "values": {
+      "ru": "Создайте первый плейлист, чтобы сохранять любимые треки",
+      "en": "Create your first playlist to save your favorite songs",
+      "uk": "Створіть перший список відтворення, щоб зберегти улюблені пісні",
+      "be": "Стварыце свой першы плэйліст, каб захоўваць любімыя песні"
+    }
+  },
+  {
+    "key": "modals.add_to_playlist.no_playlists_title",
+    "values": {
+      "ru": "Пока нет плейлистов",
+      "en": "No playlists yet",
+      "uk": "Списків відтворення поки немає",
+      "be": "Плэйлістоў пакуль няма"
+    }
+  },
+  {
+    "key": "modals.add_to_playlist.removed_from",
+    "values": {
+      "ru": "Удалено из «{name}»",
+      "en": "Removed from \"{name}\"",
+      "uk": "Видалено з «{name}»",
+      "be": "Выдалена з «{name}»"
+    }
+  },
+  {
+    "key": "modals.add_to_playlist.title",
+    "values": {
+      "ru": "Добавить в плейлист",
+      "en": "Add to playlist",
+      "uk": "Додати до списку відтворення",
+      "be": "Дадаць у плэйліст"
+    }
+  },
+  {
+    "key": "modals.create_playlist.access_label",
+    "values": {
+      "ru": "Доступ и публичность",
+      "en": "Access & visibility",
+      "uk": "Доступ і видимість",
+      "be": "Доступ і бачнасць"
+    }
+  },
+  {
+    "key": "modals.create_playlist.collaborators_desc",
+    "values": {
+      "ru": "Приглашённые пользователи могут редактировать плейлист. Приватный плейлист доступен только владельцу и коллаборантам.",
+      "en": "Invited users can edit this playlist. A private playlist is only accessible to the owner and collaborators.",
+      "uk": "Запрошені користувачі можуть редагувати плейлист. Приватний плейлист доступний лише власнику та колаборантам.",
+      "be": "Запрошаныя карыстальнікі могуць рэдагаваць плэйліст. Прыватны плэйліст даступны толькі ўладальніку і калабарантам."
+    }
+  },
+  {
+    "key": "modals.create_playlist.collaborators_label",
+    "values": {
+      "ru": "Коллаборанты",
+      "en": "Collaborators",
+      "uk": "Колаборанти",
+      "be": "Калабаранты"
+    }
+  },
+  {
+    "key": "modals.create_playlist.create",
+    "values": {
+      "ru": "Создать",
+      "en": "Create",
+      "uk": "Створити",
+      "be": "Стварыць"
+    }
+  },
+  {
+    "key": "modals.create_playlist.create_title",
+    "values": {
+      "ru": "Создать плейлист",
+      "en": "Create playlist",
+      "uk": "Створити список відтворення",
+      "be": "Стварыць плэйліст"
+    }
+  },
+  {
+    "key": "modals.create_playlist.edit_title",
+    "values": {
+      "ru": "Сведения о плейлисте",
+      "en": "Edit details",
+      "uk": "Відомості про плейлист",
+      "be": "Звесткі пра плэйліст"
+    }
+  },
+  {
+    "key": "modals.create_playlist.links_label",
+    "values": {
+      "ru": "Ссылки на треки",
+      "en": "Track links",
+      "uk": "Посилання на треки",
+      "be": "Спасылкі на трэкі"
+    }
+  },
+  {
+    "key": "modals.create_playlist.name_label",
+    "values": {
+      "ru": "Название",
+      "en": "Name",
+      "uk": "Назва",
+      "be": "Назва"
+    }
+  },
+  {
+    "key": "modals.create_playlist.private",
+    "values": {
+      "ru": "Приватный",
+      "en": "Private",
+      "uk": "Приватний",
+      "be": "Прыватны"
+    }
+  },
+  {
+    "key": "modals.create_playlist.private_tooltip",
+    "values": {
+      "ru": "Приватный: доступен владельцу и коллаборантам.",
+      "en": "Private: only the owner and collaborators can access.",
+      "uk": "Приватний: доступний власнику та колаборантам.",
+      "be": "Прыватны: даступны ўладальніку і калабарантам."
+    }
+  },
+  {
+    "key": "modals.create_playlist.public",
+    "values": {
+      "ru": "Публичный",
+      "en": "Public",
+      "uk": "Публічний",
+      "be": "Публічны"
+    }
+  },
+  {
+    "key": "modals.create_playlist.public_tooltip",
+    "values": {
+      "ru": "Публичный: доступен всем, редактируют владелец и коллаборанты.",
+      "en": "Public: everyone can view; the owner and collaborators can edit.",
+      "uk": "Публічний: доступний усім, редагують власник і колаборанти.",
+      "be": "Публічны: даступны ўсім, рэдагуюць уладальнік і калабаранты."
+    }
+  },
+  {
+    "key": "modals.create_playlist.search_twitch_placeholder",
+    "values": {
+      "ru": "Никнейм Twitch",
+      "en": "Twitch username",
+      "uk": "Ім’я користувача Twitch",
+      "be": "Імя карыстальніка Twitch"
+    }
+  },
+  {
+    "key": "modals.create_playlist.unsaved_confirm_msg",
+    "values": {
+      "ru": "Вы внесли данные плейлиста. Вы уверены, что хотите закрыть окно? Все несохранённые данные будут потеряны.",
+      "en": "You entered playlist data. Are you sure you want to close this window? All unsaved data will be lost.",
+      "uk": "Ви ввели дані списку відтворення. Ви впевнені, що хочете закрити це вікно? Усі незбережені дані буде втрачено.",
+      "be": "Вы ўвялі даныя плэйліста. Сапраўды закрыць гэтае акно? Усе незахаваныя даныя будуць страчаны."
+    }
+  },
+  {
+    "key": "modals.create_playlist.unsaved_title_create",
+    "values": {
+      "ru": "Несохранённый плейлист",
+      "en": "Unsaved playlist",
+      "uk": "Незбережений список відтворення",
+      "be": "Незахаваны плэйліст"
+    }
+  },
+  {
+    "key": "modals.create_playlist.unsaved_title_edit",
+    "values": {
+      "ru": "Несохранённые изменения",
+      "en": "Unsaved changes",
+      "uk": "Незбережені зміни",
+      "be": "Незахаваныя змяненні"
+    }
+  },
+  {
+    "key": "playlist_msgs.create_error",
+    "values": {
+      "ru": "Ошибка при создании плейлиста",
+      "en": "Failed to create the playlist",
+      "uk": "Не вдалося створити список відтворення",
+      "be": "Не ўдалося стварыць плэйліст"
+    }
+  },
+  {
+    "key": "playlist_page.created",
+    "values": {
+      "ru": "Создан: {date}",
+      "en": "Created: {date}",
+      "uk": "Створено: {date}",
+      "be": "Створаны: {date}"
+    }
+  },
+  {
+    "key": "playlist_page.embedded",
+    "values": {
+      "ru": "Встроенный",
+      "en": "Embedded",
+      "uk": "Вбудований",
+      "be": "Убудаваны"
+    }
+  },
+  {
+    "key": "playlist_page.nothing_found",
+    "values": {
+      "ru": "Ничего не найдено",
+      "en": "Nothing found",
+      "uk": "Нічого не знайдено",
+      "be": "Нічога не знойдзена"
+    }
+  },
+  {
+    "key": "playlist_page.play_all",
+    "values": {
+      "ru": "Воспроизвести все",
+      "en": "Play all",
+      "uk": "Відтворити все",
+      "be": "Прайграць усё"
+    }
+  },
+  {
+    "key": "playlist_page.private",
+    "values": {
+      "ru": "Приватный",
+      "en": "Private",
+      "uk": "Приватний",
+      "be": "Прыватны"
+    }
+  },
+  {
+    "key": "playlist_page.public",
+    "values": {
+      "ru": "Публичный",
+      "en": "Public",
+      "uk": "Публічний",
+      "be": "Публічны"
+    }
+  },
+  {
+    "key": "playlist_page.tracks_count",
+    "values": {
+      "ru": "{count}/{total} треков",
+      "en": "{count}/{total} tracks",
+      "uk": "Треків: {count}/{total}",
+      "be": "Трэкі: {count}/{total}"
+    }
+  },
+  {
+    "key": "playlist_page.try_change_search",
+    "values": {
+      "ru": "Попробуйте изменить поисковый запрос",
+      "en": "Try changing your search query",
+      "uk": "Спробуйте змінити пошуковий запит",
+      "be": "Паспрабуйце змяніць пошукавы запыт"
+    }
+  },
+  {
+    "key": "playlists_page.add_playlist_to_queue_tooltip",
+    "values": {
+      "ru": "В очередь",
+      "en": "Add to queue",
+      "uk": "Додати до черги",
+      "be": "Дадаць у чаргу"
+    }
+  },
+  {
+    "key": "playlists_page.add_playlist_to_queue_tooltip_short",
+    "values": {
+      "ru": "В очередь",
+      "en": "Add to queue",
+      "uk": "Додати до черги",
+      "be": "Дадаць у чаргу"
+    }
+  },
+  {
+    "key": "playlists_page.cannot_delete_system_playlist",
+    "values": {
+      "ru": "Системный плейлист нельзя удалить",
+      "en": "System playlist cannot be deleted",
+      "uk": "Системний список відтворення не можна видалити",
+      "be": "Сістэмны плэйліст нельга выдаліць"
+    }
+  },
+  {
+    "key": "playlists_page.copy_link",
+    "values": {
+      "ru": "Ссылка",
+      "en": "Link",
+      "uk": "Посилання",
+      "be": "Спасылка"
+    }
+  },
+  {
+    "key": "playlists_page.copy_link_tooltip",
+    "values": {
+      "ru": "Скопировать ссылку",
+      "en": "Copy link",
+      "uk": "Копіювати посилання",
+      "be": "Скапіраваць спасылку"
+    }
+  },
+  {
+    "key": "playlists_page.create",
+    "values": {
+      "ru": "Создать плейлист",
+      "en": "Create playlist",
+      "uk": "Створити список відтворення",
+      "be": "Стварыць плэйліст"
+    }
+  },
+  {
+    "key": "playlists_page.create_first",
+    "values": {
+      "ru": "Создать первый плейлист",
+      "en": "Create first playlist",
+      "uk": "Створити перший список відтворення",
+      "be": "Стварыць першы плэйліст"
+    }
+  },
+  {
+    "key": "playlists_page.delete_playlist_message",
+    "values": {
+      "ru": "Вы уверены, что хотите удалить плейлист \"{name}\"?",
+      "en": "Are you sure you want to delete playlist \"{name}\"?",
+      "uk": "Ви впевнені, що хочете видалити список відтворення «{name}»?",
+      "be": "Сапраўды выдаліць плэйліст «{name}»?"
+    }
+  },
+  {
+    "key": "playlists_page.delete_playlist_success",
+    "values": {
+      "ru": "Плейлист успешно удалён",
+      "en": "Playlist successfully deleted",
+      "uk": "Список відтворення успішно видалено",
+      "be": "Плэйліст паспяхова выдалены"
+    }
+  },
+  {
+    "key": "playlists_page.delete_playlist_title",
+    "values": {
+      "ru": "Удаление плейлиста",
+      "en": "Delete Playlist",
+      "uk": "Видалити список відтворення",
+      "be": "Выдаліць плэйліст"
+    }
+  },
+  {
+    "key": "playlists_page.delete_playlist_tooltip",
+    "values": {
+      "ru": "Удалить плейлист",
+      "en": "Delete playlist",
+      "uk": "Видалити список відтворення",
+      "be": "Выдаліць плэйліст"
+    }
+  },
+  {
+    "key": "playlists_page.desc",
+    "values": {
+      "ru": "Выберите плейлист для подробного просмотра или управления",
+      "en": "Select a playlist to view details or manage",
+      "uk": "Виберіть список відтворення для перегляду відомостей або керування",
+      "be": "Выберыце плэйліст для прагляду або кіравання"
+    }
+  },
+  {
+    "key": "playlists_page.download_playlist_zip_tooltip",
+    "values": {
+      "ru": "Скачать плейлист",
+      "en": "Download playlist",
+      "uk": "Завантажити список відтворення",
+      "be": "Спампаваць плэйліст"
+    }
+  },
+  {
+    "key": "playlists_page.edit_playlist_tooltip",
+    "values": {
+      "ru": "Редактировать плейлист",
+      "en": "Edit playlist",
+      "uk": "Редагувати список відтворення",
+      "be": "Рэдагаваць плэйліст"
+    }
+  },
+  {
+    "key": "playlists_page.filter_imported",
+    "values": {
+      "ru": "Импортированные",
+      "en": "Imported",
+      "uk": "Імпортовані",
+      "be": "Імпартаваныя"
+    }
+  },
+  {
+    "key": "playlists_page.filter_mine",
+    "values": {
+      "ru": "Мои",
+      "en": "Mine",
+      "uk": "Мої",
+      "be": "Мае"
+    }
+  },
+  {
+    "key": "playlists_page.filter_private",
+    "values": {
+      "ru": "Приватные",
+      "en": "Private",
+      "uk": "Приватні",
+      "be": "Прыватныя"
+    }
+  },
+  {
+    "key": "playlists_page.filter_public",
+    "values": {
+      "ru": "Публичные",
+      "en": "Public",
+      "uk": "Публічні",
+      "be": "Публічныя"
+    }
+  },
+  {
+    "key": "playlists_page.filters_label",
+    "values": {
+      "ru": "Фильтры плейлистов",
+      "en": "Playlist filters",
+      "uk": "Фільтри списків відтворення",
+      "be": "Фільтры плэйлістоў"
+    }
+  },
+  {
+    "key": "playlists_page.imported_from",
+    "values": {
+      "ru": "Импорт: {name}",
+      "en": "Imported: {name}",
+      "uk": "Імпортовано: {name}",
+      "be": "Імпартавана: {name}"
+    }
+  },
+  {
+    "key": "playlists_page.integration_other",
+    "values": {
+      "ru": "Интеграция",
+      "en": "Integration",
+      "uk": "Інтеграція",
+      "be": "Інтэграцыя"
+    }
+  },
+  {
+    "key": "playlists_page.integration_soundcloud",
+    "values": {
+      "ru": "SoundCloud",
+      "en": "SoundCloud",
+      "uk": "SoundCloud",
+      "be": "SoundCloud"
+    }
+  },
+  {
+    "key": "playlists_page.integration_spotify",
+    "values": {
+      "ru": "Spotify",
+      "en": "Spotify",
+      "uk": "Spotify",
+      "be": "Spotify"
+    }
+  },
+  {
+    "key": "playlists_page.integration_vk",
+    "values": {
+      "ru": "VK Музыка",
+      "en": "VK Music",
+      "uk": "VK Музика",
+      "be": "VK Музыка"
+    }
+  },
+  {
+    "key": "playlists_page.integration_yandex",
+    "values": {
+      "ru": "Яндекс Музыка",
+      "en": "Yandex Music",
+      "uk": "Яндекс Музика",
+      "be": "Яндэкс Музыка"
+    }
+  },
+  {
+    "key": "playlists_page.integration_youtube",
+    "values": {
+      "ru": "YouTube",
+      "en": "YouTube",
+      "uk": "YouTube",
+      "be": "YouTube"
+    }
+  },
+  {
+    "key": "playlists_page.liked_desc",
+    "values": {
+      "ru": "Ваши любимые композиции, отмеченные сердечком в плеере",
+      "en": "Tracks you marked with a heart in the player",
+      "uk": "Треки, які ви позначили сердечком у плеєрі",
+      "be": "Трэкі, якія вы пазначылі сэрцам у плэеры"
+    }
+  },
+  {
+    "key": "playlists_page.liked_link_copied",
+    "values": {
+      "ru": "Ссылка на понравившиеся треки скопирована!",
+      "en": "Link to liked tracks copied!",
+      "uk": "Посилання на уподобані треки скопійовано!",
+      "be": "Спасылка на трэкі, якія спадабаліся, скапіравана!"
+    }
+  },
+  {
+    "key": "playlists_page.liked_link_copy_error",
+    "values": {
+      "ru": "Не удалось скопировать ссылку",
+      "en": "Failed to copy link",
+      "uk": "Не вдалося скопіювати посилання",
+      "be": "Не ўдалося скапіраваць спасылку"
+    }
+  },
+  {
+    "key": "playlists_page.liked_title",
+    "values": {
+      "ru": "Понравившиеся треки",
+      "en": "Liked tracks",
+      "uk": "Уподобані треки",
+      "be": "Трэкі, якія спадабаліся"
+    }
+  },
+  {
+    "key": "playlists_page.liked_tracks_add_error",
+    "values": {
+      "ru": "Ошибка при добавлении понравившихся треков в очередь",
+      "en": "Error adding liked tracks to the queue",
+      "uk": "Помилка додавання уподобаних треків до черги",
+      "be": "Памылка дадання трэкаў, якія спадабаліся, у чаргу"
+    }
+  },
+  {
+    "key": "playlists_page.liked_tracks_added",
+    "values": {
+      "ru": "Добавлено {count} понравившихся треков в очередь!",
+      "en": "Added {count} liked tracks to the queue!",
+      "uk": "Додано уподобаних треків до черги: {count}!",
+      "be": "У чаргу дададзена трэкаў, якія спадабаліся: {count}!"
+    }
+  },
+  {
+    "key": "playlists_page.liked_tracks_empty_instructions",
+    "values": {
+      "ru": "Нажимайте на сердечко рядом с треками в плеере или истории, чтобы сохранить их в этот плейлист!",
+      "en": "Tap the heart next to tracks in the player or history to save them to this playlist!",
+      "uk": "Торкніться сердечка поруч із треками в плеєрі або історії, щоб зберегти їх у цьому списку!",
+      "be": "Націскайце на сэрца побач з трэкамі ў плэеры або гісторыі, каб захаваць іх у гэты плэйліст!"
+    }
+  },
+  {
+    "key": "playlists_page.list_label",
+    "values": {
+      "ru": "Список плейлистов",
+      "en": "Playlist list",
+      "uk": "Перелік списків відтворення",
+      "be": "Спіс плэйлістоў"
+    }
+  },
+  {
+    "key": "playlists_page.more_actions",
+    "values": {
+      "ru": "Ещё действия",
+      "en": "More actions",
+      "uk": "Більше дій",
+      "be": "Іншыя дзеянні"
+    }
+  },
+  {
+    "key": "playlists_page.no_access",
+    "values": {
+      "ru": "Нет доступа",
+      "en": "No access",
+      "uk": "Немає доступу",
+      "be": "Няма доступу"
+    }
+  },
+  {
+    "key": "playlists_page.no_liked_tracks",
+    "values": {
+      "ru": "У вас пока нет понравившихся треков",
+      "en": "You don't have any liked tracks yet",
+      "uk": "У вас поки немає уподобаних треків",
+      "be": "У вас пакуль няма трэкаў, якія спадабаліся"
+    }
+  },
+  {
+    "key": "playlists_page.no_liked_tracks_header",
+    "values": {
+      "ru": "Нет понравившихся треков",
+      "en": "No liked tracks",
+      "uk": "Немає уподобаних треків",
+      "be": "Няма трэкаў, якія спадабаліся"
+    }
+  },
+  {
+    "key": "playlists_page.no_playlists_found_default",
+    "values": {
+      "ru": "Вы пока не создали ни одного собственного плейлиста. Нажмите кнопку выше, чтобы создать подборку треков!",
+      "en": "You haven't created any custom playlists yet. Click the button above to create a track selection!",
+      "uk": "Ви ще не створили власних списків відтворення. Натисніть кнопку вище, щоб створити добірку треків!",
+      "be": "Вы яшчэ не стварылі ніводнага ўласнага плэйліста. Націсніце кнопку вышэй, каб стварыць падборку трэкаў!"
+    }
+  },
+  {
+    "key": "playlists_page.no_playlists_found_other_user",
+    "values": {
+      "ru": "У этого пользователя пока нет созданных публичных плейлистов.",
+      "en": "This user does not have any public playlists created yet.",
+      "uk": "Цей користувач ще не створив публічних списків відтворення.",
+      "be": "У гэтага карыстальніка пакуль няма публічных плэйлістоў."
+    }
+  },
+  {
+    "key": "playlists_page.no_playlists_found_search",
+    "values": {
+      "ru": "По вашему запросу ничего не найдено. Попробуйте изменить параметры поиска.",
+      "en": "No playlists found matching your query. Try changing search parameters.",
+      "uk": "За вашим запитом списків відтворення не знайдено. Спробуйте змінити параметри пошуку.",
+      "be": "Па вашым запыце плэйлісты не знойдзены. Паспрабуйце змяніць параметры пошуку."
+    }
+  },
+  {
+    "key": "playlists_page.not_found",
+    "values": {
+      "ru": "Плейлисты не найдены",
+      "en": "No playlists found",
+      "uk": "Списків відтворення не знайдено",
+      "be": "Плэйлісты не знойдзены"
+    }
+  },
+  {
+    "key": "playlists_page.open_history",
+    "values": {
+      "ru": "Открыть историю",
+      "en": "Open history",
+      "uk": "Відкрити історію",
+      "be": "Адкрыць гісторыю"
+    }
+  },
+  {
+    "key": "playlists_page.open_playlist",
+    "values": {
+      "ru": "Открыть плейлист «{name}»",
+      "en": "Open playlist “{name}”",
+      "uk": "Відкрити список відтворення «{name}»",
+      "be": "Адкрыць плэйліст «{name}»"
+    }
+  },
+  {
+    "key": "playlists_page.playlist_add_error",
+    "values": {
+      "ru": "Ошибка при добавлении плейлиста",
+      "en": "Error adding playlist to queue",
+      "uk": "Помилка додавання списку відтворення до черги",
+      "be": "Памылка дадання плэйліста ў чаргу"
+    }
+  },
+  {
+    "key": "playlists_page.playlist_added",
+    "values": {
+      "ru": "Добавлено {count} треков из плейлиста \"{name}\" в очередь!",
+      "en": "Added {count} tracks from playlist \"{name}\" to the queue!",
+      "uk": "Додано треків зі списку «{name}» до черги: {count}!",
+      "be": "У чаргу дададзена трэкаў з плэйліста «{name}»: {count}!"
+    }
+  },
+  {
+    "key": "playlists_page.playlist_empty_header",
+    "values": {
+      "ru": "Плейлист пуст",
+      "en": "Playlist is empty",
+      "uk": "Список відтворення порожній",
+      "be": "Плэйліст пусты"
+    }
+  },
+  {
+    "key": "playlists_page.playlist_empty_instructions",
+    "values": {
+      "ru": "В этом плейлисте пока нет добавленных треков.",
+      "en": "There are no tracks in this playlist yet.",
+      "uk": "У цьому списку відтворення поки немає треків.",
+      "be": "У гэтым плэйлісце пакуль няма трэкаў."
+    }
+  },
+  {
+    "key": "playlists_page.playlist_link_copied",
+    "values": {
+      "ru": "Ссылка на плейлист скопирована!",
+      "en": "Playlist link copied!",
+      "uk": "Посилання на список відтворення скопійовано!",
+      "be": "Спасылка на плэйліст скапіравана!"
+    }
+  },
+  {
+    "key": "playlists_page.playlist_link_copy_error",
+    "values": {
+      "ru": "Не удалось скопировать ссылку",
+      "en": "Failed to copy link",
+      "uk": "Не вдалося скопіювати посилання",
+      "be": "Не ўдалося скапіраваць спасылку"
+    }
+  },
+  {
+    "key": "playlists_page.playlist_no_access",
+    "values": {
+      "ru": "Ошибка доступа: У вас нет прав для просмотра или запуска этого приватного плейлиста",
+      "en": "Access denied: You do not have permissions to view or launch this private playlist",
+      "uk": "Доступ заборонено: у вас немає прав для перегляду або запуску цього приватного списку відтворення",
+      "be": "Доступ забаронены: у вас няма правоў на прагляд або запуск гэтага прыватнага плэйліста"
+    }
+  },
+  {
+    "key": "playlists_page.playlist_no_tracks",
+    "values": {
+      "ru": "В этом плейлисте нет треков",
+      "en": "There are no tracks in this playlist",
+      "uk": "У цьому списку відтворення немає треків",
+      "be": "У гэтым плэйлісце няма трэкаў"
+    }
+  },
+  {
+    "key": "playlists_page.playlist_owner_default",
+    "values": {
+      "ru": "Плейлист",
+      "en": "Playlist",
+      "uk": "Список відтворення",
+      "be": "Плэйліст"
+    }
+  },
+  {
+    "key": "playlists_page.playlist_private_no_access",
+    "values": {
+      "ru": "У вас нет прав доступа к этому приватному плейлисту",
+      "en": "You do not have access to this private playlist",
+      "uk": "Ви не маєте доступу до цього приватного списку відтворення",
+      "be": "У вас няма доступу да гэтага прыватнага плэйліста"
+    }
+  },
+  {
+    "key": "playlists_page.remove_from_liked_tooltip",
+    "values": {
+      "ru": "Удалить из понравившихся",
+      "en": "Remove from liked tracks",
+      "uk": "Видалити з уподобаних",
+      "be": "Выдаліць са спіса трэкаў, якія спадабаліся"
+    }
+  },
+  {
+    "key": "playlists_page.remove_from_playlist_tooltip",
+    "values": {
+      "ru": "Удалить из плейлиста",
+      "en": "Remove from playlist",
+      "uk": "Видалити зі списку відтворення",
+      "be": "Выдаліць з плэйліста"
+    }
+  },
+  {
+    "key": "playlists_page.reset_filters",
+    "values": {
+      "ru": "Сбросить фильтры",
+      "en": "Reset filters",
+      "uk": "Скинути фільтри",
+      "be": "Скінуць фільтры"
+    }
+  },
+  {
+    "key": "playlists_page.search_hint",
+    "values": {
+      "ru": "Название или описание",
+      "en": "Title or description",
+      "uk": "Назва або опис",
+      "be": "Назва або апісанне"
+    }
+  },
+  {
+    "key": "playlists_page.search_label",
+    "values": {
+      "ru": "Поиск по плейлистам",
+      "en": "Search playlists",
+      "uk": "Пошук списків відтворення",
+      "be": "Пошук плэйлістоў"
+    }
+  },
+  {
+    "key": "playlists_page.sort_label",
+    "values": {
+      "ru": "Сортировка",
+      "en": "Sort",
+      "uk": "Сортування",
+      "be": "Сартаванне"
+    }
+  },
+  {
+    "key": "playlists_page.sort_name",
+    "values": {
+      "ru": "По названию",
+      "en": "By name",
+      "uk": "За назвою",
+      "be": "Па назве"
+    }
+  },
+  {
+    "key": "playlists_page.sort_recent",
+    "values": {
+      "ru": "Сначала новые",
+      "en": "Newest first",
+      "uk": "Спочатку нові",
+      "be": "Спачатку новыя"
+    }
+  },
+  {
+    "key": "playlists_page.sort_tracks",
+    "values": {
+      "ru": "По количеству треков",
+      "en": "By track count",
+      "uk": "За кількістю треків",
+      "be": "Па колькасці трэкаў"
+    }
+  },
+  {
+    "key": "playlists_page.streamer",
+    "values": {
+      "ru": "Стример",
+      "en": "Streamer",
+      "uk": "Стример",
+      "be": "Стрымер"
+    }
+  },
+  {
+    "key": "playlists_page.system_playlist",
+    "values": {
+      "ru": "Системный",
+      "en": "System",
+      "uk": "Системний",
+      "be": "Сістэмны"
+    }
+  },
+  {
+    "key": "playlists_page.title",
+    "values": {
+      "ru": "Плейлисты",
+      "en": "Playlists",
+      "uk": "Списки відтворення",
+      "be": "Плэйлісты"
+    }
+  },
+  {
+    "key": "playlists_page.track_add_error",
+    "values": {
+      "ru": "Не удалось добавить трек",
+      "en": "Failed to add track",
+      "uk": "Не вдалося додати трек",
+      "be": "Не ўдалося дадаць трэк"
+    }
+  },
+  {
+    "key": "playlists_page.track_added_to_queue",
+    "values": {
+      "ru": "Трек добавлен в очередь!",
+      "en": "Track added to the queue!",
+      "uk": "Трек додано до черги!",
+      "be": "Трэк дададзены ў чаргу!"
+    }
+  },
+  {
+    "key": "playlists_page.track_removed_from_liked",
+    "values": {
+      "ru": "Трек удален из понравившихся",
+      "en": "Track removed from liked tracks",
+      "uk": "Трек видалено з уподобаних",
+      "be": "Трэк выдалены са спіса трэкаў, якія спадабаліся"
+    }
+  },
+  {
+    "key": "playlists_page.track_removed_from_playlist",
+    "values": {
+      "ru": "Трек удален из плейлиста",
+      "en": "Track removed from playlist",
+      "uk": "Трек видалено зі списку відтворення",
+      "be": "Трэк выдалены з плэйліста"
+    }
+  }
+]
